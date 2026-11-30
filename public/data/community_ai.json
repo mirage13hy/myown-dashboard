@@ -1,134 +1,142 @@
 {
-  "updated_at": "2026-11-30 04:37",
+  "updated_at": "2026-11-30 12:01",
   "source_status": {
     "디시 특이점이온다": "ok (8)",
     "에펨코리아 AI": "error: HTTPStatusError",
     "에펨코리아 디지털(AI)": "error: HTTPStatusError",
     "클리앙 AI당": "ok (6)",
     "클리앙 새소식(AI)": "ok (6)",
-    "루리웹 IT·AI": "ok (4)",
+    "루리웹 IT·AI": "ok (2)",
     "뽐뿌 AI": "ok (0)"
   },
   "posts": [
     {
-      "id": "thesingularity_ae46ab77f140",
+      "id": "thesingularity_270b5cdbb954",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "아마존, 구글, 넷플릭스, oai 등 20억건의 비밀번호 유출",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570059&exception_mode=recommend&page=1",
-      "author": "회색",
-      "time": "2026-11-30 02:04:23",
-      "likes": "17",
-      "comments": "29",
-      "content": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/\nMassive Password Leak Exposes Nearly 2 Billion Login Records, Including Amazon, Google, Netflix, And PayPal Credentials; Even 2FA May Not Be Enough\nA massive password leak exposes nearly 2 billion login records, including Google, Amazon, Netflix, and PayPal credentials, alongside stolen session tokens.\nwccftech.com\n약 20억 개의 계정 정보가 암호화나 비밀번호 보호 없이 온라인에 노출되었으며,\n그중 6억 8백만 건 이상이 Gmail 관련 기록인 것으로 나타났습니다\n.\nExpressVPN과 공동으로 발표한 파울러의 연구에 따르면 , 해당 데이터베이스에는 8,471개의 민감한 정보 폴더가 포함되어 있었으며, 이는 연구원이 지금까지 발견한 가장 큰 규모의 자격 증명 유출 사건으로, 이전에 발견했던 1억 4,900만 건의 로그인 기록 유출 사건보다 13배 이상 큰 규모입니다 .\n가장 주목할 만한 결과는 다음과 같은 추정 기록 건수입니다.\nGmail: 6억 848만 명\n구글 서비스: 1억 1428만 명\n페이스북: 8801만 명\n로블록스: 4173만\n아마존: 3664만\nX(트위터): 3289만\n인스타그램: 3107만 팔로워\n디1스3코드: 2076만\n넷플릭스: 1983만\n유튜브: 1788만\n페이팔: 1515만\n마이크로소프트: 1293만\n스포티파이: 1021만\n비밀번호를 변경하는 것만으로는 충분하지 않을 수 있습니다. 도난당한 세션 토큰으로 이중 인증을 우회할 수 있기 때문입니다.\n파울러가 발견한 내용 중 가장 우려스러운 점은 유출된 정보가 일반적인 사용자 이름과 비밀번호를 훨씬 넘어선다는 사실일 것입니다.\n약 40만 건의 문서는 피해자의 기기에서 브라우저 쿠키, 세션 토큰, 시스템 정보 및 애플리케이션 데이터를 포함한 광범위한 정보를 수집할 수 있는 더욱 정교한 악성 소프트웨어에서 유래한 것으로 보입니다 .\nMITRE ATT&CK 사이버 보안 프레임워크 에 명시된 바와 같이 , 탈취된 인증 쿠키는 공격자가 추가적인 2FA 인증을 완료하지 않고도 이미 인증된 사용자를 사칭할 수 있도록 허용할 가능성이 있습니다 .\n따라서 기기가 해킹당했다고 의심되는 사용자는 다음과 같은 몇 가지 예방 조치를 취해야 합니다.\n감염 가능성이 있는 기기를 검사하고 철저히 치료하십시오.\n유출된 비밀번호는 신뢰할 수 있는 다른 기기를 사용하여 변경하십시오.\n활성 로그인 세션을 취소하고 알 수 없는 장치를 제거합니다.\n각 온라인 서비스마다 강력하고 고유한 비밀번호를 사용하세요.\n가능한 모든 곳에서 다단계 인증을 활성화하십시오.\nAI 플랫폼도 포함되었는데, 약 186만 건의 OpenAI 관련 기록, 41만 3천 건의 ChatGPT 관련 기록, 그리고 9,500건의 Anthropic의 Claude 관련 기록이 있었습니다 .\n흥미롭게도 해당 데이터베이스에는 .gov 이메일 주소 와 관련된 약 6,142만 건의 기록 도 포함되어 있어 정부 기관에 미칠 수 있는 잠재적 영향을 강조합니다.\n이 수치는 반드시 고유 사용자 수나 현재 유효한 자격 증명을 나타내는 것은 아니라는 점을 강조할 필요가 있습니다 . 데이터 세트에는 중복 항목, 오래된 비밀번호, 이전에 유출된 정보가 포함될 수 있기 때문입니다 .\n더욱이, 앞서 언급된 회사들의 내부 시스템이 직접적으로 침해당했다는 증거는 없습니다 . 오히려 해당 데이터는 정보 탈취 악성 소프트웨어를 통해 수집된 데이터를 포함하여 여러 출처에서 수집된 것으로 보입니다.",
-      "images": [
-        "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-85.jpg",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baa2516862a5a38912b7cc33dadee85c497ebf5dce7a1be",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914bac231e812b593e91237ec33eaf401b069fb0e16dcf04bc"
-      ]
-    },
-    {
-      "id": "thesingularity_ba3d48761f0f",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "오픈ai 직원 이놈 심상치 않구나..",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569831&exception_mode=recommend&page=1",
+      "title": "실시간 ai 때문에 UFC로 난리난 X 음악계 ㄷㄷㄷㄷㄷ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570525&exception_mode=recommend&page=1",
       "author": "ㅇㅇ",
-      "time": "2026-11-29 23:51:54",
-      "likes": "18",
-      "comments": "10",
-      "content": "떡밥 좀 그만..!!\n- dc official App",
+      "time": "2026-11-30 11:36:14",
+      "likes": "20",
+      "comments": "26",
+      "content": "https://x.com/bornfreeonekiss/status/2127044900348985558?a=Whgt0xK6xOO-hfMCs6g&s=20\nAI 음악이 음악 방송 1위 찍은 후 찐으로 UFC 터진 듯한 ㄷㄷㄷㄷㄷ",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a437c852f3c3e1a0a2a4b1ced9955f3cab4a5894644cd8cfc5a9ac60869f388242039",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a437c83213e34140b2f4a14ee9953a4c4ac27b8d1087a8152d9d0450022195b1cd45b"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d9126c1261686295a3e982276ad03fbccd0724cf696cfd2fae0db"
       ]
     },
     {
-      "id": "thesingularity_803adfcc1f4f",
+      "id": "thesingularity_609e52d59fd5",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "호들갑 떨지마 이년들아 암호 안뚫려",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569830&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ(221.154)",
-      "time": "2026-11-29 23:51:50",
-      "likes": "73",
-      "comments": "39",
-      "content": "만일 뚫린다해도 니들은 집에서 특갤이나 해\n나머지는 알트만 오빠한테 맡기고 집에서 발뻗고 편히자",
+      "title": "념글툰 - 개미만세",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570468&exception_mode=recommend&page=1",
+      "author": "사슴뿔드래고니안여고생쟝",
+      "time": "2026-11-30 11:06:47",
+      "likes": "37",
+      "comments": "27",
+      "content": "뀨에엑 앙앙",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7fa283f1e2394f9a17b726c1b93f569e31460d469c23e3bbd8d827055b7912091eb88"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baa201c8a285e3e982979c36dfa38b09aeae3f8e68c0998",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baf2117812c5a38912a7bc33dfa63d5b576323a60916420",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914ba9251c8129533891237ac369fdfb61e5431e6abed137e7",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914bab231986275e3b9a237cc33da90f235f88c939c5f40c1e",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baa25178a2a5c3c9a2c7dc365ad08567fdff6c599c205e3",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baf251a832d5b3c91227ec36efa8435d8c02b13b904c9ea",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914ba9271e832e593a9e2e78c36bf514dca5115df3a48d7d85",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914ba82718852a5b399b227cc36ffe8cb551a902c6e083a872"
       ]
     },
     {
-      "id": "thesingularity_845e2c7e356c",
+      "id": "thesingularity_6f495590f651",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "특이점에 대비하는 우리들의 자세",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569817&exception_mode=recommend&page=1",
-      "author": "황혼의시간",
-      "time": "2026-11-29 23:50:03",
-      "likes": "38",
-      "comments": "5",
-      "content": "양치 잘하고 하루에 7천보 걷고\n허리펴고 잠잘자고 밥 제때 챙겨먹기\ndon't die",
+      "title": "김재중, AI 머무르 '인기가요' 1위에 분노",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570453&exception_mode=recommend&page=1",
+      "author": "oo",
+      "time": "2026-11-30 10:58:48",
+      "likes": "15",
+      "comments": "15",
+      "content": "대체되는업종의 종사자들의 반발은 패턴이 비슷하구만..",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a437c862c3e3d190923491ced9902abc01f701f76ecfa88fa4ba40055f9808c8a1cf4996b6afcfa"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baf221a842b58389a2879c33ef9a1f4a44e6a1d0c5945f2",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d9126c12d1f86295338982d78ac03adbc23e1500a9101bc659857"
       ]
     },
     {
-      "id": "thesingularity_9d37ef30f23f",
+      "id": "thesingularity_7958bdf56076",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "지난 인류가 너무 안타깝고 불쌍함",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569764&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ(220.79)",
-      "time": "2026-11-29 23:34:34",
-      "likes": "35",
-      "comments": "49",
-      "content": "우리는 앞으로 수천년 수만년 억겁의 세월을 엘프마냥\n유유자적하게 즐기면서 유희하면서 살아갈수 있고\n그동안 인류사를 쌓아온 지난 수천년의\n과학자 예술가 군인 문학가를 비롯한 평범한 사람들은\n이런 시대를 느끼지 못하고 그저 사그라들었다는게",
+      "title": "앤트로픽 망했으면 하는 이유",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570340&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-11-30 09:39:32",
+      "likes": "44",
+      "comments": "32",
+      "content": "좆같은 새끼들이라\noai도 프론티어 서비스 모델이 개볌신인 지금 시점에선 앤트로픽 못 재낄거면 망했으면 좋겠고\nxAI는 병신이니 망했으면 좋겠고\n제미니는 귀여우니까 봐줌",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78afa5f0ee28cac59b4053d8344475b52e05d502134a614158040827097b8456d0a7964713c57e85926e569619cb019aed8529e5"
+      ]
+    },
+    {
+      "id": "thesingularity_ebd832092cf7",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "(망상)결국 특이점 끝판왕은 '쾌락요새’로 수렴진화할 수밖에 없을거같음",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570337&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-11-30 09:36:05",
+      "likes": "26",
+      "comments": "32",
+      "content": "흔히 미래에 뇌에 직접 전기쾌감 꽂는 기술(와이어헤딩) 나오면,\n다들 레버만 누르다 굶어 죽은 실험실 쥐새끼처럼 눈 돌아가서 이성 잃고 무방비로 도태될 거라고 보잖아.\n근데 그건 개조 안 된 원시 고깃덩어리 뇌 기준임.\n신경망 엔지니어링이 가능한 시점에서는 쾌감이랑 이성이 반비례할 이유가 전혀 없음.\n회로를 새로 짜서 '극한의 쾌감’이랑 '초고도 이성’이 동시에 둘 다 MAX로 돌아가게 세팅하면 그만이거든.\n어떻게 하냐면, 내 생존 요새를 강화하고 주변 위협을 감시하고 은신하는\n그 냉철한 방어 작업 자체가 곧 뇌에 24/7 초절정 쾌감을 쏘는 트리거가 되도록 보상 회로를 직결해 버리는 거임.\n쉽게 말해 의식 잃고 침 흘리는 백수 폐인이 아니라, 내가 하고 싶은 일 하면서 돈 버는 사람처럼\n'가장 완벽하게 깨어있는 이성으로 내 안전을 지키는 행위 = 무한 절정 섹스’가 되는 상태임.\n이러면 밖에서 나대면서 위험하게 우주 전쟁할 이유도 없고, 무방비로 해킹당하거나 도태될 위험도 없이\n우주 끝날 때까지 안전하게 영생하면서 극락만 누릴 수 있음.\n결국 특이점 넘은 모든 고등 지성체는 전부 이 치트키를 깨닫게 될 거고,\n최종적으로 우주는 구석구석에 조용히 숨어서 쾌감과 방어 이성을 동시에 풀가동하는 '1인용 스텔스 요새’들로 수렴진화해 있을 거라고 봄.\n외계인이 코빼기도 안 보이는 이유도 이미 다들 이 테크 타서 각자 요새 박고 꿀 빨고 있어서 아닐까 싶다.",
       "images": []
     },
     {
-      "id": "thesingularity_ee98ad6044de",
+      "id": "thesingularity_740428086896",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "ㅉㅉ 암호학 풀려도 상관없는 이유다",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569750&exception_mode=recommend&page=1",
-      "author": "송타",
-      "time": "2026-11-29 23:29:46",
-      "likes": "37",
-      "comments": "27",
-      "content": "- dc official App",
+      "title": "확장된 리만가.설, ai회사 axiom에 의해 증명완료",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570289&exception_mode=recommend&page=1",
+      "author": "ㅇㅇㅇ",
+      "time": "2026-11-30 08:52:12",
+      "likes": "28",
+      "comments": "20",
+      "content": "https://x.com/axiommathai/status/2127116318730235913?a=y8SJrmAIhrHZMsIpjn4&s=19\n클로드로 레벤트 알푀게가 증명한 것보다 더 확장된\n리만가.설(참고로 알푀게는 본인의 방식을 확장하면 extended버전도 증명 가능할거라 예상했는데 이게 맞다면 실제로 그렇게 된 셈)",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a4311eb2d3c3a1e09224715ebf068a3c7a79d24218fd68723197208f3634c7a80a50fdd958f1bd189"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78c2cff7ed20cfc997465cd4597925e3e69cb407e1bdf2dfa5d34a0a0914d695af360c9c0dedb30efc8f68fcb950579a17c759b65dc570bc6addcc",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78c2cdf0ed2dcbc19b425fdf592377e2af95aef63d5196ae3c3e1e27253115fb3b657d1d00828b3be51a63af8cb622391ea9e4b32c80af89eba91f",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78c2c9f0e128cbc89a4453dc597e22b670d84d6e7688618a9fadc59b4ad0f0375dbeb6a8cf3eedc472865d61f80b3fc39eb3f528dd289a84816db4"
       ]
     },
     {
-      "id": "thesingularity_648c576dcb90",
+      "id": "thesingularity_f2d52f67e070",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "일단 우리나라 은행들은 다 뚫릴거같은데",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569628&exception_mode=recommend&page=1",
+      "title": "미쳐버린 오푸스 5.6 루머 근황",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570233&exception_mode=recommend&page=1",
       "author": "ㅇㅇ",
-      "time": "2026-11-29 22:50:09",
+      "time": "2026-11-30 07:47:02",
+      "likes": "34",
+      "comments": "31",
+      "content": "https://x.com/dummerspast39/status/2127111149833572522\n올린놈이 만든 종합벤치인데 신뢰도 낮은 수준을 넘어 주작냄새가 풀풀나지만 몬가 그럴듯한 수치\nhttps://x.com/Ainthropos/status/2127051476904063206\n2시간 작업, 울트라 주간사용량 단 1% 사용?\n퀄리티도 말이 안되는데 사용량이 버그 수준\nhttps://x.com/RezAIT00/status/2127022279129251923\n이건 소넷 5.6의 미쳐버린 카피 능력\n소넷 5.6이 오푸스 5.5까지 찢는건 확정이고 과연 페이블 5.2도 찢을지\nhttps://x.com/andreysuperior/status/2127073670430445753\n페이블 5.2 찢김\n구름, 안개같은 볼류메트릭, 파티클 효과 차이부터 광원, 질감 디테일에서 개쳐발림\n이미 페이블 5.2가 지피티 6.2, 제미나이 4 개쳐바르고 있었는데 이걸 또 한번 개쳐바름\nhttps://x.com/pr0mptcat/status/2127084673738133825\nhttps://x.com/BreezeOg1/status/2126663649460654106\n오오푸스 개찢기는중\nhttps://x.com/N1njaCodex/status/2127134354958668129\nhttps://x.com/pr0mptcat/status/2126981012001288440\nhttps://x.com/semichenkko/status/2126422075162402821\n6.2 아스트라 찢기는중\nhttps://x.com/0xRhinoX/status/2127113254552113269\n우리 네온 귀엽죠?",
+      "images": []
+    },
+    {
+      "id": "thesingularity_8b3329b59ff8",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "속보) 념글간 암호학 떡밥 별일 아닌듯",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570148&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-11-30 04:31:13",
       "likes": "30",
-      "comments": "16",
-      "content": "우리나라 은행 보안 ㅂㅅ\n은행 어플 ㅂㅅ아니냐?\n공인인증 체계 ㅈ같은건 여전하고\n내부에 고인물 틀딱들 존나많고\n애초에 앱 개발을 외주로 시작해서\n앱이 레거시 덩어리 일텐데\n하.. 돈 다빼야하나\n- dc official App",
+      "comments": "14",
+      "content": "념글에 올라간 위원회 멤버 소속인\nV\ninod Vaikuntanathan 가 트윗을 올렸음\n아예 대놓고 지금 도는 떡밥에 관해서 과장이라고 말함\n그런 의도로 만든게 아니니\n근들갑 떨지 말라고 위원회 소속이 얘기\n추가로 위원회 링크 올려준 당사자도 추가 트윗으로\n위원회 의도에 대해 더 자세하게 설명\n번역이 저런거지 원문은 'just'라고 단지 위기 대책을 위해 만든거라고 강조했음\n요약 하자면 별일없다 ㅇㅇ",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51b91c4c7132c195fdaca93b335c3284bb203e2fd6864d097f78c3ed732d6efa5c8"
-      ]
-    },
-    {
-      "id": "thesingularity_cca2fdfa9e7b",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "야 암튼 일단 은행 가서 돈 싸그리 다 빼왔음;;;",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569577&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-11-29 22:35:57",
-      "likes": "32",
-      "comments": "18",
-      "content": "휴 큰일날뻔",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a4311eb283c3a1e062f4619edf068a0caff5165fc7fc17d2247350dde11b3f11c3e1a"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba2d1e1697afe0f40257d753818f0b27eef87dbc1ed1966032927c85a7d25d67ba2d6f",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba28118350b331734d3eb34e8fb35d54e5f30734a2b3998828bad05d056ac43d81b00995ac8cdb652ba47e14ad0abe9163957ce80b3335c66ddca5ab8a0e473c99b504",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba2f10b75ea72cf995a71d29f3d0acc019db67d7e6e474674bf2add113cba6d758d9fba2bc28b86a445b37be06cb0757f530c311fc",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba2e187aca1c837680d92c9b086ab04e6cc93bacf0fc98edc942084ca95bb1df32d72df91ee5dbf78ecd538d7f2ee6aa24d726bdf3"
       ]
     },
     {
@@ -318,30 +326,133 @@
       "images": []
     },
     {
-      "id": "ruli_ai_e7006cab5f92",
-      "source": "루리웹 IT·AI",
+      "id": "thesingularity_ae46ab77f140",
+      "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "바이트댄스, AI 에이전트 강화학습 도구 라미나 공개",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360140",
-      "author": "",
-      "time": "2026.11.28",
-      "likes": "",
-      "comments": "",
-      "content": "GPU 사용 시간 64% 절감",
-      "images": []
+      "title": "아마존, 구글, 넷플릭스, oai 등 20억건의 비밀번호 유출",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570059&exception_mode=recommend&page=1",
+      "author": "회색",
+      "time": "2026-11-30 02:04:23",
+      "likes": "17",
+      "comments": "29",
+      "content": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/\nMassive Password Leak Exposes Nearly 2 Billion Login Records, Including Amazon, Google, Netflix, And PayPal Credentials; Even 2FA May Not Be Enough\nA massive password leak exposes nearly 2 billion login records, including Google, Amazon, Netflix, and PayPal credentials, alongside stolen session tokens.\nwccftech.com\n약 20억 개의 계정 정보가 암호화나 비밀번호 보호 없이 온라인에 노출되었으며,\n그중 6억 8백만 건 이상이 Gmail 관련 기록인 것으로 나타났습니다\n.\nExpressVPN과 공동으로 발표한 파울러의 연구에 따르면 , 해당 데이터베이스에는 8,471개의 민감한 정보 폴더가 포함되어 있었으며, 이는 연구원이 지금까지 발견한 가장 큰 규모의 자격 증명 유출 사건으로, 이전에 발견했던 1억 4,900만 건의 로그인 기록 유출 사건보다 13배 이상 큰 규모입니다 .\n가장 주목할 만한 결과는 다음과 같은 추정 기록 건수입니다.\nGmail: 6억 848만 명\n구글 서비스: 1억 1428만 명\n페이스북: 8801만 명\n로블록스: 4173만\n아마존: 3664만\nX(트위터): 3289만\n인스타그램: 3107만 팔로워\n디1스3코드: 2076만\n넷플릭스: 1983만\n유튜브: 1788만\n페이팔: 1515만\n마이크로소프트: 1293만\n스포티파이: 1021만\n비밀번호를 변경하는 것만으로는 충분하지 않을 수 있습니다. 도난당한 세션 토큰으로 이중 인증을 우회할 수 있기 때문입니다.\n파울러가 발견한 내용 중 가장 우려스러운 점은 유출된 정보가 일반적인 사용자 이름과 비밀번호를 훨씬 넘어선다는 사실일 것입니다.\n약 40만 건의 문서는 피해자의 기기에서 브라우저 쿠키, 세션 토큰, 시스템 정보 및 애플리케이션 데이터를 포함한 광범위한 정보를 수집할 수 있는 더욱 정교한 악성 소프트웨어에서 유래한 것으로 보입니다 .\nMITRE ATT&CK 사이버 보안 프레임워크 에 명시된 바와 같이 , 탈취된 인증 쿠키는 공격자가 추가적인 2FA 인증을 완료하지 않고도 이미 인증된 사용자를 사칭할 수 있도록 허용할 가능성이 있습니다 .\n따라서 기기가 해킹당했다고 의심되는 사용자는 다음과 같은 몇 가지 예방 조치를 취해야 합니다.\n감염 가능성이 있는 기기를 검사하고 철저히 치료하십시오.\n유출된 비밀번호는 신뢰할 수 있는 다른 기기를 사용하여 변경하십시오.\n활성 로그인 세션을 취소하고 알 수 없는 장치를 제거합니다.\n각 온라인 서비스마다 강력하고 고유한 비밀번호를 사용하세요.\n가능한 모든 곳에서 다단계 인증을 활성화하십시오.\nAI 플랫폼도 포함되었는데, 약 186만 건의 OpenAI 관련 기록, 41만 3천 건의 ChatGPT 관련 기록, 그리고 9,500건의 Anthropic의 Claude 관련 기록이 있었습니다 .\n흥미롭게도 해당 데이터베이스에는 .gov 이메일 주소 와 관련된 약 6,142만 건의 기록 도 포함되어 있어 정부 기관에 미칠 수 있는 잠재적 영향을 강조합니다.\n이 수치는 반드시 고유 사용자 수나 현재 유효한 자격 증명을 나타내는 것은 아니라는 점을 강조할 필요가 있습니다 . 데이터 세트에는 중복 항목, 오래된 비밀번호, 이전에 유출된 정보가 포함될 수 있기 때문입니다 .\n더욱이, 앞서 언급된 회사들의 내부 시스템이 직접적으로 침해당했다는 증거는 없습니다 . 오히려 해당 데이터는 정보 탈취 악성 소프트웨어를 통해 수집된 데이터를 포함하여 여러 출처에서 수집된 것으로 보입니다.",
+      "images": [
+        "https://cdn.wccftech.com/wp-content/uploads/2026/11/FI-85.jpg",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baa2516862a5a38912b7cc33dadee85c497ebf5dce7a1be",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914bac231e812b593e91237ec33eaf401b069fb0e16dcf04bc"
+      ],
+      "is_cross_hot": false
     },
     {
-      "id": "ruli_ai_bdd57a4498b7",
-      "source": "루리웹 IT·AI",
-      "category": "활용법·팁",
-      "title": "“젠슨 황 불륜 상대와 연계된 중국 데이터센터에 엔비디아 블랙웰 설치”",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360139",
-      "author": "",
-      "time": "2026.11.28",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": []
+      "id": "thesingularity_ba3d48761f0f",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "오픈ai 직원 이놈 심상치 않구나..",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569831&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-11-29 23:51:54",
+      "likes": "18",
+      "comments": "10",
+      "content": "떡밥 좀 그만..!!\n- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a437c852f3c3e1a0a2a4b1ced9955f3cab4a5894644cd8cfc5a9ac60869f388242039",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a437c83213e34140b2f4a14ee9953a4c4ac27b8d1087a8152d9d0450022195b1cd45b"
+      ],
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_803adfcc1f4f",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "호들갑 떨지마 이년들아 암호 안뚫려",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569830&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ(221.154)",
+      "time": "2026-11-29 23:51:50",
+      "likes": "73",
+      "comments": "39",
+      "content": "만일 뚫린다해도 니들은 집에서 특갤이나 해\n나머지는 알트만 오빠한테 맡기고 집에서 발뻗고 편히자",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7fa283f1e2394f9a17b726c1b93f569e31460d469c23e3bbd8d827055b7912091eb88"
+      ],
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_845e2c7e356c",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "특이점에 대비하는 우리들의 자세",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569817&exception_mode=recommend&page=1",
+      "author": "황혼의시간",
+      "time": "2026-11-29 23:50:03",
+      "likes": "38",
+      "comments": "5",
+      "content": "양치 잘하고 하루에 7천보 걷고\n허리펴고 잠잘자고 밥 제때 챙겨먹기\ndon't die",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a437c862c3e3d190923491ced9902abc01f701f76ecfa88fa4ba40055f9808c8a1cf4996b6afcfa"
+      ],
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_9d37ef30f23f",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "지난 인류가 너무 안타깝고 불쌍함",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569764&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ(220.79)",
+      "time": "2026-11-29 23:34:34",
+      "likes": "35",
+      "comments": "49",
+      "content": "우리는 앞으로 수천년 수만년 억겁의 세월을 엘프마냥\n유유자적하게 즐기면서 유희하면서 살아갈수 있고\n그동안 인류사를 쌓아온 지난 수천년의\n과학자 예술가 군인 문학가를 비롯한 평범한 사람들은\n이런 시대를 느끼지 못하고 그저 사그라들었다는게",
+      "images": [],
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_ee98ad6044de",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "ㅉㅉ 암호학 풀려도 상관없는 이유다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569750&exception_mode=recommend&page=1",
+      "author": "송타",
+      "time": "2026-11-29 23:29:46",
+      "likes": "37",
+      "comments": "27",
+      "content": "- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a4311eb2d3c3a1e09224715ebf068a3c7a79d24218fd68723197208f3634c7a80a50fdd958f1bd189"
+      ],
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_648c576dcb90",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "일단 우리나라 은행들은 다 뚫릴거같은데",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569628&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-11-29 22:50:09",
+      "likes": "30",
+      "comments": "16",
+      "content": "우리나라 은행 보안 ㅂㅅ\n은행 어플 ㅂㅅ아니냐?\n공인인증 체계 ㅈ같은건 여전하고\n내부에 고인물 틀딱들 존나많고\n애초에 앱 개발을 외주로 시작해서\n앱이 레거시 덩어리 일텐데\n하.. 돈 다빼야하나\n- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51b91c4c7132c195fdaca93b335c3284bb203e2fd6864d097f78c3ed732d6efa5c8"
+      ],
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_cca2fdfa9e7b",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "야 암튼 일단 은행 가서 돈 싸그리 다 빼왔음;;;",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1569577&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-11-29 22:35:57",
+      "likes": "32",
+      "comments": "18",
+      "content": "휴 큰일날뻔",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b67a7ebb7e3829be8c74219b3785357dfaa7bb7a4311eb283c3a1e062f4619edf068a0caff5165fc7fc17d2247350dde11b3f11c3e1a"
+      ],
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_c1800129956c",
@@ -1508,102 +1619,6 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b6757ebb953a608dbe1a446f248d5117d6556d0fa4d8eef0c4cfae6c45484c6e7fd0b2132bfadbefbfb34461bc429e99fee70dc8",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b6757ebb953a608dbe1a446f248d5117d655660c05d8489148d36b3b22fe7ffa5fdae64b8c2d7fe71ea7258870d6119d45c5b70d"
       ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_cb4ef3613b96",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "인간이 읽을 수 있는 1200쪽 리만가설 논문 등장",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1563057&exception_mode=recommend&page=1",
-      "author": "ㅇㅇㅇ",
-      "time": "2026-11-26 20:47:14",
-      "likes": "23",
-      "comments": "9",
-      "content": "https://x.com/nasqret/status/2125887047340609892?a=6WkWZXkKW4nxX0mAtBM&s=19\n이번에 압축된 코드를 기반으로 하고\n저번에 얘기 나온 논문과 달리\n압축된 린 코드 전체에 대해 커버하고 있다네요\nhttps://nasqret.github.io/riemann-rev/writeup/handout.pdf\n링크는 여기에\n참고로 컴퓨터과학/정수론 쪽 교수고\n프론티어 매쓰 출제진이기도 해서 수학이든 ai이해도쪽이든 여러모로 믿을만한 사람임",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b6757ebb953a608dbe1a446f248d5117d655295d17b3b419286151f84bc9b71a444944d5061777b7141e88f7c6a4a0b9c5ea5327e70675fb688f355dce8a29f9128ee6e5c447dc0e706f"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_87821b9266dd",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "특갤 관측소를 소개합니다.",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1563052&exception_mode=recommend&page=1",
-      "author": "송타",
-      "time": "2026-11-26 20:46:14",
-      "likes": "30",
-      "comments": "41",
-      "content": "1. 어떤 사이트인가요?\n샘 알트만, 다리오 아모데이, 데미스 하사비스 같은 분들이 X에 글을 올리거나 회사에서 발표가 나오면,\n그것을 바로 가져와 한국어로 번역하고 비전문가도 이해할 수 있게 풀어서 올려 주는 사이트입니다.\n2. 어디서 소식을 가져오나요?\n- X 계정 215개 (OpenAI, 앤트로픽, 구글 딥마인드, 메타, xAI 소속 연구자와 직원, 얀 르쿤 등)\n- 각 회사의 공식 블로그\n- 언론사 10곳 (뉴욕타임스, 블룸버그, 파이낸셜타임스, BBC, 한국경제 등)\n3. 읽는법\n- 글마다 딱지가 붙습니다: 공식 발표 / 본인 발언 / 연구 / 보도 / 전달 / 루머\n확인되지 않은 소문은 반드시 \"루머\"로 표시해서 올립니다.\n- 글마다 규모를 1~5단계로 매깁니다 (소소한 소식 ~ 역사에 남을 일).\n- 원문의 사진과 영상을 그 자리에서 바로 볼 수 있고, 원문 링크는 모든 글에 붙어 있습니다.\n- 새로고침하지 않아도 새 글이 실시간으로 올라옵니다.\n- 인물별 모아 보기, 예측 장부(누가 언제 무엇을 예측했는지), 하루 요약, 용어 사전이 있습니다.\n- 가입이나 로그인은 없고, 쿠키도 심지 않습니다.\n4. 누가 쓰나요 ?\n글은 사람이 아니라 AI(클로드)가 씁니다. 소식인지 가려내는 역할, 번역하고 해설하는 역할,\n원문과 대조해 검토하는 역할을 나누어 맡겼습니다.\n그래도 AI가 쓴 글이라 틀릴 수 있으니, 중요한 내용은 꼭 원문을 확인해 주시기 바랍니다.\n5. 한계 (미리 말씀드립니다)\n1. 편집국은 제가 직접 켜야 돌아갑니다.\n소식을 모으는 일은 서버가 계속 하지만, 번역과 해설을 쓰는 AI 편집국은 제 개인 컴퓨터에서 돌아갑니다.\n제가 컴퓨터를 켜고 편집국을 켜 두었을 때만 새 글이 올라오고, 꺼져 있는 동안에는 올라오지 않습니다.\n꺼져 있던 동안의 소식을 나중에 몰아서 올리지도 않습니다.\n2. 제 개인 구독 사용량 안에서만 돌아갑니다.\n따로 돈을 들인 서비스가 아니라 제 클로드 구독 사용량으로 돌리고 있습니다.\n사용량이 다 차면 다시 풀릴 때까지 편집국이 쉬게 되고, 그동안은 새 글이 올라오지 않습니다.\n3. 지금 편집국이 켜져 있는지는 사이트에서 바로 확인하실 수 있습니다.\n첫 화면 맨 위, 메뉴 바로 아래 줄에 이렇게 표시됩니다.\n\"관측 중 · 계정 215 · 오늘 기록 ○○ · 마지막 수집 ○○:○○ · 편집국 켜짐\"\n맨 끝의 \"편집국\" 옆 글자를 보시면 됩니다.\n- 켜짐: 지금 일하는 중입니다. 새 소식이 올라옵니다.\n- 꺼짐: 제가 꺼 둔 상태입니다. 새 글이 올라오지 않습니다.\n- 한도 대기: 사용량이 다 차서 쉬는 중입니다.\n혼자 만들어서 부족한 점이 많을 것입니다. 편하게 둘러봐 주시면 감사하겠습니다.\n메뉴의 \"놀이터\" 와 \"특네마\" 는 이전에 만들어 둔 게임들입니다.\n웹사이트 :\nhttps://ssingularitygames.com/\n특이점 관측소\nAI 소식을 올라오는 대로 옮기고, 누구나 알아듣게 풀어 둡니다\nssingularitygames.com",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fa9450f4bcde888314b6dc5b7b84412399e76ddb52c541f8e311f9b4d64092c6fd9106ba68897c74e5c8486bdc",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fa9450f4bcde888314b6dc5b7b84412399e76ddb52c542f9e612f1b1dd4b91cdfdc45700a958dc3950991a1434",
-        "https://nstatic.dcinside.com/dc/w/images/minorbg.png"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_ded132086605",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "내년 물리병목 해결되면 광화문에서 보추돌핀팬츠입고인증함",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1563051&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-11-26 20:45:50",
-      "likes": "20",
-      "comments": "14",
-      "content": "제로투도 출수있음\n애초에 공장짓는것만 1년이 부족해",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132c1e5fd1c891b23fc4e1ba817c7a12246429be81ba8fa240f6b984a362f4f8774f9610da"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_b0196043a180",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "그러네 작년까지만 해도 리만가설 올해 풀릴거라고 예상한새끼 얼마나 된다고",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1563035&exception_mode=recommend&page=1",
-      "author": "몬스터제로",
-      "time": "2026-11-26 20:39:33",
-      "likes": "23",
-      "comments": "15",
-      "content": "1년 안에 물리적 병목 해결 안된다고 장담할수 있나\n틀리면 여장하고 특갤에 인증할래?",
-      "images": [
-        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b65fe8266eadc328cfdea5b74810026b505984e855629061810d4d06195f505e32f50a01ebde91189efb0e56e5846c72"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_36f0cc92cb74",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "수학과 코딩의 종말은 예측했우..",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1563030&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-11-26 20:39:03",
-      "likes": "26",
-      "comments": "10",
-      "content": "이것도 모르다니.. 허접 유입들은 앞으로 본좌를 센빠이라고 부르도록",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fa9450f4bcde888314b6dc5b7b84412399e76ddb52c547fae416f8b0db4090c7fdc557e8d45fa5d320b19451d1"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_d184a13bf779",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "와 근데 외부 커뮤들 진짜 싹다 골대 옮겼네",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1561727&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-11-26 12:15:53",
-      "likes": "22",
-      "comments": "14",
-      "content": "ai 직업 대체 택도 없다, agi 정신병이다가 90%이상이었는데 이제 얘네들은 싹 날라갔고\n이제 ai로 대체는 되지만 100% 디스토피아다, 왜 나눠주냐가 90% 이상임\n디스토피아로 싹다 골대 옮겼음 ㅋㅋㅋㅋㅋ",
-      "images": [],
       "is_cross_hot": false
     }
   ]
