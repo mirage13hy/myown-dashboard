@@ -378,23 +378,25 @@ def run() -> dict[str, Any]:
     ]
 
     prev_by_source = load_previous_posts("community_hot.json")
-    all_posts: list[dict[str, Any]] = []
+    fresh_posts: list[dict[str, Any]] = []
+    cached_posts: list[dict[str, Any]] = []
     source_status: dict[str, str] = {}
 
     with make_client() as client:
         for name, fn in scrapers:
             try:
                 items = [p for p in fn(client) if not is_noise_post(p.get("title", ""), p.get("author", ""), p.get("time", ""))]
-                all_posts.extend(items)
+                fresh_posts.extend(items)
                 source_status[name] = f"ok ({len(items)})"
             except Exception as exc:
                 cached = prev_by_source.get(name, [])
                 if cached:
-                    all_posts.extend(cached)
+                    cached_posts.extend(cached)
                     source_status[name] = f"cached ({len(cached)}, {type(exc).__name__})"
                 else:
                     source_status[name] = f"error: {type(exc).__name__}"
 
+    all_posts = fresh_posts + cached_posts
     merged_posts = merge_posts(all_posts, prev_by_source, max_total=120)
     cross_topics = detect_cross_topics(merged_posts[:80])
     payload = {

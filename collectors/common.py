@@ -2,6 +2,7 @@ import hashlib
 import json
 import os
 import re
+import time
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -11,6 +12,18 @@ import httpx
 
 KST = timezone(timedelta(hours=9))
 DATA_DIR = Path(__file__).resolve().parent.parent / "public" / "data"
+
+_LAST_GEMINI_CALL_TS = 0.0
+
+
+def gemini_throttle(min_interval: float = 7.5) -> None:
+    """Gemini API 호출 간격을 강제해 RPM을 8회 이하(한도 15 대비 여유)로 유지합니다."""
+    global _LAST_GEMINI_CALL_TS
+    now = time.monotonic()
+    wait = min_interval - (now - _LAST_GEMINI_CALL_TS)
+    if wait > 0:
+        time.sleep(wait)
+    _LAST_GEMINI_CALL_TS = time.monotonic()
 
 DEFAULT_HEADERS = {
     "User-Agent": (
@@ -61,12 +74,26 @@ def make_client(timeout: float = 12.0) -> httpx.Client:
 
 
 def normalize_time_str(raw: str) -> str:
-    """HH:MM만 있는 경우 수집 시점의 KST 날짜(YYYY-MM-DD)를 붙여 날짜+시간으로 통일합니다."""
+    """상대 시간('1 시간 전')이나 HH:MM만 있는 경우 정확한 KST 날짜+시간(YYYY-MM-DD HH:MM)으로 통일합니다."""
     s = (raw or "").strip()
     if not s:
         return ""
-    today = now_kst().strftime("%Y-%m-%d")
-    year = now_kst().strftime("%Y")
+    now = now_kst()
+    today = now.strftime("%Y-%m-%d")
+    year = now.strftime("%Y")
+
+    # 상대 시간: "1 시간 전", "25분 전", "방금 전"
+    if "방금" in s:
+        return now.strftime("%Y-%m-%d %H:%M")
+    m_min = re.search(r"(\d+)\s*분\s*전", s)
+    if m_min:
+        return (now - timedelta(minutes=int(m_min.group(1)))).strftime("%Y-%m-%d %H:%M")
+    m_hr = re.search(r"(\d+)\s*시간\s*전", s)
+    if m_hr:
+        return (now - timedelta(hours=int(m_hr.group(1)))).strftime("%Y-%m-%d %H:%M")
+    m_day = re.search(r"(\d+)\s*일\s*전", s)
+    if m_day:
+        return (now - timedelta(days=int(m_day.group(1)))).strftime("%Y-%m-%d %H:%M")
 
     # 이미 YYYY-MM-DD HH:MM 형태
     m_full = re.search(r"(20\d{2})[.-/](\d{1,2})[.-/](\d{1,2})\s+(\d{1,2}:\d{2})", s)
@@ -93,10 +120,47 @@ def normalize_time_str(raw: str) -> str:
     return s
 
 
+def is_post_expired(post: dict[str, Any], max_age_hours: int = 36) -> bool:
+    """수집된 지 max_age_hours 이상 지난 묵은 캐시 글을 걸러냅니다."""
+    now = now_kst()
+    # 1) collected_at 기준 검사
+    c_at = post.get("collected_at", "")
+    if c_at:
+        try:
+            dt = datetime.fromisoformat(c_at)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=KST)
+            if (now - dt).total_seconds() > max_age_hours * 3600:
+                return True
+        except ValueError:
+            pass
+
+    # 2) time 문자열에 YYYY-MM-DD가 있으면 검사
+    t_str = post.get("time", "")
+    m = re.search(r"(20\d{2})[.-/](\d{1,2})[.-/](\d{1,2})(?:\s+(\d{1,2}):(\d{2}))?", t_str)
+    if m:
+        try:
+            hh = int(m.group(4)) if m.group(4) else 0
+            mm = int(m.group(5)) if m.group(5) else 0
+            dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), hh, mm, tzinfo=KST)
+            if (now - dt).total_seconds() > max_age_hours * 3600:
+                return True
+        except ValueError:
+            pass
+
+    # 3) 과거에 '1 시간 전' 같은 상대시간 그대로 얼어붙어 있고 collected_at도 없는 레거시 캐시는 만료 처리
+    if not c_at and ("전" in t_str):
+        return True
+    return False
+
+
 def save_json(filename: str, payload: dict[str, Any]) -> Path:
+    now_iso = now_kst().isoformat(timespec="seconds")
     for p in payload.get("posts", []):
         if p.get("time"):
             p["time"] = normalize_time_str(p["time"])
+        if not p.get("collected_at"):
+            p["collected_at"] = now_iso
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     out = DATA_DIR / filename
@@ -120,8 +184,8 @@ def save_json(filename: str, payload: dict[str, Any]) -> Path:
     return out
 
 
-def load_previous_posts(filename: str) -> dict[str, list[dict[str, Any]]]:
-    """수집 실패 시 직전 성공 데이터를 소스별로 보존하기 위해 기존 JSON을 읽습니다."""
+def load_previous_posts(filename: str, max_age_hours: int = 36) -> dict[str, list[dict[str, Any]]]:
+    """수집 실패 시 직전 성공 데이터를 소스별로 보존하되, max_age_hours 지난 묵은 캐시는 자동 폐기합니다."""
     path = DATA_DIR / filename
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     if not path.exists():
@@ -130,7 +194,7 @@ def load_previous_posts(filename: str) -> dict[str, list[dict[str, Any]]]:
         old = json.loads(path.read_text(encoding="utf-8"))
         for p in old.get("posts", []):
             src = p.get("source")
-            if src:
+            if src and not is_post_expired(p, max_age_hours=max_age_hours):
                 grouped[src].append(p)
     except Exception:
         pass
@@ -221,6 +285,7 @@ def _detect_cross_topics_ai(posts: list[dict[str, Any]], max_topics: int = 5) ->
 
     for model_name in ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite"):
         try:
+            gemini_throttle(7.5)
             resp = client.models.generate_content(
                 model=model_name,
                 contents=prompt,

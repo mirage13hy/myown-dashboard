@@ -9,11 +9,11 @@ import feedparser
 import yfinance as yf
 from youtube_transcript_api import YouTubeTranscriptApi
 
-from collectors.common import DATA_DIR, make_client, make_post_id, now_kst_str, save_json
+from collectors.common import DATA_DIR, gemini_throttle, make_client, make_post_id, now_kst_str, save_json
 
 YOUTUBE_CHANNELS = [
-    ("슈카월드", "https://www.youtube.com/@syukaworld/videos", 4),
-    ("김지윤의 지식play", "https://www.youtube.com/@Kjy_Play/videos", 4),
+    ("슈카월드", "https://www.youtube.com/@syukaworld/videos", 8),
+    ("김지윤의 지식play", "https://www.youtube.com/@Kjy_Play/videos", 8),
 ]
 
 MARKET_TICKERS = [
@@ -52,6 +52,7 @@ def _summarize_market_with_gemini(market_lines: list[str], headlines: list[str])
             "[최신 경제 뉴스 헤드라인]\n" + "\n".join(f"- {h}" for h in headlines)
         )
         client = genai.Client(api_key=api_key)
+        gemini_throttle(7.5)
         resp = client.models.generate_content(
             model="gemini-3.5-flash-lite",
             contents=prompt,
@@ -117,6 +118,7 @@ def _summarize_video_with_gemini(channel_name: str, title: str, video_url: str, 
     )
     for model_name in ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite"):
         try:
+            gemini_throttle(7.5)
             resp = client.models.generate_content(
                 model=model_name,
                 contents=[
@@ -135,6 +137,7 @@ def _summarize_video_with_gemini(channel_name: str, title: str, video_url: str, 
     if transcript:
         for model_name in ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite"):
             try:
+                gemini_throttle(7.5)
                 resp = client.models.generate_content(
                     model=model_name,
                     contents=f"{prompt}\n\n자막:\n{transcript[:8000]}",
@@ -235,8 +238,24 @@ def _load_cached_summaries() -> dict[str, str]:
     return cache
 
 
+def _load_previous_videos() -> list[dict[str, Any]]:
+    path = DATA_DIR / "economy_briefing.json"
+    if not path.exists():
+        return []
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+        return old.get("videos", [])
+    except Exception:
+        return []
+
+
 def _fetch_all_videos() -> list[dict[str, Any]]:
-    cached = _load_cached_summaries()
+    prev_videos = _load_previous_videos()
+    cached = {
+        v["id"]: v["content"]
+        for v in prev_videos
+        if v.get("category") == "AI 요약" and v.get("id") and v.get("content")
+    }
     by_channel: list[list[dict[str, Any]]] = []
     for channel_name, channel_url, limit in YOUTUBE_CHANNELS:
         ch_videos: list[dict[str, Any]] = []
@@ -253,8 +272,6 @@ def _fetch_all_videos() -> list[dict[str, Any]]:
                 summary = _summarize_video_with_gemini(channel_name, title, link, video_id)
                 if not summary and video_id:
                     transcript = _fetch_transcript(video_id)
-                if summary:
-                    time.sleep(1.0)
 
             content = summary or (
                 "[AI 요약을 위해 GEMINI_API_KEY 설정이 필요합니다 — 아래는 자막 일부입니다]\n\n"
@@ -277,14 +294,27 @@ def _fetch_all_videos() -> list[dict[str, Any]]:
             })
         by_channel.append(ch_videos)
 
-    # 두 채널 영상이 '전체'에서도 골고루 보이도록 번갈아 배치
+    # 두 채널 영상이 '전체'에서도 골고루 보이도록 번갈아 배치 + 과거 요약 영상 최대 60개까지 누적 유지
     interleaved: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
     max_len = max((len(lst) for lst in by_channel), default=0)
     for idx in range(max_len):
         for lst in by_channel:
             if idx < len(lst):
-                interleaved.append(lst[idx])
-    return interleaved
+                v = lst[idx]
+                if v["id"] not in seen_ids:
+                    seen_ids.add(v["id"])
+                    interleaved.append(v)
+
+    for old_v in prev_videos:
+        oid = old_v.get("id")
+        if oid and oid not in seen_ids:
+            seen_ids.add(oid)
+            interleaved.append(old_v)
+            if len(interleaved) >= 60:
+                break
+
+    return interleaved[:60]
 
 
 def run() -> dict[str, Any]:

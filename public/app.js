@@ -1,4 +1,4 @@
-const DEAL_CATEGORIES = ["AI·구독", "디지털·가전", "상품권·이용권", "항공·여행"];
+const DEAL_CATEGORIES = ["AI·구독", "게임·콘솔", "디지털·가전", "상품권·이용권", "항공·여행"];
 const LOCAL_SCRAP_KEY = "myown_dash_scraps_v1";
 const PIN_AUTH_KEY = "myown_dash_pin_exp_v1";
 const PIN_HASH = "d2c3f2c1"; // lightweight gate for static Pages hosting
@@ -122,6 +122,8 @@ async function toggleScrap(post) {
     source: post.source || "슈카월드",
     category: post.category || "",
     time: post.time || "",
+    content: post.content || "",
+    images: post.images || [],
   };
 
   try {
@@ -193,7 +195,10 @@ function findPostById(id) {
     ...(state.redditData.posts || []),
     ...(state.economyData.videos || []),
   ];
-  return all.find((p) => p.id === id) || null;
+  const found = all.find((p) => p.id === id);
+  if (found) return found;
+  const scrapped = (state.scraps || []).find((s) => s.id === id && s.content);
+  return scrapped || null;
 }
 
 function renderFilters() {

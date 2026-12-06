@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 from collectors.common import (
     DATA_DIR,
     clean_text,
+    gemini_throttle,
     load_previous_posts,
     make_post_id,
     now_kst_str,
@@ -72,6 +73,7 @@ def _translate_to_korean(title: str, body: str) -> tuple[str, str, bool]:
 
     for model_name in ("gemini-3.1-flash-lite", "gemini-3.5-flash-lite"):
         try:
+            gemini_throttle(7.5)
             resp = client.models.generate_content(model=model_name, contents=prompt)
             raw = (resp.text or "").strip()
             m = re.search(r"\{.*\}", raw, re.S)
