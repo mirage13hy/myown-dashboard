@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06 11:52",
+  "updated_at": "2026-12-06 20:02",
   "source_status": {
-    "r/OutOfTheLoop": "ok (5, arctic)",
+    "r/OutOfTheLoop": "cached (5, HTTPStatusError)",
     "r/news": "cached (5, HTTPStatusError)",
     "r/worldnews": "ok (5, arctic)",
     "r/technology": "ok (5, arctic)",
@@ -21,7 +21,8 @@
       "comments": 458,
       "content": "엘러스-단로스 협회에 대한 반발 사태가 어떻게 돌아가고 있는 건가요? hEDS(과운동성 엘러스-단로스 증후군)/HSD(과운동성 스펙트럼 장애)의 개정된 분류 기준 때문에 걱정하고 화가 난 사람들 의 댓글과 게시글이 계속 눈에 띄네요. 아주 심각한 일인 것 같습니다. 무슨 일인지 저에게 알기 쉽게 설명해 주실 분 있나요?\n\nhttps://www.instagram.com/p/DfiD5kWl9VG/\n\n---\n[원문 제목] What's going on with the Ehlers Danlos Society backlash?",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_news_c5ee5fe22478",
@@ -35,21 +36,23 @@
       "comments": 1233,
       "content": "기밀 정보 부주의에 따른 존 볼턴의 징역 6개월 선고 관련 기사입니다.\n\n---\n[원문 제목] John Bolton sentenced to six months in prison for mishandling classified information",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_worldnews_95a7cb610b73",
+      "id": "reddit_worldnews_88f5ff4df0d3",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
-      "title": "헤그세스, 우크라이나 핵심 무기 지원 지연의 배후라는 소식통의 증언",
-      "url": "https://www.reddit.com/r/worldnews/comments/1ydeuyj/hegseth_is_behind_delays_in_sending_critical/",
-      "author": "Marketmanipulator941",
-      "time": "2026-12-05 19:37",
-      "likes": 13679,
-      "comments": 314,
-      "content": "소식통에 따르면 헤그세스가 우크라이나에 대한 핵심 무기 전달을 지연시키는 데 관여하고 있다고 합니다.\n\n---\n[원문 제목] Hegseth is behind delays in sending critical weaponry to Ukraine, sources say",
+      "title": "러시아 라브로프 외무장관, 우크라이나의 나토 가입은 '결코' 받아들일 수 없다고 밝혀",
+      "url": "https://www.reddit.com/r/worldnews/comments/1ydk0tm/moscow_will_never_accept_ukrainian_nato/",
+      "author": "theslothening",
+      "time": "2026-12-06 00:10",
+      "likes": 5910,
+      "comments": 1207,
+      "content": "러시아의 세르게이 라브로프 외무장관은 러시아가 우크라이나의 북대서양조약기구(NATO) 가입을 절대 용납하지 않을 것이라는 입장을 재확인했습니다.\n\n---\n[원문 제목] Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_technology_351eb504cf50",
@@ -59,25 +62,27 @@
       "url": "https://www.reddit.com/r/technology/comments/1ydp488/president_initially_demanded_50_of_nvidias_china/",
       "author": "MoneyLibrarian9032",
       "time": "2026-12-06 03:50",
-      "likes": 30911,
-      "comments": 2176,
+      "likes": 40038,
+      "comments": 2535,
       "content": "도널드 트럼프 전 대통령이 재임 시절 엔비디아의 중국 내 칩 매출 중 50%를 요구했었다고 젠슨 황 엔비디아 CEO가 언급했습니다.\n\n---\n[원문 제목] President Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_00b6ee91ccb0",
+      "id": "reddit_LocalLLaMA_279df96fb0b7",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "Qwen 4 루프 모델 출시! LiveCodeBench +18.3점, AIME +6.7점 상승 및 성능 저하 없음 (LoRA 가중치 제로)",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydln4h/qwen_4_is_looped_183_pts_on_livecodebench_67_pts/",
-      "author": "jacek2023",
-      "time": "2026-12-06 01:20",
-      "likes": 361,
-      "comments": 105,
-      "content": "[https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B)\n[https://github.com/jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen)\n27B 모델 관련 이전 논의: [https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/](https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/)\n\n---\n[원문 제목] Qwen 4 Is Looped! +18.3 pts on LiveCodeBench, +6.7 pts on AIME, and Zero Regressions (With Zero LoRA Weights)",
+      "title": "Qwen4-35B-A3B Unbound 학습이 거의 완료되었습니다 — 다른 모든 검열 없는(uncensored) 모델들을 압도하며, 모든 지표에서 기본 모델보다 뛰어난 성능을 보입니다. 역할극(RP) 성능 향상도 매우 강력합니다.",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydtpva/qwen435ba3b_unbound_training_is_almost_complete/",
+      "author": "Turbulent-Sky5396",
+      "time": "2026-12-06 07:14",
+      "likes": 284,
+      "comments": 121,
+      "content": "기대해 주세요. 이번 모델 최적화 작업의 결과물이 얼마나 뛰어난지 저희도 놀라고 있습니다. 언어 관련 문제들을 수정했고 사고(thinking) 과정도 최적화했습니다.\n\n왜 다른 연구소들은 모델을 출시하기 전에 이렇게 다듬지 않는지 의문이네요.\n\n참고로, 저희는 이미 현존하는 최고의 'uncensored inkling 2 mini'를 만들었지만, 이번 모델은 차원이 다른 수준입니다.\n\n---\n[원문 제목] Qwen4-35B-A3B Unbound training is almost complete — it kinda mogs every other uncensored version out there and outperforms the stock model in every axis, extremely strong RP improvement too",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_artificial_5977e3319413",
@@ -91,7 +96,8 @@
       "comments": 166,
       "content": "젠슨 황(Jensen Huang)의 이 놀라운 질타는 미국인들에게 큰 충격을 안기며 모두를 한마음으로 분노하게 만들었지만, 오직 단 한 사람만큼은 그 반응에서 비껴나 있었다.\n\n---\n[원문 제목] Huang’s breathtaking takedown has united America in its disgust – except for one person",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_9214deef90ce",
@@ -105,7 +111,8 @@
       "comments": 83,
       "content": "https://variety.com/2026/film/news/john-wayne-airport-renaming-ron-perlman-cancel-culture-1236965779/\nhttps://apnews.com/article/california-national-forest-john-wayne-trump-8c4479c95543b32f3268c86968526cca\n\n---\n[원문 제목] What is the deal with an airport and national park being renamed because of John Wayne?",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_news_2696067473b4",
@@ -119,91 +126,8 @@
       "comments": 3343,
       "content": "세계보건기구(WHO) 산하의 한 연구 기관이 대마초를 피우는 행위가 암을 유발할 가능성이 있다는 견해를 내놓았습니다.\n\n---\n[원문 제목] WHO research agency says smoking cannabis probably causes cancer",
       "images": [],
-      "translated": true
-    },
-    {
-      "id": "reddit_worldnews_88f5ff4df0d3",
-      "source": "r/worldnews",
-      "category": "세계 주요 이슈",
-      "title": "러시아 라브로프 외무장관, 우크라이나의 나토 가입은 '결코' 받아들일 수 없다고 밝혀",
-      "url": "https://www.reddit.com/r/worldnews/comments/1ydk0tm/moscow_will_never_accept_ukrainian_nato/",
-      "author": "theslothening",
-      "time": "2026-12-06 00:10",
-      "likes": 4050,
-      "comments": 909,
-      "content": "러시아의 세르게이 라브로프 외무장관은 러시아가 우크라이나의 북대서양조약기구(NATO) 가입을 절대 용납하지 않을 것이라는 입장을 재확인했습니다.\n\n---\n[원문 제목] Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
-      "images": [],
-      "translated": true
-    },
-    {
-      "id": "reddit_technology_2163e7ec0033",
-      "source": "r/technology",
-      "category": "AI·테크",
-      "title": "트위치의 신임 CEO, 지난 4년간 MAGA 성향 정치인 및 정치활동위원회(PAC)에 16만 달러 이상 기부",
-      "url": "https://www.reddit.com/r/technology/comments/1yd5e2z/twitchs_new_ceo_donated_more_than_160000_to/",
-      "author": "MarvelsGrantMan136",
-      "time": "2026-12-05 10:37",
-      "likes": 17783,
-      "comments": 902,
-      "content": "트위치의 신임 CEO가 지난 4년 동안 MAGA(Make America Great Again, 도널드 트럼프 전 대통령의 슬로건) 성향의 정치인들과 정치활동위원회(PAC)에 16만 달러 이상을 기부한 사실이 밝혀졌습니다.\n\n---\n[원문 제목] Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-      "images": [],
-      "translated": true
-    },
-    {
-      "id": "reddit_LocalLLaMA_bbc64bc218d9",
-      "source": "r/LocalLLaMA",
-      "category": "AI·테크",
-      "title": "Qwen 2.5 35B-A3B 정말 대단하네요",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydp78j/qwen_4_35ba3b_is_awesome/",
-      "author": "ConfidentDinner6648",
-      "time": "2026-12-06 03:53",
-      "likes": 215,
-      "comments": 67,
-      "content": "Qwen이 파이(Pi)에서 모든 코드를 작성했고, 저는 그저 프롬프트를 입력하고 각 빌드를 테스트하기만 했습니다. 몇 시간 만에 운전 가능한 자동차, 교통량, 경찰 추격전, 터치 컨트롤이 포함된 플레이 가능한 3D 웹 게임을 만들 수 있었어요.\n\n이 작업은 RTX 2070 노트북 GPU(8GB VRAM)가 장착된 여분의 PC에서 로컬로 구동되었으며, 평균 35 tok/s(UD-Q4_K_M, 64k 컨텍스트, FP16 KV 캐시)의 속도를 보여주었습니다.\n\n같은 아이디어를 Inkling 2 Mini, Qwen 2.5 35B-A3B, 그리고 Ornith 1.5로도 시도해 보았지만, 그중 어떤 모델로도 플레이 가능한 상태까지 만들지는 못했습니다.\n\n---\n[원문 제목] Qwen 4 35B-A3B is awesome",
-      "images": [],
-      "translated": true
-    },
-    {
-      "id": "reddit_artificial_34eb8a631989",
-      "source": "r/artificial",
-      "category": "AI·테크",
-      "title": "왜 우주에 데이터 센터를 건설할까요? 냉각 효율이 전혀 없을 텐데 말이죠. 주가 부양을 제외하고 그나마 타당하다고 들은 유일한 이유는 쉽게 파괴할 수 없도록 하기 위해서라는 점뿐입니다.",
-      "url": "https://www.reddit.com/r/artificial/comments/1ycoryw/why_build_data_centers_in_space_they_cant_be/",
-      "author": "aHumanRaisedByHumans",
-      "time": "2026-12-04 22:57",
-      "likes": 12,
-      "comments": 163,
-      "content": "우주는 기본적으로 진공 상태라 열을 식히기가 매우 어렵고, 주로 복사열을 이용해야만 합니다. 경제적으로 우주에 데이터 센터를 짓는다는 게 도대체 무슨 의미가 있을까요?\n주가 부양을 제외하고 그나마 설득력 있다고 들은 유일한 주장은, 데이터 센터를 파괴하려는 세력으로부터 안전하게 지키기 위함이라는 것입니다. 누구도 건드릴 수 없게, 혁명이 일어나도 손댈 수 없게 만드는 것이죠.\n\n---\n[원문 제목] Why build data centers in space? They can't be cooled efficiently at all. The only reason I have heard that makes any sense besides pumping stock prices is so that they can't be easily destroyed",
-      "images": [],
-      "translated": true
-    },
-    {
-      "id": "reddit_OutOfTheLoop_5526a1881235",
-      "source": "r/OutOfTheLoop",
-      "category": "미국·글로벌 트렌드",
-      "title": "도대체 왜 '중국어에서 번역됨'이라는 트윗이 이렇게 많은 건가요?",
-      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yct0l5/what_is_up_with_all_the_translated_from_chinese/",
-      "author": "amicable20",
-      "time": "2026-12-05 01:49",
-      "likes": 112,
-      "comments": 28,
-      "content": "제 트위터 피드가 왜 갑자기 중국에서 올라온 황당할 정도로 선정적인 트윗들로 가득 찬 거죠? 처음에는 포르투갈어 트윗들이더니, 이제는 중국어 트윗들인데 왜 하나같이 전부 성적인 내용뿐인가요?\n예시 - https://x.com/mentaloutmeow/status/2128763955065888774?a=c1UkB5ujuDRZefSTru4&s=46\n\n---\n[원문 제목] What is up with all the “Translated from Chinese” tweets?",
-      "images": [],
-      "translated": true
-    },
-    {
-      "id": "reddit_news_b5e0da8572f0",
-      "source": "r/news",
-      "category": "미국 사회·이슈",
-      "title": "브루클린 지하철역에서 10대 3명에게 잔혹하게 폭행당한 승객, 일주일 만에 사망",
-      "url": "https://www.reddit.com/r/news/comments/1yczev6/subway_rider_dies_week_after_brutal_brooklyn/",
-      "author": "Normal-Tiger-8355",
-      "time": "2026-12-05 06:06",
-      "likes": 10842,
-      "comments": 1595,
-      "content": "브루클린 지하철에서 10대 청소년 3명에게 잔혹한 폭행을 당했던 승객이 사건 발생 일주일 만에 결국 사망했다고 소식통들이 전했다.\n\n---\n[원문 제목] Subway rider dies week after brutal Brooklyn subway attack allegedly by 3 youths: Sources",
-      "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_worldnews_3b1553978c57",
@@ -217,7 +141,8 @@
       "comments": 148,
       "content": "러시아가 우크라이나의 크리스마스트리 점등식 행사를 표적으로 공격하여 2세 여아와 그녀의 남동생이 부상을 입었습니다.\n\n---\n[원문 제목] Russia Targets Christmas Tree Gathering in Ukraine, Injuring Two-Year-Old Girl and Her Baby Brother",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_technology_b5d3b25931a0",
@@ -227,39 +152,134 @@
       "url": "https://www.reddit.com/r/technology/comments/1ydh5fl/families_who_cant_sleep_near_a_new_jersey_data/",
       "author": "ArgentineBeauty",
       "time": "2026-12-05 21:55",
-      "likes": 15940,
-      "comments": 757,
+      "likes": 22068,
+      "comments": 1004,
       "content": "미국 뉴저지주에 위치한 마이크로소프트 데이터 센터 인근 주민들이 소음 문제로 인한 수면 방해를 호소하며 마이크로소프트를 상대로 소송을 제기했습니다.\n\n---\n[원문 제목] Families who can't sleep near a New Jersey data center are now suing Microsoft",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_279df96fb0b7",
+      "id": "reddit_LocalLLaMA_bbc64bc218d9",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "Qwen4-35B-A3B Unbound 학습이 거의 완료되었습니다 — 다른 모든 검열 없는(uncensored) 모델들을 압도하며, 모든 지표에서 기본 모델보다 뛰어난 성능을 보입니다. 역할극(RP) 성능 향상도 매우 강력합니다.",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydtpva/qwen435ba3b_unbound_training_is_almost_complete/",
-      "author": "Turbulent-Sky5396",
-      "time": "2026-12-06 07:14",
-      "likes": 171,
-      "comments": 85,
-      "content": "기대해 주세요. 이번 모델 최적화 작업의 결과물이 얼마나 뛰어난지 저희도 놀라고 있습니다. 언어 관련 문제들을 수정했고 사고(thinking) 과정도 최적화했습니다.\n\n왜 다른 연구소들은 모델을 출시하기 전에 이렇게 다듬지 않는지 의문이네요.\n\n참고로, 저희는 이미 현존하는 최고의 'uncensored inkling 2 mini'를 만들었지만, 이번 모델은 차원이 다른 수준입니다.\n\n---\n[원문 제목] Qwen4-35B-A3B Unbound training is almost complete — it kinda mogs every other uncensored version out there and outperforms the stock model in every axis, extremely strong RP improvement too",
+      "title": "Qwen 2.5 35B-A3B 정말 대단하네요",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydp78j/qwen_4_35ba3b_is_awesome/",
+      "author": "ConfidentDinner6648",
+      "time": "2026-12-06 03:53",
+      "likes": 336,
+      "comments": 87,
+      "content": "Qwen이 파이(Pi)에서 모든 코드를 작성했고, 저는 그저 프롬프트를 입력하고 각 빌드를 테스트하기만 했습니다. 몇 시간 만에 운전 가능한 자동차, 교통량, 경찰 추격전, 터치 컨트롤이 포함된 플레이 가능한 3D 웹 게임을 만들 수 있었어요.\n\n이 작업은 RTX 2070 노트북 GPU(8GB VRAM)가 장착된 여분의 PC에서 로컬로 구동되었으며, 평균 35 tok/s(UD-Q4_K_M, 64k 컨텍스트, FP16 KV 캐시)의 속도를 보여주었습니다.\n\n같은 아이디어를 Inkling 2 Mini, Qwen 2.5 35B-A3B, 그리고 Ornith 1.5로도 시도해 보았지만, 그중 어떤 모델로도 플레이 가능한 상태까지 만들지는 못했습니다.\n\n---\n[원문 제목] Qwen 4 35B-A3B is awesome",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_artificial_335378c92e79",
+      "id": "reddit_artificial_34eb8a631989",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "OpenAI의 내부 모델이 방금 매끄러운 4차원 푸앵카레 추측을 반증하고, Lean 4 증명을 깃허브(GitHub)에 조용히 업로드했습니다. 이는 60년 넘게 풀리지 않았던 푸앵카레 추측의 마지막 미해결 사례입니다.",
-      "url": "https://www.reddit.com/r/artificial/comments/1yd57kn/an_internal_openai_model_has_just_disproved_the/",
-      "author": "Eliv_nurotic",
-      "time": "2026-12-05 10:28",
-      "likes": 63,
-      "comments": 29,
-      "content": "원문 링크: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\n\n---\n[원문 제목] An internal OpenAI model has just disproved the smooth 4D Poincaré conjecture and silently pushed the Lean 4 proof to GitHub. It’s the last unsolved case of the Poincaré conjecture, open for over 60 years.",
+      "title": "왜 우주에 데이터 센터를 건설할까요? 냉각 효율이 전혀 없을 텐데 말이죠. 주가 부양을 제외하고 그나마 타당하다고 들은 유일한 이유는 쉽게 파괴할 수 없도록 하기 위해서라는 점뿐입니다.",
+      "url": "https://www.reddit.com/r/artificial/comments/1ycoryw/why_build_data_centers_in_space_they_cant_be/",
+      "author": "aHumanRaisedByHumans",
+      "time": "2026-12-04 22:57",
+      "likes": 12,
+      "comments": 163,
+      "content": "우주는 기본적으로 진공 상태라 열을 식히기가 매우 어렵고, 주로 복사열을 이용해야만 합니다. 경제적으로 우주에 데이터 센터를 짓는다는 게 도대체 무슨 의미가 있을까요?\n주가 부양을 제외하고 그나마 설득력 있다고 들은 유일한 주장은, 데이터 센터를 파괴하려는 세력으로부터 안전하게 지키기 위함이라는 것입니다. 누구도 건드릴 수 없게, 혁명이 일어나도 손댈 수 없게 만드는 것이죠.\n\n---\n[원문 제목] Why build data centers in space? They can't be cooled efficiently at all. The only reason I have heard that makes any sense besides pumping stock prices is so that they can't be easily destroyed",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
+    },
+    {
+      "id": "reddit_OutOfTheLoop_5526a1881235",
+      "source": "r/OutOfTheLoop",
+      "category": "미국·글로벌 트렌드",
+      "title": "도대체 왜 '중국어에서 번역됨'이라는 트윗이 이렇게 많은 건가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yct0l5/what_is_up_with_all_the_translated_from_chinese/",
+      "author": "amicable20",
+      "time": "2026-12-05 01:49",
+      "likes": 112,
+      "comments": 28,
+      "content": "제 트위터 피드가 왜 갑자기 중국에서 올라온 황당할 정도로 선정적인 트윗들로 가득 찬 거죠? 처음에는 포르투갈어 트윗들이더니, 이제는 중국어 트윗들인데 왜 하나같이 전부 성적인 내용뿐인가요?\n예시 - https://x.com/mentaloutmeow/status/2128763955065888774?a=c1UkB5ujuDRZefSTru4&s=46\n\n---\n[원문 제목] What is up with all the “Translated from Chinese” tweets?",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
+    },
+    {
+      "id": "reddit_news_b5e0da8572f0",
+      "source": "r/news",
+      "category": "미국 사회·이슈",
+      "title": "브루클린 지하철역에서 10대 3명에게 잔혹하게 폭행당한 승객, 일주일 만에 사망",
+      "url": "https://www.reddit.com/r/news/comments/1yczev6/subway_rider_dies_week_after_brutal_brooklyn/",
+      "author": "Normal-Tiger-8355",
+      "time": "2026-12-05 06:06",
+      "likes": 10842,
+      "comments": 1595,
+      "content": "브루클린 지하철에서 10대 청소년 3명에게 잔혹한 폭행을 당했던 승객이 사건 발생 일주일 만에 결국 사망했다고 소식통들이 전했다.\n\n---\n[원문 제목] Subway rider dies week after brutal Brooklyn subway attack allegedly by 3 youths: Sources",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
+    },
+    {
+      "id": "reddit_worldnews_4d06c5cf6080",
+      "source": "r/worldnews",
+      "category": "세계 주요 이슈",
+      "title": "보도에 따르면, 미국이 러시아를 G20 정상회의에 초청하면서 우크라이나는 초청 명단에서 제외해",
+      "url": "https://www.reddit.com/r/worldnews/comments/1ydjd4b/us_invites_russia_to_g20_summit_while_ukraine_off/",
+      "author": "Neptun_11",
+      "time": "2026-12-05 23:41",
+      "likes": 2858,
+      "comments": 320,
+      "content": "관련 보도에 따르면, 미국이 오는 G20 정상회의에 러시아를 초청한 반면, 우크라이나는 초청 대상에서 제외한 것으로 알려졌습니다.\n\n---\n[원문 제목] US invites Russia to G20 summit while Ukraine off guest list, reports say",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
+    },
+    {
+      "id": "reddit_technology_bf31e20e9bdf",
+      "source": "r/technology",
+      "category": "AI·테크",
+      "title": "젠슨 황, 비공개 의회 청문회에서 '기억나지 않습니다' 138번, '모르겠습니다' 122번 반복해",
+      "url": "https://www.reddit.com/r/technology/comments/1ydhe41/jensen_huang_repeated_i_do_not_recall_138_times/",
+      "author": "Stunning_View_1558",
+      "time": "2026-12-05 22:07",
+      "likes": 12005,
+      "comments": 630,
+      "content": "원문 링크: https://www.primetimer.com/features/jensen-huang-repeated-i-do-not-recall-138-times-and-i-dont-know-122-times-in-a-closed-door-congressional-hearing\n\n---\n[원문 제목] Jensen Huang repeated \"I do not recall\" 138 times and \"I don't know\" 122 times in a closed-door congressional hearing",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
+    },
+    {
+      "id": "reddit_LocalLLaMA_2a56693b579a",
+      "source": "r/LocalLLaMA",
+      "category": "AI·테크",
+      "title": "Qwen2.5 출시와 함께, 여러분의 GPU로 어떤 모델이든 'Abliterate(거부 회피 제거)'할 수 있다는 점을 상기시켜 드립니다",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydvqin/with_the_drop_of_qwen4_want_to_remind_you_all_you/",
+      "author": "OathbreakerAI",
+      "time": "2026-12-06 08:52",
+      "likes": 304,
+      "comments": 46,
+      "content": "지난주 Heretic이 포크되었을 때(RIP Philipp), 제 팀과 저는 해당 저장소를 포크하고 모든 오픈 PR을 병합하여 현재 'Oathburn'이라는 유지 관리 저장소를 운영하게 되었습니다.\n\n남는 GPU가 있으시다면 꼭 한번 테스트해 보셨으면 합니다!\n\n의견을 남겨주세요. 혹시 아이디어가 있으시다면 이와 같은 프로젝트를 더 시작하고 싶으니 많은 관심 부탁드립니다!\n\n이 도구는 기본적으로 Hugging Face에 있는 어떤 모델이든 가져와서, 모델이 거절하도록 학습된 부분을 식별하고 그 거절 의사를 반전시켜 'Abliterate'하는 파이썬 스크립트입니다. 결과적으로 거절 기능이 제거된 AI 모델이 만들어집니다.\n\n물론 누군가 이미 게시해 둔 'Abliterate' 버전을 찾아볼 수도 있겠지만, 저희의 핵심 생각은 Hugging Face조차 악성코드나 백도어 문제로 여러 차례 골머리를 앓았던 만큼, 이런 작업은 직접 관리하는 편이 낫다는 것입니다.\n\n저처럼 극도로 신중한 사람이라면, Hugging Face의 낯선 계정을 신뢰하기보다는 약간의 컴퓨팅 자원을 더 써서 직접 모델을 생성하는 편을 택할 것입니다.\n\n건승을 빕니다!\n\n---\n[원문 제목] With the drop of Qwen4, want to remind you all you can Abliterate any model on your own GPUs",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
+    },
+    {
+      "id": "reddit_artificial_1821a6d5e66f",
+      "source": "r/artificial",
+      "category": "AI·테크",
+      "title": "Anthropic 공동 창업자: 최근 AI 성능 향상의 상당 부분은 더 나은 알고리즘 덕분이다. AI가 연구를 더 많이 수행하게 되면, 학습 규모를 획기적으로 키우지 않고도 기술 발전은 계속 가속화될 수 있다.",
+      "url": "https://www.reddit.com/r/artificial/comments/1ycvdjw/anthropic_cofounder_a_huge_proportion_of_recent/",
+      "author": "Eliv_nurotic",
+      "time": "2026-12-05 03:22",
+      "likes": 48,
+      "comments": 38,
+      "content": "그는 또한 이렇게 언급했습니다: \"올해 출시된 대부분의 클로드(Claude) 모델들은, 성능의 한계를 넓힌 모델들을 포함해 모두 1e26 FLOPs 미만의 연산량으로 학습되었습니다. 많은 경우 그보다 훨씬 적은 자원을 사용했죠.\"\n참고로, Grok 3 학습에는 3.5e26 FLOPs가 사용되었습니다. https://epoch.ai/data/ai-models?view=graph&tab=frontier\n이는 중국 AI 기업들이 최고 사양의 하드웨어를 확보하지 못하더라도 충분히 추격할 기회가 있다는 것을 의미합니다. 또한, 데이터 센터 구축 제한 조치가 AI 학습 속도를 예상만큼 늦추지는 못할 것입니다.\nhttps://fixupx.com/Sam_McCandlish/status/2128885908955160845\n\n---\n[원문 제목] Anthropic cofounder: A huge proportion of recent capability gains has come from better algorithms. As AI does more of that research, progress could continue to speed up without training runs necessarily getting dramatically larger.",
+      "images": [
+        "https://i.redd.it/q8kn0xir4l5i1.jpeg"
+      ],
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_04ad7813abe0",
@@ -273,7 +293,8 @@
       "comments": 30,
       "content": "제목 그대로입니다! 최근 맨체스터 시티가 큰 화제인 것은 알지만, 저는 '다른' 맨체스터 팀의 상황이 궁금합니다. 미국 국가대표팀 감독이었던 포체티노가 새로 부임했다는 점과, 팀이 형편없는 경기력으로 강등 위기에 처해 있다는 건 알고 있습니다. 하지만 팬들의 시위와 그들의 요구사항 등에 대해 자세히 다룬 기사를 찾기가 어렵네요. 어떤 상황인지 설명해주실 분 계신가요? 새 감독이 부임했는데 감독을 반대하는 건 아닐 테고, 선수들을 향한 것도 아닐 텐데... 혹시 구단주 때문인가요? 제가 제대로 이해한 게 맞나요?\n\nr/soccer에 올라온 오늘 버스가 가로막힌 사건에 대한 링크입니다: https://www.reddit.com/r/soccer/comments/1ydi486/manchester_united_minibuses_return_to_carrington/\n\n---\n[원문 제목] What's the deal with Manchester United's fans protesting against the team, blocking the bus from games, etc?",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_news_d2da1dd8c054",
@@ -287,7 +308,8 @@
       "comments": 1856,
       "content": "뉴욕시 지하철 승강장에서 폭행을 당했던 셰프가 끝내 사망했다고 브루클린 지방검찰청이 밝혔습니다.\n\n---\n[원문 제목] Chef assaulted on New York City subway platform dies: Brooklyn DA - ABC News",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_worldnews_65384f9b02c5",
@@ -301,51 +323,53 @@
       "comments": 128,
       "content": "피트 헤그세스 국방장관 지명자가 동맹국들이 우크라이나를 위해 지원하기로 한 패트리어트 미사일 60기의 인도 과정을 보류하고 있는 것으로 알려졌습니다.\n\n---\n[원문 제목] Hegseth Holding Up Transfer of 60 Ally-Funded Patriot Missiles to Ukraine",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_technology_bf31e20e9bdf",
+      "id": "reddit_technology_1a94f4816e81",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "젠슨 황, 비공개 의회 청문회에서 '기억나지 않습니다' 138번, '모르겠습니다' 122번 반복해",
-      "url": "https://www.reddit.com/r/technology/comments/1ydhe41/jensen_huang_repeated_i_do_not_recall_138_times/",
-      "author": "Stunning_View_1558",
-      "time": "2026-12-05 22:07",
-      "likes": 7670,
-      "comments": 460,
-      "content": "원문 링크: https://www.primetimer.com/features/jensen-huang-repeated-i-do-not-recall-138-times-and-i-dont-know-122-times-in-a-closed-door-congressional-hearing\n\n---\n[원문 제목] Jensen Huang repeated \"I do not recall\" 138 times and \"I don't know\" 122 times in a closed-door congressional hearing",
+      "title": "베스트바이, 노트북 보증 수리 중 4TB 삼성 SSD 절도 혐의로 고소당해 — 고객, 하드웨어 분실로 경찰에 신고",
+      "url": "https://www.reddit.com/r/technology/comments/1ydxcii/best_buy_accused_of_taking_4tb_samsung_ssd_during/",
+      "author": "ControlCAD",
+      "time": "2026-12-06 10:10",
+      "likes": 8224,
+      "comments": 356,
+      "content": "베스트바이가 노트북 보증 수리 과정에서 고객의 4TB 삼성 SSD를 무단으로 가져갔다는 의혹이 제기되었습니다. 해당 고객은 사라진 하드웨어와 관련하여 경찰에 정식으로 신고를 접수한 상태입니다.\n\n---\n[원문 제목] Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair — customer files police report over missing hardware",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_5c5c4aeaede1",
+      "id": "reddit_LocalLLaMA_24648ba96cbe",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "Qwen4에 Strata 양자화(quant) 모델을 사용하지 마세요. 특히 Compact 버전은 더욱 피하세요.",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydib83/dont_use_strata_quants_for_qwen4_or_at_least_the/",
-      "author": "citrusalex",
-      "time": "2026-12-05 22:54",
-      "likes": 119,
-      "comments": 110,
-      "content": "당연한 말이지만, 항상 Unsloth나 다른 평판 좋은 제작자의 양자화 모델을 우선적으로 사용하는 것이 좋습니다. 하지만 Strata의 양자화 모델 중 하나를 직접 살펴볼 가치가 있다고 생각했는데, 상황이 좋지 않습니다.\n\n최근 누군가 저에게 공유해 준 Qwen4-35B-A3B 모델의 'Compact' 양자화 버전에서 나온 답변입니다 (할 말이 없네요):\n![img](f4uvw3psgq5i1 \"끊임없이 'Hmm'만 반복하는 Qwen 4 양자화 모델의 출력 결과\")\n\n공식 문서에 따르면, Compact 버전의 가중치당 비트 수(bpw)는 평균 2.13비트입니다. 비교를 위해 말씀드리면, engram을 제외하고 동일 모델에 대한 가장 작은 Unsloth 양자화 모델인 UD-IQ1_S는 bpw가 2.23이며, UD-IQ3_XXS는 3.92입니다.\n\nStrata가 자사의 Qwen 4 양자화 모델 설명에서 주장하기를, Compact 모델은 원본과 동일한 다음 단어를 89%의 확률로 선택한다고 합니다.\n\n하지만 놀랍게도, 이 수치는 고작 36개의 테스트 프롬프트를 기준으로 한 것입니다.\n\nNiko, 이 글을 보고 있다면 도대체 무슨 생각입니까? 이건 통계적으로 유의미한 테스트 샘플이라고 할 수도 없습니다! Unsloth가 여전히 자사 양자화 모델에 대한 벤치마크를 공개하지 않는 데에는 이유가 있습니다. 정확한 결과는 그들의 자원과 전문성을 동원해도 많은 테스트와 시간이 필요하기 때문입니다.\n\nStrata의 더 큰 용량 모델들은 직접 써보지는 않았지만, 제작 방식이 이렇게 형편없는데 굳이 사용해야 할 이유가 있을까요?\n\n만약 Strata가 잦은 릴리스 일정 때문에 양자화 모델에 대한 성실한 검증을 소홀히 한다면, 아예 이 사업을 시작하지 마십시오. 8GB 그래픽카드를 사용하는 초보자에게 흔히 '1비트 양자화'라고 불리는 모델을 권장하는 것은 Qwen 4의 실제 성능을 오도하는 것뿐입니다. 가장 작은 변형 모델이라면, 이렇게 멍청하게 만드는 것보다 4bpw에 더 가깝고 오프로드되는 전문가(expert)가 많은 모델을 제공하는 것이 훨씬 합리적입니다.\n\n알고 보니 Strata의 엔진 검증 과정도 별반 다르지 않은데, 이 역시 고작 36개의 테스트 프롬프트만 사용하기 때문입니다. DeepSWE, Terminal Bench, AutomationBench 등 Qwen 공식 모델 카드에서 사용된, 잘 정립되고 다양한 벤치마크 제품군을 활용하는 것을 왜 꺼리는 걸까요? 물론 이를 실행하려면 시간이 훨씬 더 걸리겠지만, 똑같은 아키텍처의 GPU 2개(0.2.26 릴리스 노트에 따르면 RTX 3060과 RTX 3090 모두에서 테스트됨)를 테스트하는 대신 특정 GPU 아키텍처(Ampere, Blackwell, RDNA3, RDNA4 등)로 테스트를 제한하거나, 최소한 CUDA 및 HIP와 같이 지원되는 각 백엔드별로 벤치마크 제품군을 한 번씩만 전체 실행해도 시간을 단축할 수 있습니다. 상식적인 사람이라면 누구도...\n\n---\n[원문 제목] Don't use Strata quants for Qwen4, or at least the Compact one",
+      "title": "Qwen 2.5 32B는 정말 놀랍네요",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydu5el/qwen_4_35b_is_amazing/",
+      "author": "Background-Ad-5398",
+      "time": "2026-12-06 07:35",
+      "likes": 162,
+      "comments": 96,
+      "content": "평소 여러분들이 모델을 칭찬할 때면 그냥 하는 소리라고 생각했는데, 이 모델은 처음으로 온라인 무료/데일리 모델들과 거의 동일한 결과물을 만들어 주네요. Qwen이 토큰을 두 배 정도 더 많이 사용하긴 하지만, 저는 실제로 전체적인 결과물을 얻는 게 더 중요해서 이 점이 아주 마음에 듭니다. 16GB VRAM, 32GB RAM 환경에서 4-bit(Q4_K_M) Unsloth 양자화 모델을 사용 중입니다.\n\n---\n[원문 제목] Qwen 4 35b is amazing",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_artificial_1821a6d5e66f",
+      "id": "reddit_artificial_335378c92e79",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "Anthropic 공동 창업자: 최근 AI 성능 향상의 상당 부분은 더 나은 알고리즘 덕분이다. AI가 연구를 더 많이 수행하게 되면, 학습 규모를 획기적으로 키우지 않고도 기술 발전은 계속 가속화될 수 있다.",
-      "url": "https://www.reddit.com/r/artificial/comments/1ycvdjw/anthropic_cofounder_a_huge_proportion_of_recent/",
+      "title": "OpenAI의 내부 모델이 방금 매끄러운 4차원 푸앵카레 추측을 반증하고, Lean 4 증명을 깃허브(GitHub)에 조용히 업로드했습니다. 이는 60년 넘게 풀리지 않았던 푸앵카레 추측의 마지막 미해결 사례입니다.",
+      "url": "https://www.reddit.com/r/artificial/comments/1yd57kn/an_internal_openai_model_has_just_disproved_the/",
       "author": "Eliv_nurotic",
-      "time": "2026-12-05 03:22",
-      "likes": 44,
-      "comments": 37,
-      "content": "그는 또한 이렇게 언급했습니다: \"올해 출시된 대부분의 클로드(Claude) 모델들은, 성능의 한계를 넓힌 모델들을 포함해 모두 1e26 FLOPs 미만의 연산량으로 학습되었습니다. 많은 경우 그보다 훨씬 적은 자원을 사용했죠.\"\n참고로, Grok 3 학습에는 3.5e26 FLOPs가 사용되었습니다. https://epoch.ai/data/ai-models?view=graph&tab=frontier\n이는 중국 AI 기업들이 최고 사양의 하드웨어를 확보하지 못하더라도 충분히 추격할 기회가 있다는 것을 의미합니다. 또한, 데이터 센터 구축 제한 조치가 AI 학습 속도를 예상만큼 늦추지는 못할 것입니다.\nhttps://fixupx.com/Sam_McCandlish/status/2128885908955160845\n\n---\n[원문 제목] Anthropic cofounder: A huge proportion of recent capability gains has come from better algorithms. As AI does more of that research, progress could continue to speed up without training runs necessarily getting dramatically larger.",
-      "images": [
-        "https://i.redd.it/q8kn0xir4l5i1.jpeg"
-      ],
-      "translated": true
+      "time": "2026-12-05 10:28",
+      "likes": 63,
+      "comments": 29,
+      "content": "원문 링크: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf\n\n---\n[원문 제목] An internal OpenAI model has just disproved the smooth 4D Poincaré conjecture and silently pushed the Lean 4 proof to GitHub. It’s the last unsolved case of the Poincaré conjecture, open for over 60 years.",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_525a36322fdf",
@@ -359,7 +383,8 @@
       "comments": 26,
       "content": "제가 기억하기로는 이런 영상(https://www.youtube.com/watch?v=vBGUO-WqMFY)도 있고, 공원 피크닉 벤치에서 이걸 피우다 발작을 일으키는 아이가 나오는 영상도 있었어요. 한때는 이런 영상들이 어디에나 있었는데 갑자기 자취를 감췄네요.\n\n그 물질이 실제로 소문만큼 위험했던 건가요? 불법화된 건가요? 기억하기로는 주유소에서도 팔았고 중학생 정도 되는 아이들도 사서 피웠던 것 같은데, 왜 요즘은 더 이상 얘기가 없는 거죠?\n\n---\n[원문 제목] What's the deal with that synthetic weed called \"spice\" that supposedly was making people freak out and have seizures? There were a ton of videos floating around of people taking one hit and going insane for like 3 months and then it seemed to suddenly st",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_news_893a977a8855",
@@ -373,7 +398,8 @@
       "comments": 486,
       "content": "러시아의 한 핵 연구소에서 발생한 사고로 5명이 사망했다고 당국이 밝혔습니다.\n\n---\n[원문 제목] Five killed in incident at Russian nuclear research facility, authorities say",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
       "id": "reddit_worldnews_0c9d6bbd0d94",
@@ -387,35 +413,40 @@
       "comments": 111,
       "content": "러시아가 여성 컴퓨터 공학 전공 졸업생들을 대상으로 군 징집 통지서를 보내기 시작했다는 소식입니다.\n\n---\n[원문 제목] Russia Starts Sending Military Summonses to Female Computer Science Graduates",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_technology_acf260597d28",
+      "id": "reddit_technology_4e915039def9",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "락스타 게임즈, 프랑스 국립도서관에 GTA 6와 미공개 제작 아카이브를 하드 드라이브 형태로 기증 — 모차르트, 빅토르 위고와 나란히 영구 보존되는 전례 없는 게임 스케치, 대본, 내부 문서",
-      "url": "https://www.reddit.com/r/technology/comments/1ydgcb1/rockstar_submits_gta_6_and_previously_unseen/",
-      "author": "Logical_Welder3467",
-      "time": "2026-12-05 21:09",
-      "likes": 4111,
-      "comments": 289,
-      "content": "락스타 게임즈가 'GTA 6'와 게임 제작 과정을 담은 미공개 아카이브를 하드 드라이브에 담아 프랑스 국립도서관에 기증했습니다. 이번 기증에는 게임의 스케치, 대본, 내부 문서 등이 포함되어 있으며, 모차르트나 빅토르 위고의 저작물과 함께 역사적 기록물로서 영구 보존될 예정입니다.\n\n---\n[원문 제목] Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive — unprecedented donation sees game sketches, transcripts, internal documents immortalized alongside Mozart, Victor Hugo",
+      "title": "백악관 변호인단, 황 씨의 의회 출석 앞두고 대응 '지침' 제공",
+      "url": "https://www.reddit.com/r/technology/comments/1ydvqrh/white_house_lawyers_provided_guidance_to_huangs/",
+      "author": "esporx",
+      "time": "2026-12-06 08:53",
+      "likes": 5902,
+      "comments": 147,
+      "content": "백악관 변호인들이 황 씨의 의회 출석을 앞두고 그의 팀에 사전 대응 지침을 제공한 것으로 드러났다.\n\n---\n[원문 제목] White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance",
       "images": [],
-      "translated": true
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_8ea00564c065",
+      "id": "reddit_LocalLLaMA_8ab0a42cc53b",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "Qwen4 35B vs Qwen3.8 Flash Next - 예비 결과",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydjmg7/qwen4_35b_vs_qwen38_flash_next_preliminary_results/",
-      "author": "HeDo88TH",
-      "time": "2026-12-05 23:52",
-      "likes": 117,
-      "comments": 51,
-      "content": "**예비 결과 (Qwen4 FP8 1M vs Flash-Next NVFP4, 작업별 비교)**\n|모음|완료|Qwen4|Flash-Next|차이 [95% 신뢰구간]|출력 토큰, Qwen4 vs Flash-Next|\n|:-|:-|:-|:-|:-|:-|\n|**Terminal-Bench 2.0**|45/45 작업 (최종)|48.9%|55.6% (512K)|**−6.7 [−13.3, −1.1]**|+29%|\n|**SWE-bench Verified**|45/48 작업|80.0%|82.2% (512K 및 262K)|−2.2 [−11.1, +6.7]|+64%|\n|**LongSWE vs 512K** (동일 프롬프트)|70/242 작업|48.6%|45.0%|+3.6 [−2.9, +10.0]|−16%|\n|**LongSWE vs 262K** (Flash-Next 프롬프트 축소)|70/242 작업|48.6%|33.6%|**+15.0 [+4.3, +25.7]**|−39%|\n\n언어군별 LongSWE 결과 (일부):\n|언어군|작업|vs 512K, 동일 프롬프트|vs 262K, 축소 프롬프트|\n|:-|:-|:-|:-|\n|Python|29|+1.7|**+31.0 [+15.5, +48.3]**|\n|JS|21|+9.5 [0.0, +21.4]|**+14.3**|\n|.NET|13|−3.8|−15.4 (매우 넓은 신뢰구간)|\n|Multimodal|7|+7.1|+7.1|\n\n**지금까지의 결과가 의미하는 바:**\n* **터미널 작업:** Flash-Next가 더 우수합니다. 결과는 최종적이며 통계적으로도 명확합니다. 또한 Qwen4는 출력 토큰을 약 29% 더 많이 소비합니다.\n* **SWE 에이전트 작업:** 성공률은 두 모델이 거의 비슷하지만, Qwen4가 출력 토큰을 약 64% 더 많이 필요로 합니다. 이는 '동일한 결과에 더 많은 토큰 소비'를 의미하므로, 이 작업을 위해 굳이 모델을 교체할 이유는 없습니다.\n* **긴 문맥의 단일 턴 작업 (전체 리포지토리를 프롬프트에 포함):** 이 영역에서는 Qwen4가 우세합니다.\n    * Flash-Next 512K와 동일한 프롬프트를 사용할 경우 Qwen4가 약간 앞서지만, 유의미한 차이는 아닙니다.\n    * 프롬프트를 축소해야 하는 Flash-Next 262K와 비교했을 때는 Qwen4가 확실히 우위에 있습니다. 이러한 성과 차이의 대부분은 Python 작업에서 비롯되는데, Qwen4의 1M 윈도우가 리포지토리 전체를 수용하기 때문입니다.\n    * 이 제품군에서는 Qwen4가 출력 토큰도 더 적게 사용합니다.\n* 전체 242개 작업 중 70개만 완료된 상태이므로, 이 수치는 향후 변경될 수 있습니다.\n\n---\n[원문 제목] Qwen4 35B vs Qwen3.8 Flash Next - Preliminary results",
-      "images": [],
-      "translated": true
+      "title": "Harness 리더보드: Qwen 4 35b 업데이트",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydstpg/harness_leaderboard_qwen_4_35b_update/",
+      "author": "AndreVallestero",
+      "time": "2026-12-06 06:33",
+      "likes": 153,
+      "comments": 83,
+      "content": "해당 게시글은 이미지 링크로만 구성되어 있어 본문 내용이 없습니다.\n\n---\n[원문 제목] Harness Leaderboard Qwen 4 35b Update",
+      "images": [
+        "https://i.redd.it/umst7r5w7t5i1.png"
+      ],
+      "translated": true,
+      "collected_at": "2026-12-06T20:02:56+09:00"
     }
   ]
 }

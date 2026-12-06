@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 11:51",
+  "updated_at": "2026-12-06 20:01",
   "source_status": {
     "디시 특이점이온다": "ok (8)",
     "에펨코리아 AI": "error: HTTPStatusError",
@@ -10,6 +10,368 @@
     "뽐뿌 AI": "ok (0)"
   },
   "posts": [
+    {
+      "id": "thesingularity_db6565cbe5c3",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "티보 반응 개웃기네 ㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1586066&exception_mode=recommend&page=1",
+      "author": "우비소년",
+      "time": "2026-12-06 19:25:51",
+      "likes": "17",
+      "comments": "8",
+      "content": "?",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c5cf132c185fd1ce97ba33c530d04761559a161e4e32cf5f82def49737a008",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2d6bf2558a503fb19724f4ee614a3b6c6fb6b29876b3318becc"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "thesingularity_5445bc15e580",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "산데비스탄 다시 해봄",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1586027&exception_mode=recommend&page=1",
+      "author": "우비소년",
+      "time": "2026-12-06 19:00:21",
+      "likes": "18",
+      "comments": "22",
+      "content": "영상만들기 이거 재밋네 ㅋㅋㅋ",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132e1a5fd0c993b33fc20a0ddf4e03c5b0de29453a8ecd86edcb34bb57"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "thesingularity_797677995928",
+      "source": "디시 특이점이온다",
+      "category": "자작·프로젝트",
+      "title": "산데비스탄 만들어봤는데 어떰??",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1586010&exception_mode=recommend&page=1",
+      "author": "우비소년",
+      "time": "2026-12-06 18:40:38",
+      "likes": "23",
+      "comments": "29",
+      "content": "위에 자짤 기반으로 만든거임",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132e1a5fd0c993b33fc20a0ddf4e03c5b0de29453a8ecd86edcb34bb57"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "thesingularity_54cce7a7901d",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "JEPA모델은 LLM과는 다른 스케일링 법칙 적용됨",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1585964&exception_mode=recommend&page=1",
+      "author": "오르페옹",
+      "time": "2026-12-06 18:06:36",
+      "likes": "16",
+      "comments": "23",
+      "content": "이번 새로운 연구는 JEPA 모델이 LLM과는 매우 다른 스케일링 법칙을 따를 수 있음을 시사한다. 즉, 모델 크기를 늘리는 것이 학습 데이터를 늘리는 것보다 훨씬 더 중요할 수 있다는 것이다.\n이 논문은 동일한 동영상의 서로 다른 시점 표현을 일치시키는 방식으로 학습하는 비디오 기반 JEPA인 LeVJEPA를 연구한다. 약 17만 시간의 동영상으로 학습한 5.5M~10억 개 매개변수 규모의 모델을 대상으로 실험했다.\n놀랍게도 연구진은 연산량 대비 최적의 신규 학습 데이터 양이 모델 크기의 제곱근에 대략 비례해 증가한다는 사실을 발견했다. 이는 기존 LLM 스케일링 법칙에서 예상되는 증가 속도보다 훨씬 느리다.\n연구진의 스케일링 법칙은 학습에 사용하지 않은 데이터에 대한 학습 손실을 평균 1.3%의 오차로 예측하며, 손실이 낮을수록 이미지 인식, 비디오 이해, 로봇 조작 성능이 향상되는 경향이 뚜렷하다.\nhttps://x.com/askalphaxiv/status/2129425067302178844?a=NANm18bFUxsu60SQhiw&s=46",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132e185fdbcb92bc31c1332041445366154bf9a4ee571b15dbdc28caa8",
+        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e82d74a3ddf27bb8520fd2e18c35d1b0fe65682ffd52cdd8f686900040e7a0df77dce6253978cee2c1ea5dadbdb80c95be6c0343320e10ba"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "thesingularity_2a37d507aa41",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "일론 머스크 曰 : 빌 게이츠는 쓰레기 같은 놈",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1585954&exception_mode=recommend&page=1",
+      "author": "UHI",
+      "time": "2026-12-06 18:00:23",
+      "likes": "37",
+      "comments": "44",
+      "content": "",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5375bd4254bd56353b275065971f6176ffc81f2dc2d572fcaa0f99837e1ecafd37b2"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "thesingularity_e7cf6502bdd9",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "대회] 특갤툰 창작 대회를 개최합니다! (수정)",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580570&exception_mode=recommend&page=1",
+      "author": "YouWillNeverKnowWhy",
+      "time": "2026-12-04 03:42:24",
+      "likes": "34",
+      "comments": "34",
+      "content": "특붕이들의 창의력과 만화 실력을 뽐낼 수 있는 특갤툰 창작 대회를 개최합니다.\n■ 대회 상품\n1등 : BBQ 황금올리브 치킨\n2등 : 맘스터치 싸이버거 세트\n3등 : 맘스터치 싸이버거\n아쉽게 탈락하신 참가자분들 몇몇 : 1,000원 상당의 상품권\n■ 대회 주제\n자유 주제입니다.\n개그, 일상, 감동, 풍자 등 장르에 제한은 없으며, 본인이 가장 자신 있는 주제를 선정하여 자유롭게 특갤툰을 제작해 주시면 됩니다.\n■ 참가 방법 및 유의사항\n대회에 참가하시는 분들은 반드시\n대회 탭\n을 이용해 주세요.\n공정한 승부를 위해 순위는 갤러리 이용자들의 투표를 통해 결정됩니다.\n선정성에 별도의 제한을 두지는 않으나, 완장의 기준에 따라 게시글이 삭제될 경우 얄짤없이 참가 자격이 박탈됩니다. 알아서 수위를 조절해 주세요.\n■ 추가 안내 (출품 및 중복 수상 관련)\n보다 많은 작품의 출품을 장려하기 위해 참가자 1인당 최대 2개의 작품까지 출품할 수 있도록 하겠습니다.\n단, 여러 참가자에게 골고루 수상 기회를 제공하기 위해 1~3등 상품의 중복 수상은 제한합니다.\n동일 참가자의 두 작품이 모두 3위 이내에 선정될 경우, 가장 높은 순위에 해당하는 상품을 지급하고 나머지 작품에는 1,000원 상당의 상품권을 지급합니다. 중복으로 인해 발생한 공석은 차순위 참가자에게 승계됩니다.\n참가자분들께서는 이 점 참고해 주시기 바랍니다.\n■ 대회 일정\n참가 기간 : 12월 4일 ~ 12월 11일 정각까지\n투표 시작 12월 12일~ 12월 13일 정각까지 (발표 및 상품 지급일 12월 14일)\n평소 특갤툰을 만들어 보고 싶었던 특붕이들이나 자신의 창작력을 뽐내고 싶었던 특붕이들 모두 환영합니다.\n많은 관심과 참여 부탁드립니다.",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c6132c1e5fd3c994bb37c213622cabc6d163a771f8cc0a630aa9d1d4e354"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "thesingularity_2c340c7b792a",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "제프리 힌튼 격노",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1585863&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-06 17:15:44",
+      "likes": "55",
+      "comments": "35",
+      "content": "",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5337ecb3f00bd93d145cdff4b06917dab4f7ed6bebb7ac48c9fc11f6fafd70cc84b61c3ed544b1612cb630c57576e877df2e355ddf045f0599",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5337ecb3f005d534145bdef7b56d10dabba6bdddae2f6dda437297306e8a3d06dc055482b27e863e1f4b289ba29ead0f484bc26fe3bb056d39",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5337ecb3f005df38175bdcf2ba6e15dae1f0efb54a16d907cb65e40e5a3570dda6da07706cbb1a763748e2150e471034ac70769087a1128617"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "thesingularity_b444cbe9b5ee",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "짚 피셜) 올해치 수학 발전은 지난 120년과 맞먹음",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1585836&exception_mode=recommend&page=1",
+      "author": "hehee9",
+      "time": "2026-12-06 16:59:43",
+      "likes": "30",
+      "comments": "10",
+      "content": "일단 기준점\n기본: 어려운 개념적 돌파이면서, 적어도 한 주요 분야의 중심 문제나 지속적인 도구에 해당하는 진전\n엄격: 위 난도에 더해,\n둘 이상의 주요 영역\n에 기반을 제공하는 진전\n최상위: 난도까지\n한 단계 더 높인\n진전\n여기서 난도는 그 개념의 발견 난이도이므로\n계산이 얼마나 복잡한가 하는 건 별개임\n위 표를 기준으로\nD4 이상, I3 이상을 동시에 만족\n하는 업적을 시기에 따라 카운트함\n4, 3이면 기본\n4, 4면 엄격\n5, 4면 최상위\n1. -2000 ~ 1999년\n1800년대 들어서부터 급격하게 발전하기 시작함\n2. 그런데 올해 치 성과를 넣으면?\n기본 기준\n지난 120년\n엄격,\n최상위 기준\n지난 75년치\n발전과 버금가는 수준임\n심지어는 기본 기준으로 보면 지난\n4000년 어치 발전\n의 88%만큼을\n고작 1년만에\n이뤘음\n올해가 아직 1개월 남았다는 걸 생각하면, 12월의 성과에 따라 4000년 어치 성과 이상을 채울 수도 있음\n이 정도면 지수적 발전도 아니고 좋은 의미로 벽을 세운 거임\n내년에도 수학 쪽에서 이런 식으로 이어질지, 아니면 다른 분야에서의 성과 때문에 오히려 눈길을 안 주게 될지도 기대되는 부분",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2bbd22358a80df614724c448f7afc12c0d596c278cf800742",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2bbd32054a50ff61c774b4f8f78f031c7f37d1164fd8382f0",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2bbd22954ac0fff19734e478f7ea4395b0d50aebb71dc5c02",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2bbd5275cae0ffc19784f438f73f3a56b0dace002c1b481bb"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "cm_ai_227c053933a1",
+      "source": "클리앙 AI당",
+      "category": "자작·프로젝트",
+      "title": "AI 비서 앱 '피클(Pickle)' 초대 링크 공유합니다 (초기화 티켓)",
+      "url": "https://www.clien.net/service/board/cm_ai/19303248?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-06 15:43",
+      "likes": "0",
+      "comments": "3",
+      "content": "요즘 쓰고 있는 AI 비서 앱 피클(Pickle) 초대 링크 남깁니다.\n단순 채팅만 하는 게 아니라 지메일·캘린더 연동해서 아침마다 브리핑해 주고, 정부24 혜택 조회나 웹 업무·문서 정리 같은 자잘한 일들을 알아서 처리해 줘서 꽤 편하게 쓰고 있습니다.\n초대 링크로 가입까지 완료하시면 가입하신 분과 저 모두 일일 사용량 '전체 초기화 티켓'을 받을 수 있습니다. 필요하신 분 편하게 쓰세요!\n초대 링크:\nhttps://pickle.com/i/ZWDK33LNZGVJ\n※ 대가성 안내: 위 링크를 통해 가입이 완료되면 추천인인 저도 초기화 티켓 혜택을 받습니다.",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "cm_ai_58b482d6ce03",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "Gemini 4 성능 개선",
+      "url": "https://www.clien.net/service/board/cm_ai/19303081?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-06 07:16",
+      "likes": "0",
+      "comments": "",
+      "content": "저희 회사에서는 Gemini를 사용하는데, 요즘 나온 Gemini 4가 이전 버젼보다 상당히 개선된면이 있네요.\n저 같은 경우 Gemini 3.8로 검증 프로그램을 작성했었는데, 최근 Gemini4로 audit을 해보니 기존 구현에서 빠진 부분이나, spec에 충돌이 있는 부분을 많이 찾아 주네요. 이전 버젼도 문제 없이 잘 사용하던 참이라 좀 놀랐습니다.\n이렇게 되면 새로운 AI 버젼이 나올때 마다, 다시 audit을 해야할 수 도 있겠네요.",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "cm_ai_e1f059744cb2",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클 초대장 5분",
+      "url": "https://www.clien.net/service/board/cm_ai/19302650?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-04 22:48",
+      "likes": "0",
+      "comments": "1",
+      "content": "https://pickle.com/i/4588LBKKZH9Y",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "cm_ai_9c5b7ae5af62",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "클로드 유료 사용하시는분 계실까요?",
+      "url": "https://www.clien.net/service/board/cm_ai/19302556?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-04 18:30",
+      "likes": "0",
+      "comments": "1",
+      "content": "업무용으로 사용해보려는데\nGpt는 유료계정사용해본적 있지만 클로드는\n사용해본적없어 잘몰라서 질문해봤어요.\n그리고 공유서비스하는것 할만한가요?",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "cm_ai_bbea0aad368b",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클 초대장 공유 합니다..",
+      "url": "https://www.clien.net/service/board/cm_ai/19302003?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-03 16:30",
+      "likes": "0",
+      "comments": "6",
+      "content": "피클 초대장 필요하시면 마음껏 사용하세요\nhttps://my-lje3r8d6hs.brewpage.app/",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "cm_ai_9616667dd899",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클(Pickle) 3주 넘게 써본 실사용 후기 + 초대장 공유합니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19301748?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-03 08:50",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요, 요즘 AI 에이전트 앱인 피클(Pickle)을 3주 넘게 실생활에 물려서 써보고 있는데, 생각보다 손이 많이 가는 잡무들을 잘 덜어줘서 후기 겸 초대장 공유합니다.\n단순히 채팅으로 답만 해주는 게 아니라 메일·캘린더나 웹 브라우저를 연결해 두면 알아서 처리해 주는 게 편하더라고요. 저는 주로 이런 용도로 쓰고 있습니다.\n- 매일 아침 일정·할 일·날씨 브리핑\n- 당근·중고나라·번개장터 조건 맞춰 매물 주기적 감시\n- 해외직구 배대지 입고 현황이나 DHL 반품 배송 추적\n- 필요할 때 배송·마감 체크용 미니앱 바로 만들어서 확인\n계정 연동은 원하는 것만 골라서 붙일 수 있고, 외부에 글 올리거나 결제하는 건 확인 후에만 진행되게 해둘 수 있어서 안심하고 쓰는 편입니다.\n혹시 써보실 분 계시면 아래 초대 링크로 가입해 보세요! 초대 링크로 가입하면 서로 사용량 초기화 티켓을 받을 수 있습니다.\nhttps://pickle.com/i/RMXRD67F8H6Z",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "news_9d257b07bbc4",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독] 네이버, 기업용 AI 'N클루' 2년 만에 접는다…사업 재편 속도",
+      "url": "https://www.clien.net/service/board/news/19303283?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-06 17:39",
+      "likes": "0",
+      "comments": "1",
+      "content": "[단독] 네이버, 기업용 AI 'N클루' 2년 만에 접는다…사업 재편 속도\n클로바X·큐 이어 기업용 AI 솔루션 정리\n대규모 AI 투자 부담에 '선택과 집중'",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "news_963b249259cd",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토",
+      "url": "https://www.clien.net/service/board/news/19302581?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-04 19:48",
+      "likes": "0",
+      "comments": "5",
+      "content": "메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토  - AI타임스\n메타의 개인용 AI 기기 '뮤즈 참(Muse Charm)'이 출시 초기 기대 이상의 판매 실적을 기록했다. AI 전용 기기들이 잇달아 시장 안착에 어려움을 겪었던 가운데 나온 성과로, 오픈AI도 내년 첫 AI 기기 출시를 준비 중이라는 점에서 주목된다.\n메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재\n메타가 스마트워치 개발 계획을 재개했다. 인공지능(AI) 에이전트 '뮤즈'를 중심으로 하드웨어 전략을 재편하면서 애플 아이폰과 유사한 형태의 기기 개발 가능성도 열어둬 주목된다.\nhttps://twitter.com/markgurman/status/2128517221513326933\nhttps://twitter.com/markgurman/status/2128517543023571214\nhttps://twitter.com/markgurman/status/2128517997191135393\nhttps://twitter.com/markgurman/status/2128527009261465922\nhttps://twitter.com/markgurman/status/2128539457683132831",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "news_20714d890529",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "LIG D&A, AI 기반 드론 방어 기관포 ‘L-CIWS’ 공개",
+      "url": "https://www.clien.net/service/board/news/19302353?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-04 11:56",
+      "likes": "0",
+      "comments": "",
+      "content": "[단독] [밀덕텔링] LIG D&A, AI 기반 드론 방어 기관포 ‘L-CIWS’ 공개\n함정 탑재용 근접방어무기 기반…1대의 레이더가 여러 대의 기관포를 AI로 통제",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "news_ba5f08e118fa",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "넥스텝, 육군본부 ‘AI 기반 경계작전체계 라이다 기술 실증’ 사업 완료",
+      "url": "https://www.clien.net/service/board/news/19302338?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-04 11:27",
+      "likes": "0",
+      "comments": "",
+      "content": "넥스텝, 육군본부 ‘AI 기반 경계작전체계 라이다 기술 실증’ 사업 완료\n2026-12-03 14:40\n기존 카메라·철책 감지센서 중심 경계체계의 기술적 한계 극복\n독자적인 융합 AI 기술로 미래 유무인 복합경계작전체계 기반 마련\n라이다(LiDAR) 기반 AI 기술 전문기업 넥스텝이 육군본부 주도의 ‘AI 기반 경계작전체계 라이다 기술 실증’ 사업을 성공적으로 완료했다. 넥스텝은 2025년 11월부터 수행한 이번 실증사업에서 독자적인 데이터 처리 기술과 군 특화 융합 AI 기술을 적용해 군이 요구한 기능과 성능을 충족하고, 라이다 기술의 군 경계작전 적용 가능성을 입증했다.\n라이다를 이용한 외곽 침입 감지 이미지\n‘AI 기반 경계작전체계 라이다 기술 실증’ 관제 화면\n저출산에 따른 병역자원 감소로 우리 군은 병력 중심의 작전체계를 AI와 첨단기술을 활용한 유·무인 복합체계(MUM-T·Manned-Unmanned Teaming)로 전환하고 있다. 특히 최전방 GOP 경계작전은 철책을 따라 병력을 배치하는 선형 방어에서 첨단 감시체계를 활용해 넓은 지역을 관리하는 경계작전으로 발전하고 있다.\n그러나 기존 GOP 과학화경계시스템은 카메라 기반 영상감시와 철책 중심 침입감지 방식으로 구축돼 복잡한 산악지형과 수풀, 야생동물, 악천후 등 다양한 자연환경에서 탐지 신뢰성을 확보하는 데 한계를 보여왔다. 실제 2025년과 2026년에 추진된 GOP 과학화경계시스템 성능개량사업에서도 참여업체들이 모두 성능시험을 통과하지 못해 새로운 기술적 대안의 필요성이 커지고 있다.\n또한 미래 경계작전체계에서는 철책 중심의 사후탐지를 넘어 감시 대상이 접근하는 단계부터 위치와 이동 상황을 파악하는 사전탐지 능력이 중요해지고 있다. 넥스텝은 기존 기술의 한계를 극복하고 변화하는 군 경계작전 환경에 대응하기 위해 라이다 기술을 군 경계작전에 적용했다.\n라이다는 레이저를 활용해 주변 환경을 3차원 공간정보로 구현하는 기술이다. 영상 중심의 기존 감시 방식과 달리 객체의 거리와 위치, 이동 방향 등을 정밀하게 파악할 수 있다.\n넥스텝은 독자적인 3차원 공간 데이터 처리 기술과 라이다 중심의 군 특화 융합 AI 기술을 개발했다. 이를 바탕으로 수풀과 악천후 등 복잡한 자연환경에서도 감시 대상의 탐지·식별 여부와 위치·이동 정보를 실시간으로 파악하는 경계감시체계를 구현했다.\n이번 실증은 기존 카메라와 철책 감지 센서 중심의 경계체계가 해결하기 어려웠던 기술적 과제에 라이다 기반의 새로운 해법을 제시했다는 점에서 의미가 크다. 군 주도의 실증을 통해 기술력도 입증했다. 특히 정밀한 3차원 공간 인지 기술은 향후 다양한 무인체계와 연계해 미래 유·무인 복합경계작전체계를 구현하는 데 중요한 기반이 될 것으로 기대된다.\n넥스텝은 이번 실증 성과를 바탕으로 후속 시범사업을 추진하고, 민간 분야의 외곽 침입 감시와 밀집 인파 관리 등으로 기술 적용 범위를 확대해 나갈 계획이라고 밝혔다.",
+      "images": [
+        "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/12/1846519753_20261203122648_6914467768.png",
+        "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/12/1846519753_20261203122657_1120663716.png"
+      ],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "news_c148a027dd74",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "AI 에이전트, 단순 도입 넘어 성과 관리로…'AI 운영' 뜬다",
+      "url": "https://www.clien.net/service/board/news/19302335?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-04 11:21",
+      "likes": "0",
+      "comments": "",
+      "content": "AI 에이전트, 단순 도입 넘어 성과 관리로…'AI 운영' 뜬다\n국내 업계 \"AI도 직원처럼 평가·관리해야\"…업무 권한·보안 통제 필요\nIT서비스 기업, AI 전환 지원 파트너로 진화…FDE 역할 확대\n사람 대신 성과로 돈 번다…한국 AWS 파트너, AI 시대 사업 모델 전환\nLG CNS·메가존클라우드·트웰브랩스 한자리에…FDE 육성 속도\n드마이오 AWS 부사장 \"고객상담 AI, 비용 절감 넘어 고객 만족도 높여야\"\n\"아마존 커넥트, 한국어 기술에 집중 투자\"\nAI발 보안 위협 현실화…AWS CISO \"AI 시스템 공격 800%↑\"\nAI가 해킹 수단 넘어 표적으로…SW 공급망 침해도 급증\n악성코드 선제 탐지…AI 에이전트 행동 검증 기술 공개\n에이미 허조그 AWS CISO \"블로그 보고 대응하면 늦다\"…오픈소스 선제 검증 나서 [AWS 리인벤트 2026]\nMCP 서버 위장 허니팟으로 '도구 포이즈닝' 포착…베드록 가드레일에 보안 위협 점검 추가\n[인터뷰] AWS 부사장 \"최첨단 AI 없어도 방어 가능…하네스가 관건\"\n허조그 최고보안책임자 \"AI 모델 성능만큼 운용 기술이 중요\"\nAI로 보안 비용·인력 한계 극복 가능…보안전략 재설계해야\n\"에이전트 믿지 말고 경계를 짜라\"…컨티뉴엄 개발 이끈 네하 룽타 디렉터의 보안 해법 [AWS 리인벤트 2026]\n[인터뷰] 네하 룽타 AWS 응용과학 디렉터\n[AWS 리인벤트 2026] \"에이전트로 연산 성능 10배↑\"…트레이니엄4 내년 하반기 출시 예고\n4비트 유효 정밀도 98% 양자화 기술 탑재\n[인터뷰] AWS \"AI가 데이터 슈퍼유저 됐다…기존 분석 방식 바꿀 때\"\n에이전트, 사람보다 쿼리 10~100배 생성…덕DB 앞세워 인프라 개편\n인간 뇌에서 해법 찾았다…AWS가 재설계한 AI 데이터센터 네트워크\n네트워크 비용 27%·전력 소비 40% 절감…스토리지 과금도 개선\n[AWS 리인벤트 2026] 아마존 EBS도 '종량제'로…AWS, 라우터 69% 줄인 새 네트워크 깔았다\n트래픽 쪼개 여러 경로로 분산…같은 공간서 처리량 33%↑·전력 40%↓\n아마존 '에르고', 공개 직후 허깅페이스 인기 AI 모델 1위 올라\n가격·추론 속도 앞세워 글로벌 오픈웨이트 AI 시장 공략",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "news_215009f05f95",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "실시간 음성·번역부터 암 연구까지…구글, AI 모델 확대",
+      "url": "https://www.clien.net/service/board/news/19302325?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-04 11:08",
+      "likes": "0",
+      "comments": "",
+      "content": "실시간 음성·번역부터 암 연구까지…구글, AI 모델 확대\n‘제미나이 4 라이브’와 ‘제미나이 4 라이브 트랜스레이트’를 소개합니다\n제미나이 4 라이브(Gemini 4 Live)와 제미나이 4 라이브 트랜스레이트(Gemini 4 Live Translate)는 더욱 빠르고 높은 품질의 실시간 오디오, 풍부한 표현력을 갖춘 2,000종 이상의 음성과 프로액티브 비디오(Proactive Video) 기능을 제공합니다. 또한 서치 라이브(Search Live)의 시각적 답변과 인텔리전트 아이웨어(Intelligent Eyewear)의 새로운 사용 경험도 구현해 줍니다.\n셀젬마(CellGemma): 암 연구 가속화를 돕는 세포 반응 예측\n구글 딥마인드의 새로운 오픈 모델은 인간 세포가 후보 치료법에 어떻게 반응하는지 예측합니다. 학계 파트너들과의 협력을 통해, 연구진들은 기존에 내성을 보이던 종양 세포가 CAR T 면역치료에 반응하도록 하는 약물을 발굴하는 데 기여했으며, 이는 실제 실험실 검증을 통해 입증되었습니다.\n헬스케어 분야의 가장 진보된 오픈 모델, ‘메드젬마 2(MedGemma 2)’를 소개합니다\n이제 개발자들은 메드젬마 2를 활용해, 의료진이 환자 병력을 조회하고 병원 가이드라인을 인용할 수 있는 유연한 임상 도구를 구축할 수 있으며, 이 모든 기능은 완전히 오프라인 상태에서 구동됩니다.",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "ruli_ai_e0312b6f9358",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360637",
+      "author": "",
+      "time": "2026-12-06 17:34",
+      "likes": "",
+      "comments": "",
+      "content": "",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "ruli_ai_4a3439423e02",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "중국 위성업체, 엔비디아 GPU로 군사 관련 AI 개발…이란에 위성도 판...",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360636",
+      "author": "",
+      "time": "2026-12-06 16:49",
+      "likes": "",
+      "comments": "",
+      "content": "",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "ruli_ai_c4b02888c809",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "오픈AI \"최신 AI, 안전성 시험 70% 간파…평가 의도 따라 행동 바...",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360635",
+      "author": "",
+      "time": "2026-12-06 16:46",
+      "likes": "",
+      "comments": "",
+      "content": "",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
+    {
+      "id": "ruli_ai_0d38713b3877",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "美 수출 통제에 中 반도체 자립 가속…CXMT, 엣지 AI 칩 설계 투자",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360629",
+      "author": "",
+      "time": "2026-12-06 14:22",
+      "likes": "",
+      "comments": "",
+      "content": "중국 반도체 기업 CXMT가 ASR의 주문형 AI 칩 자회사 지분 20%를 9억위안에 인수할 예정이다. 미국 규제로 엔비디아 접근이 막히자 중국 내 자국산 엣지 AI 칩 수요가 빠르게 늘고 있다.",
+      "images": [],
+      "collected_at": "2026-12-06T20:01:41+09:00"
+    },
     {
       "id": "thesingularity_e99556cb9a78",
       "source": "디시 특이점이온다",
@@ -23,7 +385,9 @@
       "content": "인간수학자들이 잡고있는 썩은동앗줄중 하나가 결국 인간의 검증을 거쳐야 저널에 나가고 수학이 될수잇다는건데\n이제 저건 인류의 검증능력에 심각한 결함이있고 AI가 검증도 훨씬 잘한다는거잖아\n앞으로 수학뿐아니라 다른 과학도 이게 퍼질거같음",
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132c1c5fd7c994b33ec69edaf171d30fe26f5a0a59ad02310f227e6b8acc7781cd0dbafb7592bd4690a5b901d9af8e91d2202f30b538594056536589bf4e0c923cf4d222b8"
-      ]
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_0c8c42486e01",
@@ -41,7 +405,9 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5377b1374c1ff44064e2bd8775db4029a4f97787bf546e3ae99edd44e8b0",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5375ba0221af66cb07c6dd72864d30d452c14eae1103b3f3e77051da14ce",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5379bb4a1e2b10d99f2434fe190202eff232de7eb4c2b14386dd7cebc67e"
-      ]
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_da509b5f44ad",
@@ -58,7 +424,9 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5375bd4354ba583834275865c04d3075fdc31fb3942d948c7dc7169f145542477b7e",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5373b0066b92fbaef85a52438ddbb875b74e454d3a8aecda6c3a9dd56b2eb9b0d42e",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5378babbe9c090e7626f93582a76ccfbf24b172c7ee910b36732f6585c8acdb9c1e7"
-      ]
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_ca60acd7d756",
@@ -73,7 +441,9 @@
       "content": "https://x.com/dummerspast39/status/2129237759357247758?a=Qq0wQfWr_A_zAOfgHBM&s=46\n🚨\n속보: 구글이 방금 AI로 수만 편의 수학 논문을 검토했는데, 그 과정에서 오류를 발견하고 있다\n딥마인드가 오늘 깃허브에 조용히 공개했다. 1700년대까지 거슬러 올라가 연도별로 저장소 하나씩 만들어 뒀다. 모든 논문이 컴퓨터가 검증하는 코드로 다시 작성됐으며, 이는 어떤 단계도 틀리거나 빠질 수 없다는 뜻이다. 2023년 논문만 약 6만 편이다. 논문 자체에 오류가 있는 경우, AI는 그 오류를 증명하는 증명을 작성했다. AI가 인간이 검증하는 대상에서 인간의 오류를 바로잡는 주체로 바뀐 것이다\nhttps://github.com/google-deepmind/formal-papers-2023/blob/main/arxiv/2301.00032/README.md",
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132e185fdbcb92bc31c1332041445366154bf9a4ee571b15dbdc28caa8"
-      ]
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_788503175421",
@@ -89,7 +459,9 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5372b1e798fea4db0c75e5619a44f3bcb8808941e442e84018f3ff8e170d7e4df816",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5375bee00bade58223ebe3a0bccae7e748e010c2f704339c77da58ba733ab7cd0d3c"
-      ]
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_720ac4c4c7eb",
@@ -108,7 +480,9 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2d6bf2455ad0df91f714a43e514f4c2ded0cc306919227ed94d",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b7139587ff703b085a8b76c9b044df99a2c81b60f16c25f51cf8ea",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2bbd32355a409fd197048418f2ef4f5f8616b0202cfd175a6"
-      ]
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_a6ab8b7e355f",
@@ -128,7 +502,9 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2d6bf2158a402fd1d734d46e114f278d20d50359d55eed9bb19",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2d6bf2158ac08f91f764945e414f3327ee086ae7752198b8906",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=2aa8d134e1db39a87abedab005&no=24b0d769e1d32ca73cec8efa11d02831ed3c848cabfee483347b0fb095ab03c533e4302d7fc780529209707e50f2d49547b80a5e476bb0eda273f9baaf800b8ba1af924b0ced8e01e08ef3d13630eb29b24902c571"
-      ]
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d879e425e648",
@@ -144,218 +520,9 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2bbd2275fa50cf61c744f458f2af05998881b268e8fef1c5e",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f8945036b14e2e9c06e474d2d59490b1b4b75794c2bbd1215fa40ef61f71484f8f2fa6b58b271af968d74d58b5"
-      ]
-    },
-    {
-      "id": "cm_ai_58b482d6ce03",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "Gemini 4 성능 개선",
-      "url": "https://www.clien.net/service/board/cm_ai/19303081?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-06 07:16",
-      "likes": "0",
-      "comments": "",
-      "content": "저희 회사에서는 Gemini를 사용하는데, 요즘 나온 Gemini 4가 이전 버젼보다 상당히 개선된면이 있네요.\n저 같은 경우 Gemini 3.8로 검증 프로그램을 작성했었는데, 최근 Gemini4로 audit을 해보니 기존 구현에서 빠진 부분이나, spec에 충돌이 있는 부분을 많이 찾아 주네요. 이전 버젼도 문제 없이 잘 사용하던 참이라 좀 놀랐습니다.\n이렇게 되면 새로운 AI 버젼이 나올때 마다, 다시 audit을 해야할 수 도 있겠네요.",
-      "images": []
-    },
-    {
-      "id": "cm_ai_e1f059744cb2",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클 초대장 5분",
-      "url": "https://www.clien.net/service/board/cm_ai/19302650?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-04 22:48",
-      "likes": "0",
-      "comments": "",
-      "content": "https://pickle.com/i/4588LBKKZH9Y",
-      "images": []
-    },
-    {
-      "id": "cm_ai_9c5b7ae5af62",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "클로드 유료 사용하시는분 계실까요?",
-      "url": "https://www.clien.net/service/board/cm_ai/19302556?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-04 18:30",
-      "likes": "0",
-      "comments": "1",
-      "content": "업무용으로 사용해보려는데\nGpt는 유료계정사용해본적 있지만 클로드는\n사용해본적없어 잘몰라서 질문해봤어요.\n그리고 공유서비스하는것 할만한가요?",
-      "images": []
-    },
-    {
-      "id": "cm_ai_bbea0aad368b",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클 초대장 공유 합니다..",
-      "url": "https://www.clien.net/service/board/cm_ai/19302003?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-03 16:30",
-      "likes": "0",
-      "comments": "4",
-      "content": "피클 초대장 필요하시면 마음껏 사용하세요\nhttps://my-lje3r8d6hs.brewpage.app/",
-      "images": []
-    },
-    {
-      "id": "cm_ai_9616667dd899",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클(Pickle) 3주 넘게 써본 실사용 후기 + 초대장 공유합니다",
-      "url": "https://www.clien.net/service/board/cm_ai/19301748?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-03 08:50",
-      "likes": "0",
-      "comments": "",
-      "content": "안녕하세요, 요즘 AI 에이전트 앱인 피클(Pickle)을 3주 넘게 실생활에 물려서 써보고 있는데, 생각보다 손이 많이 가는 잡무들을 잘 덜어줘서 후기 겸 초대장 공유합니다.\n단순히 채팅으로 답만 해주는 게 아니라 메일·캘린더나 웹 브라우저를 연결해 두면 알아서 처리해 주는 게 편하더라고요. 저는 주로 이런 용도로 쓰고 있습니다.\n- 매일 아침 일정·할 일·날씨 브리핑\n- 당근·중고나라·번개장터 조건 맞춰 매물 주기적 감시\n- 해외직구 배대지 입고 현황이나 DHL 반품 배송 추적\n- 필요할 때 배송·마감 체크용 미니앱 바로 만들어서 확인\n계정 연동은 원하는 것만 골라서 붙일 수 있고, 외부에 글 올리거나 결제하는 건 확인 후에만 진행되게 해둘 수 있어서 안심하고 쓰는 편입니다.\n혹시 써보실 분 계시면 아래 초대 링크로 가입해 보세요! 초대 링크로 가입하면 서로 사용량 초기화 티켓을 받을 수 있습니다.\nhttps://pickle.com/i/RMXRD67F8H6Z",
-      "images": []
-    },
-    {
-      "id": "cm_ai_39bd061498de",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클 초대장 나눔 합니다.",
-      "url": "https://www.clien.net/service/board/cm_ai/19300655?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-11-30 23:51",
-      "likes": "0",
-      "comments": "1",
-      "content": "https://pickle.com/i/DCGXTYDSJP3M\n하루 정도 써봤는데, 재미있고 신기하면서도, 조심해야 할 것 같은 느낌은 드는데,\n잘 쓰시는 분들에게는 유용할 것 같습니다.\n유용하게 쓰실 분들이 계셨으면 좋겠네요",
-      "images": []
-    },
-    {
-      "id": "news_963b249259cd",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토",
-      "url": "https://www.clien.net/service/board/news/19302581?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-04 19:48",
-      "likes": "0",
-      "comments": "4",
-      "content": "메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토  - AI타임스\n메타의 개인용 AI 기기 '뮤즈 참(Muse Charm)'이 출시 초기 기대 이상의 판매 실적을 기록했다. AI 전용 기기들이 잇달아 시장 안착에 어려움을 겪었던 가운데 나온 성과로, 오픈AI도 내년 첫 AI 기기 출시를 준비 중이라는 점에서 주목된다.\n메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재\n메타가 스마트워치 개발 계획을 재개했다. 인공지능(AI) 에이전트 '뮤즈'를 중심으로 하드웨어 전략을 재편하면서 애플 아이폰과 유사한 형태의 기기 개발 가능성도 열어둬 주목된다.\nhttps://twitter.com/markgurman/status/2128517221513326933\nhttps://twitter.com/markgurman/status/2128517543023571214\nhttps://twitter.com/markgurman/status/2128517997191135393\nhttps://twitter.com/markgurman/status/2128527009261465922\nhttps://twitter.com/markgurman/status/2128539457683132831",
-      "images": []
-    },
-    {
-      "id": "news_20714d890529",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "LIG D&A, AI 기반 드론 방어 기관포 ‘L-CIWS’ 공개",
-      "url": "https://www.clien.net/service/board/news/19302353?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-04 11:56",
-      "likes": "0",
-      "comments": "",
-      "content": "[단독] [밀덕텔링] LIG D&A, AI 기반 드론 방어 기관포 ‘L-CIWS’ 공개\n함정 탑재용 근접방어무기 기반…1대의 레이더가 여러 대의 기관포를 AI로 통제",
-      "images": []
-    },
-    {
-      "id": "news_ba5f08e118fa",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "넥스텝, 육군본부 ‘AI 기반 경계작전체계 라이다 기술 실증’ 사업 완료",
-      "url": "https://www.clien.net/service/board/news/19302338?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-04 11:27",
-      "likes": "0",
-      "comments": "",
-      "content": "넥스텝, 육군본부 ‘AI 기반 경계작전체계 라이다 기술 실증’ 사업 완료\n2026-12-03 14:40\n기존 카메라·철책 감지센서 중심 경계체계의 기술적 한계 극복\n독자적인 융합 AI 기술로 미래 유무인 복합경계작전체계 기반 마련\n라이다(LiDAR) 기반 AI 기술 전문기업 넥스텝이 육군본부 주도의 ‘AI 기반 경계작전체계 라이다 기술 실증’ 사업을 성공적으로 완료했다. 넥스텝은 2025년 11월부터 수행한 이번 실증사업에서 독자적인 데이터 처리 기술과 군 특화 융합 AI 기술을 적용해 군이 요구한 기능과 성능을 충족하고, 라이다 기술의 군 경계작전 적용 가능성을 입증했다.\n라이다를 이용한 외곽 침입 감지 이미지\n‘AI 기반 경계작전체계 라이다 기술 실증’ 관제 화면\n저출산에 따른 병역자원 감소로 우리 군은 병력 중심의 작전체계를 AI와 첨단기술을 활용한 유·무인 복합체계(MUM-T·Manned-Unmanned Teaming)로 전환하고 있다. 특히 최전방 GOP 경계작전은 철책을 따라 병력을 배치하는 선형 방어에서 첨단 감시체계를 활용해 넓은 지역을 관리하는 경계작전으로 발전하고 있다.\n그러나 기존 GOP 과학화경계시스템은 카메라 기반 영상감시와 철책 중심 침입감지 방식으로 구축돼 복잡한 산악지형과 수풀, 야생동물, 악천후 등 다양한 자연환경에서 탐지 신뢰성을 확보하는 데 한계를 보여왔다. 실제 2025년과 2026년에 추진된 GOP 과학화경계시스템 성능개량사업에서도 참여업체들이 모두 성능시험을 통과하지 못해 새로운 기술적 대안의 필요성이 커지고 있다.\n또한 미래 경계작전체계에서는 철책 중심의 사후탐지를 넘어 감시 대상이 접근하는 단계부터 위치와 이동 상황을 파악하는 사전탐지 능력이 중요해지고 있다. 넥스텝은 기존 기술의 한계를 극복하고 변화하는 군 경계작전 환경에 대응하기 위해 라이다 기술을 군 경계작전에 적용했다.\n라이다는 레이저를 활용해 주변 환경을 3차원 공간정보로 구현하는 기술이다. 영상 중심의 기존 감시 방식과 달리 객체의 거리와 위치, 이동 방향 등을 정밀하게 파악할 수 있다.\n넥스텝은 독자적인 3차원 공간 데이터 처리 기술과 라이다 중심의 군 특화 융합 AI 기술을 개발했다. 이를 바탕으로 수풀과 악천후 등 복잡한 자연환경에서도 감시 대상의 탐지·식별 여부와 위치·이동 정보를 실시간으로 파악하는 경계감시체계를 구현했다.\n이번 실증은 기존 카메라와 철책 감지 센서 중심의 경계체계가 해결하기 어려웠던 기술적 과제에 라이다 기반의 새로운 해법을 제시했다는 점에서 의미가 크다. 군 주도의 실증을 통해 기술력도 입증했다. 특히 정밀한 3차원 공간 인지 기술은 향후 다양한 무인체계와 연계해 미래 유·무인 복합경계작전체계를 구현하는 데 중요한 기반이 될 것으로 기대된다.\n넥스텝은 이번 실증 성과를 바탕으로 후속 시범사업을 추진하고, 민간 분야의 외곽 침입 감시와 밀집 인파 관리 등으로 기술 적용 범위를 확대해 나갈 계획이라고 밝혔다.",
-      "images": [
-        "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/12/1846519753_20261203122648_6914467768.png",
-        "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/12/1846519753_20261203122657_1120663716.png"
-      ]
-    },
-    {
-      "id": "news_c148a027dd74",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "AI 에이전트, 단순 도입 넘어 성과 관리로…'AI 운영' 뜬다",
-      "url": "https://www.clien.net/service/board/news/19302335?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-04 11:21",
-      "likes": "0",
-      "comments": "",
-      "content": "AI 에이전트, 단순 도입 넘어 성과 관리로…'AI 운영' 뜬다\n국내 업계 \"AI도 직원처럼 평가·관리해야\"…업무 권한·보안 통제 필요\nIT서비스 기업, AI 전환 지원 파트너로 진화…FDE 역할 확대\n사람 대신 성과로 돈 번다…한국 AWS 파트너, AI 시대 사업 모델 전환\nLG CNS·메가존클라우드·트웰브랩스 한자리에…FDE 육성 속도\n드마이오 AWS 부사장 \"고객상담 AI, 비용 절감 넘어 고객 만족도 높여야\"\n\"아마존 커넥트, 한국어 기술에 집중 투자\"\nAI발 보안 위협 현실화…AWS CISO \"AI 시스템 공격 800%↑\"\nAI가 해킹 수단 넘어 표적으로…SW 공급망 침해도 급증\n악성코드 선제 탐지…AI 에이전트 행동 검증 기술 공개\n에이미 허조그 AWS CISO \"블로그 보고 대응하면 늦다\"…오픈소스 선제 검증 나서 [AWS 리인벤트 2026]\nMCP 서버 위장 허니팟으로 '도구 포이즈닝' 포착…베드록 가드레일에 보안 위협 점검 추가\n[인터뷰] AWS 부사장 \"최첨단 AI 없어도 방어 가능…하네스가 관건\"\n허조그 최고보안책임자 \"AI 모델 성능만큼 운용 기술이 중요\"\nAI로 보안 비용·인력 한계 극복 가능…보안전략 재설계해야\n\"에이전트 믿지 말고 경계를 짜라\"…컨티뉴엄 개발 이끈 네하 룽타 디렉터의 보안 해법 [AWS 리인벤트 2026]\n[인터뷰] 네하 룽타 AWS 응용과학 디렉터\n[AWS 리인벤트 2026] \"에이전트로 연산 성능 10배↑\"…트레이니엄4 내년 하반기 출시 예고\n4비트 유효 정밀도 98% 양자화 기술 탑재\n[인터뷰] AWS \"AI가 데이터 슈퍼유저 됐다…기존 분석 방식 바꿀 때\"\n에이전트, 사람보다 쿼리 10~100배 생성…덕DB 앞세워 인프라 개편\n인간 뇌에서 해법 찾았다…AWS가 재설계한 AI 데이터센터 네트워크\n네트워크 비용 27%·전력 소비 40% 절감…스토리지 과금도 개선\n[AWS 리인벤트 2026] 아마존 EBS도 '종량제'로…AWS, 라우터 69% 줄인 새 네트워크 깔았다\n트래픽 쪼개 여러 경로로 분산…같은 공간서 처리량 33%↑·전력 40%↓\n아마존 '에르고', 공개 직후 허깅페이스 인기 AI 모델 1위 올라\n가격·추론 속도 앞세워 글로벌 오픈웨이트 AI 시장 공략",
-      "images": []
-    },
-    {
-      "id": "news_215009f05f95",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "실시간 음성·번역부터 암 연구까지…구글, AI 모델 확대",
-      "url": "https://www.clien.net/service/board/news/19302325?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-04 11:08",
-      "likes": "0",
-      "comments": "",
-      "content": "실시간 음성·번역부터 암 연구까지…구글, AI 모델 확대\n‘제미나이 4 라이브’와 ‘제미나이 4 라이브 트랜스레이트’를 소개합니다\n제미나이 4 라이브(Gemini 4 Live)와 제미나이 4 라이브 트랜스레이트(Gemini 4 Live Translate)는 더욱 빠르고 높은 품질의 실시간 오디오, 풍부한 표현력을 갖춘 2,000종 이상의 음성과 프로액티브 비디오(Proactive Video) 기능을 제공합니다. 또한 서치 라이브(Search Live)의 시각적 답변과 인텔리전트 아이웨어(Intelligent Eyewear)의 새로운 사용 경험도 구현해 줍니다.\n셀젬마(CellGemma): 암 연구 가속화를 돕는 세포 반응 예측\n구글 딥마인드의 새로운 오픈 모델은 인간 세포가 후보 치료법에 어떻게 반응하는지 예측합니다. 학계 파트너들과의 협력을 통해, 연구진들은 기존에 내성을 보이던 종양 세포가 CAR T 면역치료에 반응하도록 하는 약물을 발굴하는 데 기여했으며, 이는 실제 실험실 검증을 통해 입증되었습니다.\n헬스케어 분야의 가장 진보된 오픈 모델, ‘메드젬마 2(MedGemma 2)’를 소개합니다\n이제 개발자들은 메드젬마 2를 활용해, 의료진이 환자 병력을 조회하고 병원 가이드라인을 인용할 수 있는 유연한 임상 도구를 구축할 수 있으며, 이 모든 기능은 완전히 오프라인 상태에서 구동됩니다.",
-      "images": []
-    },
-    {
-      "id": "news_1dae3543bc90",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "'양자내성암호 전환 서두르자'…구글·MS·애플·오픈AI 등 공동성명",
-      "url": "https://www.clien.net/service/board/news/19301961?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-03 15:01",
-      "likes": "1",
-      "comments": "1",
-      "content": "앤트로픽이 울린 경종…암호화 업계 위기 직면하나\nCNBC \"투자자에게는 양자컴 시대 앞서 기회 될 수도\"\n美 정부 \"AI 발전, 암호화 기술에 즉각적·광범위한 위협 아니다\"\n앤트로픽 새 알고리즘 공개에 암호체계 붕괴 우려 확산…美 정부 진화\n백악관·NSA 등 공동성명 \"디지털 인프라·사이버보안 개선 시급\"\n美국가안보국 \"AI發 보안 위협\"…양자내성암호 조속 전환 촉구\n앤트로픽, 양자컴퓨팅 대비 암호체계 취약점 찾아\nNSA \"임박한 위협 아니지만 선제 대응해야\"\n美NSA \"AI의 암호화 기술 위협 심각\"…양자내성암호 전환 촉구\n美정부 공동성명 \"즉각적이고 광범위한 위협은 아냐\"…위험 평가 온도차\n앤트로픽 발표와 연관성 불분명…금융거래·이메일 등 보안 우려\n\"양자내성암호 전환 서두르자\"…구글·MS·애플·오픈AI 등 공동성명\n오픈AI 연구책임자 \"인터넷 녹여버릴 수도\"…AI 암호해독 공포\nJoint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | CISA\nJoint statement on transition to post-quantum cryptography \\ Anthropic\nJoint statement on transition to post-quantum cryptography | OpenAI",
-      "images": []
-    },
-    {
-      "id": "ruli_ai_2ae76ea59800",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "AI 재귀적 자기개선 이미 시작…6~18개월 내 초지능 등장 가능성",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360601",
-      "author": "",
-      "time": "2026.12.05",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": []
-    },
-    {
-      "id": "ruli_ai_d030f23e772b",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360600",
-      "author": "",
-      "time": "2026.12.05",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": []
-    },
-    {
-      "id": "ruli_ai_6e193f842598",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360598",
-      "author": "",
-      "time": "2026.12.05",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": []
-    },
-    {
-      "id": "ruli_ai_b0767050f24d",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "오픈AI, IPO 앞두고 경영 전략 전환…\"사용자 수보다 매출\"",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2360596",
-      "author": "",
-      "time": "2026.12.05",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": []
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_0b8f52546f54",
@@ -371,7 +538,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4757ebb855a6b357d60ff243bd98dc66a5337ecb3f006da3a1358dbf7b16a16dae1a4e1e4a89ececebe44b53484c540222bc4da5568bda95d8a9b9561796a81d74c11eb6e18de1d1e26"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_51e18bb3a535",
@@ -385,7 +553,8 @@
       "comments": "15",
       "content": "원작은 Hyun's Dojo의 The Imitator Collab, 11년 전 영상인데 진짜 좋아하는 스틱맨 영상임\n어디 올리기엔 원작 영상부터 콜라보 영상이라 각자한테 허락도 못받겠고\n스틱맨 기반이라 퀄리티도 너무 들쭉날쭉하고 가면 갈수록 구려지는데\n그냥 프롬프트 자동화 연습도 할 겸 한 번 끝내기라도 하자는 마음으로 끝냈는데 만든거 아까워서 누군가라도 즐겨주면 좋겠음\n씨댄스 토큰이랑 시간 제법 소모해버림\n등장인물은 중국 AI 의인화, 갤산 AI 의인화, 챈산 AI 의인화들임",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_3105fdd5d0b1",
@@ -401,7 +570,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dc0e99dfc75478caee5decd128950c2ebb87ffd245a1f2f"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_095ec945997c",
@@ -417,7 +587,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dc5e19df8794b80a6edd9cd458c2d25535aa1cfa3e093a6"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_cb6e70df0d1c",
@@ -440,7 +611,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dc5e799fd70498aace8d2cd42d8ff8320006e2acd04c5a9",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dc2e39bfa724d80abe8dacd40d91ecf64bb2f5ad5fa027c"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_412d22cf2b4c",
@@ -460,7 +632,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4767ebb3b96158dd329d837dd24fefd7314ae68650f3291183717bf1e26f443bcb48b0becae87f65e532abbdad2bcecf2a602915743724ce0a71812140d4189fabf0bcba9e3e88239a20531d694f01d3bd8e7",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4767ebb3b96158dd329d837dd24fefd7314ae68650f349f153310bb1a22f243bcb0850cae18b479cb4772fd5e1394cf7a8c4865b5c38863b831e4310197a602b73d30b8ed860cf2ccdedbc606f0"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_ac6ee9f98813",
@@ -483,7 +656,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dcbe49ff8744b8daaefddcd468f77e4ee39605c3c6a3784",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dc1e691fd714c89acecddcd438fc1b593a264de29857f55"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_97e2fae3b8c7",
@@ -497,23 +671,8 @@
       "comments": "10",
       "content": "일론 얘는 도대체 모르는 분야가 뭐임?\n테슬라 리얼뷰 월드모델 원리도 설명 잘하던데;;\n이 사람 뇌 ㄹㅇ 연구감 아님?\n생물학, 뇌과학, 로켓공학, ai, 자동차공학, 자율주행, 물리학, 로봇공학",
       "images": [],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_e7cf6502bdd9",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "대회] 특갤툰 창작 대회를 개최합니다! (수정)",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1580570&exception_mode=recommend&page=1",
-      "author": "YouWillNeverKnowWhy",
-      "time": "2026-12-04 03:42:24",
-      "likes": "32",
-      "comments": "34",
-      "content": "특붕이들의 창의력과 만화 실력을 뽐낼 수 있는 특갤툰 창작 대회를 개최합니다.\n■ 대회 상품\n1등 : BBQ 황금올리브 치킨\n2등 : 맘스터치 싸이버거 세트\n3등 : 맘스터치 싸이버거\n아쉽게 탈락하신 참가자분들 몇몇 : 1,000원 상당의 상품권\n■ 대회 주제\n자유 주제입니다.\n개그, 일상, 감동, 풍자 등 장르에 제한은 없으며, 본인이 가장 자신 있는 주제를 선정하여 자유롭게 특갤툰을 제작해 주시면 됩니다.\n■ 참가 방법 및 유의사항\n대회에 참가하시는 분들은 반드시\n대회 탭\n을 이용해 주세요.\n공정한 승부를 위해 순위는 갤러리 이용자들의 투표를 통해 결정됩니다.\n선정성에 별도의 제한을 두지는 않으나, 완장의 기준에 따라 게시글이 삭제될 경우 얄짤없이 참가 자격이 박탈됩니다. 알아서 수위를 조절해 주세요.\n■ 추가 안내 (출품 및 중복 수상 관련)\n보다 많은 작품의 출품을 장려하기 위해 참가자 1인당 최대 2개의 작품까지 출품할 수 있도록 하겠습니다.\n단, 여러 참가자에게 골고루 수상 기회를 제공하기 위해 1~3등 상품의 중복 수상은 제한합니다.\n동일 참가자의 두 작품이 모두 3위 이내에 선정될 경우, 가장 높은 순위에 해당하는 상품을 지급하고 나머지 작품에는 1,000원 상당의 상품권을 지급합니다. 중복으로 인해 발생한 공석은 차순위 참가자에게 승계됩니다.\n참가자분들께서는 이 점 참고해 주시기 바랍니다.\n■ 대회 일정\n참가 기간 : 12월 4일 ~ 12월 11일 정각까지\n투표 시작 12월 12일~ 12월 13일 정각까지 (발표 및 상품 지급일 12월 14일)\n평소 특갤툰을 만들어 보고 싶었던 특붕이들이나 자신의 창작력을 뽐내고 싶었던 특붕이들 모두 환영합니다.\n많은 관심과 참여 부탁드립니다.",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c6132c1e5fd3c994bb37c213622cabc6d163a771f8cc0a630aa9d1d4e354"
-      ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_8e74470be1e7",
@@ -529,7 +688,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4767ebb3b96158dd329d837dd24fefd7314ae68650f30951e371fb81825f247bce2d80ef2ecebb0805d3c3ed5fd836266d7155e9e42a13136ce980aadb89132"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_b09df1e13693",
@@ -552,7 +712,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace391fe784988aeead9a62cd9dc943f5e6e393ad9ce0f6b",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace591f2744b8ba7e5dfa42c8ee973ceeeae3cd537854d41"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_dac25101e736",
@@ -566,7 +727,8 @@
       "comments": "21",
       "content": "발걸음만 봐도 이새낀 v3인데\n차원이 다름\n뭐야 어제나왔는데 왜 다들 모르고있었냐",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_c1c90fac8db9",
@@ -583,7 +745,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4767ebb3b96158dd329d837dd24fefd7314ae68650f35951a3b13bf1f22f542bcb18c5acb5149497fb365f14100affcd8ae1c38bdc002d68b18a50ecd",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4767ebb3b96158dd329d837dd24fefd7314ae68650f3e9f1f3317bc1d25f545bcb0db0df6de27d15f562c517aa2d3bba03b1dd994d57a0e5267bcdd48"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_20e30c2cff99",
@@ -601,7 +764,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace19af8754b8caeebdaa42c8f46399f92c590aee02a9cc7",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace59bf2704c8cabecdba02c8fb4515909c77e89b23a6878"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d1c894b452d5",
@@ -617,7 +781,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dc6e49ffe794b8eadebd9cd4a8b28a4853ff12c3c9edc39"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_da68d40c7e29",
@@ -634,7 +799,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132c1c5fdacd91be36c561ab20052571904c6928abaa6f2575052c9d5504f2f0264e671ccb2ede3dce1cf5f8334a8bd808bdaa7071cfb0ba403ba4267051fd0a36f1f5ffed3776b18306f4c7",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4767ebb3b96158dd329d837dd24fefd7314ee347c02afb96c24c625f71851b06af433ad206605c28d4486d8602d52150fea0f"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d136dfc71d1f",
@@ -648,7 +814,8 @@
       "comments": "17",
       "content": "일단 나부터 ㅅㅂ 제미나이 3.0한테 수능하고 지능 뒤쳐짐.\n남은 건 내 몸뚱아리 밖에 없다 이거야 ㅋㅋㅋ",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_b6301dabd14c",
@@ -665,7 +832,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace499fd774f81a8e4dda72c8cdb53cf90ce8ef52a83c6ff",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace198fe744d8eacecdaa02c8e19dabc83835cc144f5fee7"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_dca82e034085",
@@ -682,7 +850,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace799fb714d8aa9e4d2ab2cdfbb6a3d86bb263721ad640a",
         "https://opengraph.githubassets.com/100ac945fcb446a6a769259a54a69f02f52d8f44cb1e961de605c8739cd7fc94/openai/math"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_0b4fd662fca1",
@@ -699,7 +868,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4767ebb3b96158dd329d837dd24fefd7314ae68650f35901d3a10b0152ef143bce28e5dd064703a01f1529f4a9ce5d52c1dff2111009265a593c8fffbbfd21dc627eee1841376e15621",
         "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658eb3a20dcafaa79758ed284002c085c7484aeac4d895aa4dbecce2f9af571a99bbe3abaa2c08ba5877432578e157533c4e3390ca0e6c3878f"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_dc619f5f6fa5",
@@ -713,7 +883,8 @@
       "comments": "19",
       "content": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/\n지난주 오픈AI는 AI가 생성한 프리프린트 「행렬 곱셈 지수는 4분의 9이다(The matrix multiplication exponent is nine fourths)」를 공개했습니다. 그런데 MIT의 라이언 윌리엄스 교수를 비롯한 독립 연구자들이 논문을 살펴보다가, AI 모델이 행렬 곱셈 문제를 푸는 도중 지나가는 단계로 훨씬 더 거대한 난제를 증명해 버렸을 가능성을 발견했습니다.\n그 난제는 이론 컴퓨터 과학의 주요 미해결 문제인 '초선형 불 회로 하한선(superlinear Boolean circuit lower bounds)' 증명, 구체적으로는 '원소 고유성(Element Distinctness) 문제'에 대한 증명입니다. 윌리엄스 교수는 이 분야를 \"1970년대 초반 이후 사실상 연구의 블랙홀이었던 영역\"이라고 표현했습니다.\n일반 불 회로의 하한선(특정 문제를 해결하는 데 필요한 기본 논리 게이트의 최소 개수)을 증명하는 것은 궁극적으로 'P 대 NP(P vs NP)' 문제를 풀기 위한 핵심 경로 중 하나입니다. 1984년 노르베르트 블룸이 특정 문제에 대해 3n개 게이트라는 하한선을 증명한 바 있습니다. 이후 40년 동안 인류 연구자 전체가 매달려 끌어올린 기록은 2022년에 달성한 약 3.1n개가 전부였습니다. 4n조차 넘지 못한 것입니다. 반세기 동안 그 누구도 P나 NP에 속하는 구체적인 문제에 대해 단순 선형 한계(n에 특정 상수를 곱한 값)를 돌파하지 못했습니다.\n그런데 오픈AI의 새 논문 깊숙한 곳에 '원소 고유성 문제'(목록의 모든 항목이 중복 없이 유일한지 확인하는 문제로, P에 속함)를 풀려면 n(\\log n)^a에 비례하는 크기의 일반 불 회로가 필요하다는 증명이 숨어 있었습니다. 만약 이 증명이 정식 검증을 통과한다면, 역사상 최초로 P 또는 NP 문제에 대해 일반 불 회로의 초선형 하한선을 증명한 사례가 됩니다.\n추가(Edit): 방금 한 오픈AI 직원이 \"우리도 알고 있었음(we knew)\"이라고 글을 올렸습니다.\n2줄 요약\n1. 저번 주 오픈AI가 던진 AI 작성 행렬 곱셈 논문 뜯어보던 MIT 교수들이 본론보다 더 미친 게 박혀있는 걸 발견함.\n2. 인간 천재들이 40년 갈아 넣어서 3n → 3.1n 겨우 올린 50년 묵은 난제(P vs NP 핵심 길목)를 AI가 걍 지나가는 중간 과정으로 뚫어버림",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_60f4fe36f7f9",
@@ -735,7 +906,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace990f3714b8aa6ead3a32c8ec482619aca5b40ebd02aeb",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a000ace19dfc70498ca9efd2a62cddfe19c539ede15b157a3fd6"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_381e875263c3",
@@ -758,7 +930,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dc1e49afd724b80abe5d8cd45da93cb21b7b1b1302aca4a",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f897501e81be683e6081d468034fe970b06a5a75a06dc4e39af9754d88aaecddcd47d379d9244600eb8aba80c3"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_73d67c2c6455",
@@ -776,7 +949,8 @@
         "https://nstatic.dcinside.com/dc/w/images/minorbg.png",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198c451f3fffaa3a491ce64381b87b930f31646cc1b0f332f6afd"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_4fedebed25a0",
@@ -790,7 +964,8 @@
       "comments": "2",
       "content": "https://x.com/bfl_ai/status/2128552176729694556\nFLUX 3.1 Image를 소개합니다. 세계에서 가장 빠른 최첨단 이미지 모델입니다.\n모델은 사용자의 입력에 즉각 반응하는 도구처럼 느껴져야 합니다. 이제 3초 만에 이미지를 생성하고 편집할 수 있습니다.\n거의 실시간 속도로, Nano Banana 2.1보다 더 높은 품질을 제공합니다.\n여러 참조 이미지를 일관성을 유지하며 활용하고, 픽셀 단위로 정밀하게 편집하는 데 탁월합니다.\n가중치를 라이선스 받아 데이터, IP, 제품 또는 시각적 스타일에 맞게 맞춤 설정하세요.\n스레드에서 무료로 사용해 볼 수 있는 링크를 확인하세요.",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_90723224e2c8",
@@ -806,7 +981,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198a93cfaf0ffa4a790ca643f73efb7f7cdd140865a8415d8ca"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_a3b4f7dc5274",
@@ -828,7 +1004,8 @@
         "https://www.nudgehost.com/api/files/f9514ed4-8ce1-4fe9-b4e0-45b5572ab288/thumbnail",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e18774fc35abc08ac79bab3cd5eca61bc00c60ed895c165dda7dce"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_caea442db254",
@@ -847,7 +1024,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4777ebbfe7f7e8b274c60076665775cfea1811bd3b42fa8d85008e780fe8e8ec6b52994bc6c6b0920bb1ce9c582172cf872b4ffdf04233d486e12b8a59b7f311ef2c0584a2281f1dda126ca0dbfdb3292e4a0",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4777ebbfe7f7e8b274c60076665775cfea1811bd3b42ea5d95100ef88f58a8ac6bc7bc3ec154727c803892e555775a052dd1f45295ad8ac53a708bc1d6fff7242a82a845c5dd1cc2c91f38b58f2f4966051cd"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_fa27f9e92490",
@@ -864,7 +1042,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198c451f2fffba7a996c9633d1e87e4af701c0887500c893c7c4f",
         "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658ee207128c1f5f3fe79dadd17aa389c16aaf7297968bdc5e552134d51ed9e0c725b51433bb31b2c2fa22f39ec6cf4"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_26d070e9c3a1",
@@ -880,7 +1059,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4777ebbfe7f7e8b274c60076665775cfea1c2496f1eb92c2b7fde4039455c80290b0a773c8efbc8e18bfe7f55f274b9ce7a5d84"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_0c22f5a25b5d",
@@ -897,7 +1077,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4777ebbfe7f7e8b274c60076665775cfea1811bd3b420a6da5308e288f08d83c6eb29934d8b8091ef073780b3b04cd1aa2ba263f60a2583e62b694ce7091bace503",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4777ebbfe7f7e8b274c60076665775cfea1811bd3b42fa7d55704e482f7878ac6b97bc5d41f8210624f31d0d1f7499334e13c6c60588b8b74ec003036d56c7c6637"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_89e57a1345cf",
@@ -914,7 +1095,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c5c2132f1b5fdacd91b83ec21ffb1901dbd78eae7be6bebc9368990fff8370fdc90a1b99854594ee8334ac88e23ba228a8771733567ce89b",
         "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658ea27706c30d02de4e170b72227b360c6eb1b4bb443fd3b543dedbea542c86ffb4ddda32fc2dc80593f520714d81b537b69da4a138fa2"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_a767cbc97583",
@@ -931,7 +1113,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198a93df9fefea4a791c1693b73ecb69861ed8d36fcd981e89e",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198a93cfaf9fca4a891ce603b73b9e544b5d88ce3260daa9c55"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_0b1ea58cda12",
@@ -945,7 +1128,8 @@
       "comments": "6",
       "content": "기사를 읽어봤으면 그딴 개소리는 할 수가 없음\n입법을 씨발 말이 되는 소리를 해야지 읽어봐\n그냥 ai 기업에 돈 뜯어내고 지들 협회 밥.그릇 챙기는데 혈안된 논리들만 가득함\n애초에 ai 음악을 음악으로 인정 안 하는 스탠스도 명확하고\n저런 거 옹호하는 놈들은 다 쁘락치새끼들이거나 지능 낮은 내부의 적이라 갱차 박는 게 맞음",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_3bf9919908ad",
@@ -962,7 +1146,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198c451fcf0f8a2a197ca623a1f87b4d8ecbceddfb484b39ed7f9",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198a936fffafea6a590c8643a73bae38f2e113870ca44611be4"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_f64a11b0ff24",
@@ -985,7 +1170,8 @@
         "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198c451f9f0f2a9a490cb663d1d87b5cc314605f36d0719e0fbd4"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_a4ff09948087",
@@ -1001,7 +1187,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4777ebbfe7f7e8b274c60076665775cfea1811bd3b42ea6d55404ee81f38c82c6b97a97edfcb0261dbae1ae4a3b6e8c3f86b8a0568efa31c598c4794f0d7969b221ac7e6ea5609816cfcf72fe46974c3b28"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d98a5b5474cb",
@@ -1017,7 +1204,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198a93ffdf0f2a2a89ccb603d73ece44443a59e9b4fce65d0ca"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_1dc88b4a30c8",
@@ -1033,7 +1221,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4777ebbfe7f7e8b274c60076665775cfea1ce4b2aeb32da952883d4c634bdb79f42e05c44e8e53dfe2a924d38cc1b8fb8767985"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_ddb323d06188",
@@ -1049,7 +1238,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4777ebbfe7f7e8b274c60076665775cfea1c14d5d78ee1dce3a9906579fde3ed1612b57ef4a48713e9eb3a0446f3dd8cb3ba9f2"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_351aef03dee7",
@@ -1072,7 +1262,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198a93cf3fffba9a590c9683b73ece12297d2b1cbc14ec84759",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f896504f9519128377ea0ed9db55c03322e1c43198a93af8f9fda9a89cce603d73beb30f6191c8f754fe6c14fc"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_3831ad705a2c",
@@ -1095,7 +1286,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f89150fed082e7c95e80fc31b4305f9ca48aa757826ee61cd7596eeb46e5b357b1314ea6d6ea580cadcbf0eaf0fd",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f89150fed082e7c95e80fc31b4305f9ca48aa757826ee61ad5536aec41e5b454b8311deed48b1b57b162495cb5ff"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_cd67e249817a",
@@ -1111,7 +1303,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f89150fed082e7c95e80fc31b4305f9ca48aa75782038f18d4536ae841edb652d70c44b9069524a0c0e5f9cc23"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_c9da8b8781c1",
@@ -1127,7 +1320,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4707ebb5dba41e3fca433d0ea79be68401c92a88b0aa7352dba76d536d3ae9ce6db95ee3b724b88b562b464e5750dcc27cdb25be0539a4585dae98410cecef4b54a677fa5bb446b2fa85272bbf33a4557f0f03972768b5c2a0331850c60a0a8a8f5eaa53acdddad40d45d"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_52a525ae9cf4",
@@ -1143,7 +1337,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4707ebb5dba41e3fca433d0ea79be68401c9eab59996250af822e58fdf8f75e32f784aac22725c3697afee5a5c3620a658f61cd"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_9d0902d96c4f",
@@ -1159,7 +1354,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f89150fed082e7c95e80fc31b4305f9ca48aa75782038119d55468ec43e3b357d70c1e212ec5ec5bfcee4944da"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_61029aaf0838",
@@ -1175,7 +1371,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4707ebb5dba41e3fca433d0ea79be68401c92ab97aa0dd11e81e59e9522da5a276d14ceedb1d3480f5971d07095d0d6fa1650b1"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d20192c790aa",
@@ -1192,7 +1389,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4707ebb5dba41e3fca433d0ea79be68401c9fac5edac5beca6f1a64061d67961378033ed0079f4014ff14ca6773ed",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4707ebb5dba41e3fca433d0ea79be68401c94abec4ffc05fe549e10657d8e61de262bfb970d1eeb8b32152d32ffdd"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d0a2c60dca04",
@@ -1208,7 +1406,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f89050155466edfa6dc61f3dd1126c2fc980b58340d115e68a59e4aa4ae9532905848c21d73b51921531268930"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d750e1847e8a",
@@ -1225,7 +1424,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4717ebb2fee3856f34a82427bce005c8ac0c390c8031f06f52e72078eddddec77581f33fffc0319990d0f9d345cc6bd91d949d0",
         "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658eb2c746dafee876db9168f1b4c82941670c3e3df01493fc81fe9438971178b400c044b8836a78f76fede4821247125b6"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_fa0a6e9494b3",
@@ -1239,7 +1439,8 @@
       "comments": "7",
       "content": "인정 하면 개추 점",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_a6ffb0198005",
@@ -1253,7 +1454,8 @@
       "comments": "15",
       "content": "잘나와서 미국의 속도조절을 막아다오",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_2814bb10da90",
@@ -1270,7 +1472,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132d1b5fd4cf91b936c10410171d86f0bc2a44b59f9f1b529b4bee0c2c",
         "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e92c79c738092168585be0bcf0be6f6eb124846878015eafb24e3fc5cca4e5e8e309366080c41c8887eb6dcf73c2b7"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_e0177ed3129e",
@@ -1286,7 +1489,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4717ebb2fee3856f34a82427bce005c8ac08dc09733950bb2d2f40d2132cca41180badbe0fcddc7955ad6871234c11437e7cf1f0054d386a61cb257d58d0a85653f51994c0b31aad67239e0b1a41c86f1fc6e58231d748b6c473fac3813e2125dc483f750c6490b8f118c7ae35d5feca6e0e077fc5361383db5c9c10543a9df96e8a146"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_47a9d77ea814",
@@ -1305,7 +1509,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4717ebb2fee3856f34a82427bce005c8ac0c2932ecf3a3b063c38d31f1c11df05d0f14d6e6d456ecfd43cf04080c878e8d717dadcda9330600fd7adc26121935a1fdf171d36c92431665f56a6890619ebe18cc6ebec9847dbafb3527949e64da8e37261a3d5cacab30f8d",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4717ebb2fee3856f34a82427bce005c8ac0cc963f31eff9f3a521afdd16626285baf41798b499db8ab3d2750d086be1a5f65cbfdff4f3c7ea91104554095fbea21afa9202109048f253f0eee897cd84774d26957f6222e35816ef4267cecd5246b233a964b23dcca30e37"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_26785d93ccf2",
@@ -1321,7 +1526,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f89350568f67fc6d15e658820ea6a7eb42a80c4db4ac329a5ceb9a4ce4de60dccc3b0d7b1c5a1e672cbd6ef34fa2"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_0fddcb70e104",
@@ -1335,7 +1541,8 @@
       "comments": "72/1",
       "content": "나는 작곡가 지망생이었거든\n혼자 작곡도 하고,, 공부도 하고..\n녹음도하고 믹싱 마스터링도 점차 배워가고\nbgm 노래 lofi 등등 이것저것 하루하루 만들면서\n데모를 쌓고있었어\n그러던 어느날에 Ai에 대해서 자세히 알게되었고\nAI를 몇번 사용후에 작곡 중단 선언을 때려버렸음..\n어차피 내실력으로는 Ai한테 잡아먹히겠구나..\n발전하는 이 속도를 절대 못따라잡겠구나 싶었어..\n사실 예전에도 이런글을 쓴적이 있는데\n그때는 다른 곡을 들고와서 들려줬었거든?\n이번에는 묵혀있던 내가 아끼는 데모곡들 갖고와봤어\n거의 아무도 들어보지않은 곡들이고\n더이상 묵혀져서 아무에게도 들리지못하고\n사라지기전에 특붕이들한테 보여주고싶었음..\nAi가 아예 묻지 않은곡들이야\n내 손수노력으로 열심히 만든 데모들임..\n들어보면 알겠지만 이것저것 만들었어..ㅎㅎ\n완성도가 낮기도 함..\n아그리고\nAi한테 작곡이 잡아먹혔다고 해서\n억울하거나 슬프거나 그러지는 않았어\n나의 부족한점을 내가 제일 잘아니까\n나의 부족한점을 Ai가 채워줄거라고 생각하고\nAi가 좀더 발달하면 다시 시작해보자고 생각했어.ㅎㅎ\n다음에 Ai가 좀더 발달되면 Ai로 음악 끓여와볼개!\n- dc official App",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_e95fa625550b",
@@ -1352,7 +1559,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4727ebb08a43df4460674490b1bb3afe022e553147068387288cb8b63c994b08a24636bbd1c682c156e1ed1c8cb0c5306a4e34320739a9da41011c8786ee87f1e96f10b2063b7a46a720c28cf8a9a22e3ae48",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4727ebb08a43df4460674490b1bb3afe022e5531470683e7088c58f62c896bd8a23653e70b3ae910fd30a54cee95e33214a53e55b452f7b3caa238189e7728204f7e5245c000859efeb0669bf8af9e50027"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d1dfb6e5e2bb",
@@ -1368,7 +1576,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f89350568f67fc6d15e658820ea6a7eb42a84385b51c2d17d257f750e1f52655c2911d8cb0723fd8863c"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_ce1a5cedd6a9",
@@ -1386,7 +1595,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4727ebb08a43df4460674490b1bb3afe022a10f6f463325eab061cf15630b1cced4d96d87d3833cd86598a0afe0105a2493e3",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b4727ebb08a43df4460674490b1bb3afe022a70f27f4af3b8465391731be8e624272cacb01fd2d2811eb3c38d515ee5e706081"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d05618b78dd9",
@@ -1400,7 +1610,8 @@
       "comments": "16",
       "content": "https://x.com/samann_ai/status/2127484888689353068?a=a7_GD4A8bAF2oB0J6pA&s=46\n씹 ㅋㅋㅋㅋㅋ",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_6d1d21f66230",
@@ -1414,7 +1625,8 @@
       "comments": "3",
       "content": "일자리는 점점 사라져가고 다들 힘들어지는데\n대체를 할까~말까?\n가속을 할까~말까?\n이 ㅈㄹ 하는거같음",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_9f04eb895127",
@@ -1431,7 +1643,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c5cf132c185fd1cb91bd36c1d84333feb7f05d560ddf8ad2b5bf46dcba11a0",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f89350568f67fc6d15e658820ea6a7eb42a80c4db4ac329c5de19d40e0da60d9cb3b0b4b7a308c457588b376c9e0"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_b7bfa211dc7b",
@@ -1447,7 +1660,8 @@
       "images": [
         "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658eb2d787a5e41143ce3d5895fd2a1bfe12281b2e03efca4e5ee342b9df4e0a7c8002119ec6b710080d4f0cea2aeaa4a"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_df8d7ae53007",
@@ -1461,7 +1675,8 @@
       "comments": "15",
       "content": "인간이 운전을 해? 미쳤어?",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_363def811766",
@@ -1475,7 +1690,8 @@
       "comments": "15",
       "content": "일자리 특히 신입 일자리는 멸망하고있지만\n그 사람들에게 UBI같은 수혜는 줄 수 없는\n그 최악의 중간 과도기 언저리를\n더 연장하시겠다는소리군요.\n씹창년과 소시오게이군..",
       "images": [],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_6f100c2a41dc",
@@ -1492,7 +1708,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78c2c2f4ea2ac2c29f405cdc597d25e4c6c6c373635250b354a49fea44a90e88506ebd06b6e6e3393043e6c3278f88437a15f8059456d096d506204f6894e4",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78c2ccfdec2fc9c89c4752d5592322e61145017fa8f7ff9e8fb03c3b7fe0ba1d1b992b86163ccc390212f564811643baf9aff1a41e03d5d3e3983cb21adaf9"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_d549c4f86abe",
@@ -1508,7 +1725,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c5c2132f1a5fd4cd9dbe36c12b193ecefce462a1541ae72702e3e49938eba4dd5887f3b07a899971"
       ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     },
     {
       "id": "thesingularity_44099ea5e9e7",
@@ -1524,126 +1742,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914ba7241a8b27533c9e2a7fc33aaa58edcfdb1c57dfabdd74"
       ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_07c8febc057f",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "우울증 환자인데 특이점 땜에 종교의 힘을 이해하게 됨",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1571943&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-11-30 21:34:22",
-      "likes": "20",
-      "comments": "28",
-      "content": "예전엔 우울하다 죽고 싶다 이런 생각이 들면\n거기서 끝났는데\n지금은\n\"근데 좀만 기다리면 특이점 올 텐데 죽는건 좀 아니지 않을까?\"\n\"지금 이 불안도 몇년뒤 특이점 오면 다 해결 가능한거 아닐까?\"\n\"어차피 특이점 오는데 왜 이런 하찮은 일로 우울해야하지?\"\n하는 생각이 들기 시작함\n종교로 불안과 공포를 이겨내는 게 이런 느낌이었을듯\n어차피 죽으면 천국갈건데 뭐가 걱정이지?",
-      "images": [],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_8ff0c3cb033e",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "에릭 슈미트 : \"재귀개선 이미 일어나고 있음.\"",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1571938&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-11-30 21:31:16",
-      "likes": "17",
-      "comments": "10",
-      "content": "\"그 속도가 너무 충격적이라 따라잡을 수 없을 정도.\"",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78c2c8f1ef2ec8c59c4452d8597e22e39c2f1d938fd2517c4f2e120653e26ecb46bb92ac5c6040e20acd97f10281d4eeac924d7117f1"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_fdb01cf81e16",
-      "source": "디시 특이점이온다",
-      "category": "활용법·팁",
-      "title": "씹덕 그림체 팁",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1571931&exception_mode=recommend&page=1",
-      "author": "사슴뿔드래고니안여고생쟝",
-      "time": "2026-11-30 21:29:07",
-      "likes": "25",
-      "comments": "18",
-      "content": "블루 아카이브 스타일을 명시하고 이미지를 요청하면 씹덕이 좋아하는 그림체로 뽑아준다.\n헤일로는 빼주라해야함. 안그러면 진짜 블두순됨\n채색, 광원, 선 등만 추가 튜닝해서 하기 좋음\n- dc official App",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78c2cef5e02ccbc39d465fd8592223e35635c1e421f8ec0ca27355eb855f47d25f82333df080590db9db567849d3c36350e16efdec4f4f1fb4ef14cb5fd414"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_cad2e2251686",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "앤트로픽, 한국 GS그룹 데센 임차 협의중",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1571929&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-11-30 21:28:26",
-      "likes": "12",
-      "comments": "5",
-      "content": "출처: 오선",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914ba7271c802a593a912d7bc33afb78e923e05e81de0b957b",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132e1f5fd3cb93bf34c090ca4b5ef41a900ad9799870d193473de9e116e4512b1430e7f5b3"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_9633acaee878",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "암호학자) 내부사정들었는데 RSA는 아님",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1571925&exception_mode=recommend&page=1",
-      "author": "오르페옹",
-      "time": "2026-11-30 21:25:54",
-      "likes": "13",
-      "comments": "16",
-      "content": "https://x.com/kaepora/status/2127356379153211694?a=YoZJ6nikJ8oBnAb00zs&s=46\n나딤 코베이시(Nadim Kobeissi)는 프랑스 파리를 기반으로 활동하는 응용 암호학자이자 보안 감사관입니다. 오픈소스 암호화 메신저 Cryptocat의 개발자이자, 암호 프로토콜 형식 검증 도구 Verifpal을 만든 인물로 널리 알려져 있습니다",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132d1b5fd6cd97bf34c01977df43742da3b6901b684ef6ce8d5032759b",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646092b1b7737ebb1fb547800860179a7a17c8d6c1ba6b4d78c2cff1ec21ccc89b475ddb592a23b191dd0c6218578787d6d151ce0f484dbd6181"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_270b5cdbb954",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "실시간 ai 때문에 UFC로 난리난 X 음악계 ㄷㄷㄷㄷㄷ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570525&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-11-30 11:36:14",
-      "likes": "20",
-      "comments": "26",
-      "content": "https://x.com/bornfreeonekiss/status/2127044900348985558?a=Whgt0xK6xOO-hfMCs6g&s=20\nAI 음악이 음악 방송 1위 찍은 후 찐으로 UFC 터진 듯한 ㄷㄷㄷㄷㄷ",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d9126c1261686295a3e982276ad03fbccd0724cf696cfd2fae0db"
-      ],
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_609e52d59fd5",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "념글툰 - 개미만세",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1570468&exception_mode=recommend&page=1",
-      "author": "사슴뿔드래고니안여고생쟝",
-      "time": "2026-11-30 11:06:47",
-      "likes": "37",
-      "comments": "27",
-      "content": "뀨에엑 앙앙",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baa201c8a285e3e982979c36dfa38b09aeae3f8e68c0998",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baf2117812c5a38912a7bc33dfa63d5b576323a60916420",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914ba9251c8129533891237ac369fdfb61e5431e6abed137e7",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914bab231986275e3b9a237cc33da90f235f88c939c5f40c1e",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baa25178a2a5c3c9a2c7dc365ad08567fdff6c599c205e3",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914baf251a832d5b3c91227ec36efa8435d8c02b13b904c9ea",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914ba9271e832e593a9e2e78c36bf514dca5115df3a48d7d85",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bdd46fb92508f8a52cab56fafa212ea4ae99949a4564d914ba82718852a5b399b227cc36ffe8cb551a902c6e083a872"
-      ],
-      "is_cross_hot": false
+      "is_cross_hot": false,
+      "collected_at": "2026-12-06T20:01:41+09:00"
     }
   ]
 }
