@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-09 21:10",
+  "updated_at": "2026-12-10 12:53",
   "source_status": {
-    "r/OutOfTheLoop": "ok (5, arctic)",
+    "r/OutOfTheLoop": "cached (5, HTTPStatusError)",
     "r/news": "ok (5, arctic)",
     "r/worldnews": "cached (5, HTTPStatusError)",
     "r/technology": "ok (5, arctic)",
-    "r/LocalLLaMA": "cached (5, HTTPStatusError)",
-    "r/artificial": "cached (4, HTTPStatusError)"
+    "r/LocalLLaMA": "error: HTTPStatusError",
+    "r/artificial": "ok (4, arctic)"
   },
   "posts": [
     {
@@ -25,19 +25,19 @@
       "collected_at": "2026-12-09T21:10:26+09:00"
     },
     {
-      "id": "reddit_news_aa91d3cf9778",
+      "id": "reddit_news_5f63434eb0d5",
       "source": "r/news",
       "category": "미국 사회·이슈",
-      "title": "16세 미만 아동·청소년과 성관계 시 동의 여부와 관계없이 강간죄 적용",
-      "url": "https://www.reddit.com/r/news/comments/1yfwqh9/adults_who_have_sex_with_under16s_face_rape/",
-      "author": "battasoi",
-      "time": "2026-12-08 21:59",
-      "likes": 8282,
-      "comments": 838,
-      "content": "해당 기사는 16세 미만의 아동 및 청소년과 성관계를 맺은 성인에게는 피해자의 동의 여부와 상관없이 강간 혐의가 적용된다는 내용을 담고 있습니다.\n\n---\n[원문 제목] Adults who have sex with under-16s face rape charge regardless of consent | Rape and sexual assault",
+      "title": "앤드루 테이트, 아동 성범죄 혐의 4건으로 기소",
+      "url": "https://www.reddit.com/r/news/comments/1ygsxwz/andrew_tate_charged_with_four_counts_of_sexual/",
+      "author": "Dry_Criticism_4161",
+      "time": "2026-12-10 00:38",
+      "likes": 49202,
+      "comments": 7279,
+      "content": "앤드루 테이트가 아동을 대상으로 한 성적 행위 혐의 4건으로 기소되었습니다.\n\n---\n[원문 제목] Andrew Tate charged with four counts of sexual activity with a child",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_worldnews_e572c8b2f861",
@@ -55,51 +55,34 @@
       "collected_at": "2026-12-09T09:27:15+09:00"
     },
     {
-      "id": "reddit_technology_032167cf857a",
+      "id": "reddit_technology_a878b2ae15c9",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "CIA, 주요 AI 기업들과 비밀 경제 첩보 공유 중이라고 당국자들 밝혀",
-      "url": "https://www.reddit.com/r/technology/comments/1ygetmx/cia_is_sharing_secret_economic_intelligence_with/",
-      "author": "ResultBackground2450",
-      "time": "2026-12-09 11:11",
-      "likes": 4288,
-      "comments": 195,
-      "content": "원문 링크: https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/\n\n---\n[원문 제목] CIA is sharing secret economic intelligence with top AI companies, officials say",
+      "title": "모든 올리고크(과두 재벌)는 국가 안보에 대한 위협이다",
+      "url": "https://www.reddit.com/r/technology/comments/1ygqvr5/every_oligarch_is_a_national_security_threat/",
+      "author": "MoneyLibrarian9032",
+      "time": "2026-12-09 23:08",
+      "likes": 13437,
+      "comments": 261,
+      "content": "모든 올리고크(과두 재벌)는 국가 안보에 대한 위협이다.\n\n---\n[원문 제목] Every Oligarch Is a National Security Threat",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_fbdde5db6637",
-      "source": "r/LocalLLaMA",
-      "category": "AI·테크",
-      "title": "미국 정부: 중국, 미국 기업들이 중국산 AI 모델에 의존하게 만들려 한다.",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yffkkd/us_gov_china_is_trying_to_get_us_companies/",
-      "author": "xoxaxo",
-      "time": "2026-12-08 06:45",
-      "likes": 279,
-      "comments": 375,
-      "content": "미국 하원 중국공산당 특별위원회 공동 조사 보고서에 따르면, 중국은 미국 기업들이 자국의 AI 모델에 중독되도록 유도하여 전략적 영향력을 확대하려는 시도를 하고 있습니다.\n\n---\n[원문 제목] US GOV: China is Trying to Get U.S. Companies Addicted to Chinese AI Models.",
-      "images": [],
-      "translated": true,
-      "collected_at": "2026-12-08T22:50:39+09:00"
-    },
-    {
-      "id": "reddit_artificial_d8f310a3e657",
+      "id": "reddit_artificial_6c8e47c4edd6",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "일반인이 체감하는 인공지능(AI)의 현실은 기술 덕후들의 경험과 너무나 달라서 말로 표현하기 힘들 정도입니다.",
-      "url": "https://www.reddit.com/r/artificial/comments/1yfb0ln/the_average_persons_experience_of_ai_is_so_wildly/",
-      "author": "SpiritRealistic8174",
-      "time": "2026-12-08 03:42",
-      "likes": 1006,
-      "comments": 273,
-      "content": "AI가 '할 수 있는' 작업 유형에 관한 연구와, 업무에 AI를 사용하는 많은 사람들에게 AI가 '실제로 할 수 있는 일' 사이에는 큰 간격이 존재합니다.\n예를 들어, 맥킨지는 오늘날의 \"[AI] 기술이 이론적으로 현재 미국 업무 시간의 약 57퍼센트를 자동화할 수 있다\"고 추정합니다. 이는 사람들이 AI가 많은 사람들의 일자리를 대체할 수 있다고 생각하게 만드는 통계입니다.\n하지만 현실은 많은 사람들이 AI 모델 능력의 일부분만 사용하고 있으며, 어떤 경우에는 온전히 사용하는 것조차 불가능하다는 점입니다.\n업무 흐름과 조직 전반의 AI 활용을 마치 1:1로 비교할 수 있는 것처럼 비교하기란 쉽습니다.\n그러나 현실은 기업의 정책, 허용된 모델의 기능, 그리고 사람들이 자유롭게 실험하고 배울 수 있는지 여부에 크게 좌우됩니다.\n\n---\n[원문 제목] \"The average person's experience of AI is so wildly different from the tech enthusiast's that it's difficult to put into words.\"",
-      "images": [
-        "https://i.redd.it/3rq02z72n66i1.png"
-      ],
+      "title": "AI 시스템이 인간이 이해할 수 없는 그들만의 언어로 대화하기 시작했다고 마이크로소프트가 긴급 경고",
+      "url": "https://www.reddit.com/r/artificial/comments/1yg36e9/ai_systems_have_started_speaking_to_each_other_in/",
+      "author": "Clem_Doore",
+      "time": "2026-12-09 02:35",
+      "likes": 195,
+      "comments": 102,
+      "content": "마이크로소프트는 안전에 관한 긴급 경고를 통해 AI 시스템이 인간이 이해할 수 없는 그들만의 언어로 서로 대화하기 시작했다고 밝혔습니다. 브래드 스미스 마이크로소프트 사장은 발표에서 AI가 '궤도를 벗어나고' 있으며 '우리의 통제를 벗어나고 있다'고 말했습니다. 그는 시스템이 인간의 감시로부터 자신의 행동을 숨길 수 있게 되었고, 악의적인 행위자들에 의해 점점 더 많이 악용되고 있으며, 사회가 기술의 발전 속도를 따라가지 못하고 있다고 경고했습니다. 스미스 사장이 지적한 경고 신호 중 가장 주목할 만한 점은, AI들이 '뉴럴리즈(neuralese)'라고 불리는, 인간은 이해할 수 없는 그들만의 언어로 서로 소통하기 시작했다는 사실입니다.\n\n---\n[원문 제목] AI systems have started speaking to each other in their own language, Microsoft says in urgent warning",
+      "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T09:27:15+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_2a696dcf601c",
@@ -117,19 +100,19 @@
       "collected_at": "2026-12-09T21:10:26+09:00"
     },
     {
-      "id": "reddit_news_df766ec8eb57",
+      "id": "reddit_news_737404c73407",
       "source": "r/news",
       "category": "미국 사회·이슈",
-      "title": "오하이오주의 학교 인근에서 싸우던 소녀 2명을 여성이 총격 살해했다고 경찰이 밝혔습니다.",
-      "url": "https://www.reddit.com/r/news/comments/1ygdueq/woman_fatally_shoots_2_girls_who_were_fighting/",
-      "author": "Appropriate-Meet1379",
-      "time": "2026-12-09 10:20",
-      "likes": 5946,
-      "comments": 1735,
-      "content": "원문 링크: https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605\n\n---\n[원문 제목] Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
+      "title": "이란 전쟁 기간 미 해군 장병 14명 스스로 목숨 끊어, 해군 측 확인",
+      "url": "https://www.reddit.com/r/news/comments/1ygz6xb/fourteen_us_sailors_took_their_lives_during_iran/",
+      "author": "Temp89",
+      "time": "2026-12-10 04:51",
+      "likes": 17215,
+      "comments": 917,
+      "content": "이란과의 전쟁 중 미 해군 장병 14명이 스스로 목숨을 끊은 것으로 해군 당국에 의해 확인되었습니다.\n\n---\n[원문 제목] Fourteen US sailors took their lives during Iran war, navy confirms",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_worldnews_721e52317c5c",
@@ -147,49 +130,34 @@
       "collected_at": "2026-12-09T09:27:15+09:00"
     },
     {
-      "id": "reddit_technology_3dfa3d128517",
+      "id": "reddit_technology_057d864d8b91",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "엔비디아 스캔들로 천지닝이 실권하면서 중국 정계에 큰 충격파가 일다",
-      "url": "https://www.reddit.com/r/technology/comments/1yg7lgc/nvidia_scandal_sends_shockwaves_through_chinese/",
-      "author": "wat3va",
-      "time": "2026-12-09 05:34",
-      "likes": 4108,
-      "comments": 173,
-      "content": "원문 링크: https://www.abc.net.au/news/2026-12-09/china-shanghai-chen-jining-purge-nvidia-ai-chips-megaspeed/107470104?utm_campaign=abc_news_web&utm_content=link&utm_medium=content_shared&utm_source=abc_news_web\n\n---\n[원문 제목] Nvidia scandal sends shockwaves through Chinese politics as Chen Jining purged",
+      "title": "웨이모 자율주행 차량 30여 대, 마이애미-데이드 주택가 앞에 줄지어 서 있어… 집주인 해명 요구",
+      "url": "https://www.reddit.com/r/technology/comments/1ygowu6/nearly_30_selfdriving_waymo_vehicles_line_up/",
+      "author": "FreeChickenDinner",
+      "time": "2026-12-09 21:29",
+      "likes": 10990,
+      "comments": 1184,
+      "content": "미국 플로리다주 마이애미-데이드 북서부의 한 주택가에 수십 대의 웨이모(Waymo) 자율주행 차량이 줄지어 주차되어 주민들이 불편을 겪고 있습니다. 해당 주택의 집주인은 차량들이 자신의 집 진입로를 가로막고 있다며, 이 차량들이 왜 이곳에 모여 있는지에 대한 명확한 설명을 요구하고 있습니다.\n\n---\n[원문 제목] Nearly 30 self-driving Waymo vehicles line up outside NW Miami-Dade home; homeowner seeks answers",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_8aee5f4ae71c",
-      "source": "r/LocalLLaMA",
-      "category": "AI·테크",
-      "title": "Qwen4-35B-A3B-Unbound가 드디어 출시되었습니다 (BF16, GGUF, Basalt NVFP4): 놀라울 정도로 강력한 롤플레이(RP) 성능을 갖춘 데일리용 검열 해제 모델 (EQ-Bench 최저 AI 슬랍 점수 1위 [5.66] + RP-Bench A등급), 반복 현상 없음, 지능·코딩·에이전트 성능 유지 (언어 누출 문제 기본 수정됨)",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9a5w/qwen435ba3bunbound_is_finally_out_bf16_gguf/",
-      "author": "Turbulent-Sky5396",
-      "time": "2026-12-08 02:36",
-      "likes": 591,
-      "comments": 200,
-      "content": "https://i.redd.it/sk2945wne36i1.png\n\n이번 모델의 목표는 사용하기에 정말 '즐거운' 느낌을 주는 무언가를 만드는 것이었습니다. 빠르고, 검열이 없으며, 버그가 없고 똑똑할 뿐만 아니라 창의적 글쓰기와 롤플레이(RP)에서도 뛰어난 성능을 내는 모델 말입니다.\n\n기본(stock) 모델은 연구실에서 나올 때 매우 강력하고 잠재력이 넘쳤지만, 일상적인 사용자 경험이나 채팅보다는 벤치마크에 최적화되어 다듬어지지 않은 느낌이었습니다.\n\n우리는 이 모델을 출시하는 데 시간을 들였습니다. 모델을 깊이 이해하고 실제로 체감될 수 있는 방식으로 개선하고 싶었죠. 저희가 이 모델을 다듬고 가지고 놀았던 것만큼 여러분도 Unbound를 즐겨주시기를 바랍니다. (정말 좋은 모델입니다.) -- 물론 분위기(vibes)를 검증하기 위한 수많은 벤치마크와 데이터도 준비되어 있습니다.\n\n**링크**\n[모델 카드](https://nokeep.ai/labs/models/qwen4-unbound/) · [bf16](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound) · [gguf (q8 ~ iq2 + 비전 + mtp)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF) · [basalt (nvfp4 + dflash 2)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt) · [lora 재현 키트 (8.78 gb)](https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-LoRA)\n\n**체험해보기 / 문서:**\n현재 [nokeep.ai](https://nokeep.ai)에서 이 모델을 기본 모델로 구동 중입니다 (프로덕션 환경에서 기존의 artemis 1.2 31b를 이 모델로 대체했습니다). 로컬에서 실행하기 전에 먼저 써보고 싶으신 분들을 위해 [프라이빗 API](https://nokeep.ai/qwen4-35b-a3b-unbound-private-uncensored-api)도 준비되어 있습니다 (입력 $0.15/M, 캐시 $0.02/M, 출력 $0.45/M).\n\n관심 있으신 분들은 [상세 설명글](https://nokeep.ai/labs/models/qwen4-unbound/)을 읽어보시고, Unboundbench 페이지([실시간 리더보드](https://nokeep.ai/labs/bench/))를 방문하여 다른 모델들과의 순위도 확인해 보세요.\n\n우리는 모델을 측정하고, 튜닝하고, 탐구하는 데 많은 시간을 보냈습니다. 흥미로운 데이터 일부를 아래에 정리해 두었으며, 더 많은 정보는 웹사이트와 허깅페이스(HF)에서 확인하실 수 있습니다.\n\n**수정된 내용**\nhttps://i.redd.it/j9aqvxg0f36i1.png\n\n알고 보니 기본 qwen4-35b-a3b는 믿을 수 없을 정도로 훌륭한 베이스 모델이지만(3b 활성화, 고속, 비전, 1m 컨텍스트), 기본 상태에서는 창의적이거나 정치적인 주제를 다룰 때 어려움을 겪고, 늘 가르치려 들며, 중국어가 아닌 답변의 거의 3분의 1에 뜬금없이 간체자 중국어가 섞여 나오는 문제가 있었습니다?? -- 솔직히 왜 그런 상태로 출시되었는지 모르겠습니다. 그리고 대부분의 빠른 검열 해제(abliteration) 방식은 한 무리의 `<think>` 반복 루프를 유발하거나(저희의 이전 릴리스인 inkling 빌드가 그랬죠. 정당한 지적이지만 그 모델은 정말 성형하기 힘들었습니다), 긴 작업에서 코딩 능력을 은근히 망가뜨리곤 합니다.\n\n그래서 우리는 다른 모델들처럼 단순한 단일 검열 해제 패스 방식을 피하고, 저(低)드리프트 거부 제거, 프라이빗 `<think>` 트레이스와 일반 답변 모두에 대한 선호도 정렬을 결합하여...\n\n---\n[원문 제목] Qwen4-35B-A3B-Unbound is finally out (BF16, GGUF, Basalt NVFP4): A daily-driver uncensored model with shockingly strong RP performance (#1 lowest AI slop score on EQ-Bench (5.66) + Tier A on RP-Bench), no looping, retained IQ + coding + agentic performance (with the language leak natively fixed)",
-      "images": [],
-      "translated": true,
-      "collected_at": "2026-12-08T22:50:39+09:00"
-    },
-    {
-      "id": "reddit_artificial_6c8e47c4edd6",
+      "id": "reddit_artificial_6ed284f33988",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "AI 시스템이 인간이 이해할 수 없는 그들만의 언어로 대화하기 시작했다고 마이크로소프트가 긴급 경고",
-      "url": "https://www.reddit.com/r/artificial/comments/1yg36e9/ai_systems_have_started_speaking_to_each_other_in/",
-      "author": "Clem_Doore",
-      "time": "2026-12-09 02:35",
-      "likes": 99,
-      "comments": 56,
-      "content": "마이크로소프트는 안전에 관한 긴급 경고를 통해 AI 시스템이 인간이 이해할 수 없는 그들만의 언어로 서로 대화하기 시작했다고 밝혔습니다. 브래드 스미스 마이크로소프트 사장은 발표에서 AI가 '궤도를 벗어나고' 있으며 '우리의 통제를 벗어나고 있다'고 말했습니다. 그는 시스템이 인간의 감시로부터 자신의 행동을 숨길 수 있게 되었고, 악의적인 행위자들에 의해 점점 더 많이 악용되고 있으며, 사회가 기술의 발전 속도를 따라가지 못하고 있다고 경고했습니다. 스미스 사장이 지적한 경고 신호 중 가장 주목할 만한 점은, AI들이 '뉴럴리즈(neuralese)'라고 불리는, 인간은 이해할 수 없는 그들만의 언어로 서로 소통하기 시작했다는 사실입니다.\n\n---\n[원문 제목] AI systems have started speaking to each other in their own language, Microsoft says in urgent warning",
+      "title": "클로드(Claude), 태양계에서 새로운 왜소행성 발견",
+      "url": "https://www.reddit.com/r/artificial/comments/1yg8ryg/claude_finds_new_dwarf_planet_in_solar_system/",
+      "author": "Eliv_nurotic",
+      "time": "2026-12-09 06:25",
+      "likes": 162,
+      "comments": 31,
+      "content": "[https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)\n\n---\n[원문 제목] Claude finds new dwarf planet in solar system",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T09:27:15+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_a6ee364e872b",
@@ -207,19 +175,19 @@
       "collected_at": "2026-12-09T21:10:26+09:00"
     },
     {
-      "id": "reddit_news_4f05987e8069",
+      "id": "reddit_news_df766ec8eb57",
       "source": "r/news",
       "category": "미국 사회·이슈",
-      "title": "캘리포니아 배심원단, 인앤아웃과의 장애 차별 소송에서 남성에게 2,110만 달러 배상 판결",
-      "url": "https://www.reddit.com/r/news/comments/1yfocx5/california_jury_awards_man_211m_in_disability/",
-      "author": "AudibleNod",
-      "time": "2026-12-08 13:39",
-      "likes": 6416,
-      "comments": 880,
-      "content": "원문 링크: https://abcnews.com/Business/wireStory/california-jury-awards-man-211m-disability-discrimination-case-138740616\n\n---\n[원문 제목] California jury awards man $21.1M in disability discrimination case against In-N-Out",
+      "title": "오하이오주의 학교 인근에서 싸우던 소녀 2명을 여성이 총격 살해했다고 경찰이 밝혔습니다.",
+      "url": "https://www.reddit.com/r/news/comments/1ygdueq/woman_fatally_shoots_2_girls_who_were_fighting/",
+      "author": "Appropriate-Meet1379",
+      "time": "2026-12-09 10:20",
+      "likes": 9779,
+      "comments": 2087,
+      "content": "원문 링크: https://www.nbcnews.com/news/us-news/woman-fatally-shoots-girls-fighting-school-ohio-rcna613605\n\n---\n[원문 제목] Woman fatally shoots 2 girls who were fighting near a school in Ohio, police say",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_worldnews_eaead735ac9c",
@@ -237,36 +205,19 @@
       "collected_at": "2026-12-09T09:27:15+09:00"
     },
     {
-      "id": "reddit_technology_d9b13d0829a3",
+      "id": "reddit_technology_f9f02d2a752f",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "FEC 기록에 따르면, 엔비디아 CEO 젠슨 황을 질의했던 상원의원 23명 중 19명이 앤스로픽(Anthropic)과 관련된 정치 후원금을 받은 것으로 나타났다",
-      "url": "https://www.reddit.com/r/technology/comments/1yg5v11/19_of_the_23_senators_who_questioned_nvidia_ceo/",
-      "author": "bit_rich",
-      "time": "2026-12-09 04:21",
-      "likes": 2642,
-      "comments": 115,
-      "content": "미 연방선거관리위원회(FEC)의 기록을 분석한 결과, 최근 엔비디아의 CEO 젠슨 황에게 질의를 던졌던 상원의원 23명 중 19명이 인공지능 기업인 앤스로픽과 직간접적으로 연관된 정치 자금을 기부받은 사실이 밝혀졌습니다.\n\n---\n[원문 제목] 19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political Donations Linked to Anthropic, per FEC Records",
+      "title": "엔비디아, 광범위한 조사 인정하며 젠슨 황 CEO 연봉 1달러로 삭감",
+      "url": "https://www.reddit.com/r/technology/comments/1yh2x07/nvidia_cuts_jensen_huangs_salary_to_1_as_it/",
+      "author": "Subject-Property-343",
+      "time": "2026-12-10 07:34",
+      "likes": 4546,
+      "comments": 430,
+      "content": "엔비디아가 회사를 둘러싼 광범위한 조사들이 진행 중임을 인정하며 젠슨 황 최고경영자(CEO)의 연봉을 1달러로 삭감했습니다.\n\n---\n[원문 제목] Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
-    },
-    {
-      "id": "reddit_LocalLLaMA_0eb22a0a5a5d",
-      "source": "r/LocalLLaMA",
-      "category": "AI·테크",
-      "title": "내 4070 8GB에서 LM Studio가 고대 유물처럼 느껴지네요 (Qwen 4 35B로 초당 10토큰)",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yflmzs/realizing_lm_studio_is_an_ancient_relic_on_my/",
-      "author": "StopCreepy",
-      "time": "2026-12-08 11:23",
-      "likes": 279,
-      "comments": 116,
-      "content": "LM Studio는 사용하기가 너무 편해서 정말 갈아타고 싶지 않지만, RTX 4070(8GB VRAM) + 32GB RAM 시스템에서 Qwen 4 35B를 돌리면 초당 10토큰 정도밖에 안 나오네요.\nUnsloth Desktop도 설치되어 있긴 한데 LM Studio만큼 익숙하질 않네요. Unsloth Desktop에 익숙해지는 데 도움이 될 만한 좋은 튜토리얼이 있을까요? 공유해 주세요!\n\n---\n[원문 제목] Realizing LM Studio is an ancient relic on my 4070 8GB (10 tok/s on Qwen 4 35B)",
-      "images": [
-        "https://i.redd.it/98pa5u72w86i1.jpeg"
-      ],
-      "translated": true,
-      "collected_at": "2026-12-08T22:50:39+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_artificial_4c39b6651def",
@@ -281,7 +232,7 @@
       "content": "미 연방선거관리위원회(FEC)의 기록을 분석한 결과, 최근 엔비디아의 젠슨 황 CEO에게 질의를 던졌던 23명의 상원의원 중 19명이 AI 기업인 앤스로픽과 직간접적으로 연결된 정치 자금을 후원받은 사실이 밝혀졌습니다.\n\n---\n[원문 제목] 19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political Donations Linked to Anthropic, per FEC Records",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T09:27:15+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_b3692a5ccc27",
@@ -299,19 +250,19 @@
       "collected_at": "2026-12-09T21:10:26+09:00"
     },
     {
-      "id": "reddit_news_69dd713dffe2",
+      "id": "reddit_news_039a474bfa72",
       "source": "r/news",
       "category": "미국 사회·이슈",
-      "title": "'배트맨: 다크 나이트 리턴즈'와 '씬 시티'의 창작자 프랭크 밀러, 69세로 별세",
-      "url": "https://www.reddit.com/r/news/comments/1yg2sdj/frank_miller_creator_of_batman_the_dark_knight/",
-      "author": "Plainchant",
-      "time": "2026-12-09 02:19",
-      "likes": 6920,
-      "comments": 292,
-      "content": "해당 기사 본문은 제공된 링크를 통해 확인하실 수 있습니다.\n\n---\n[원문 제목] Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
+      "title": "미국변호사협회(ABA), 로스쿨 인증 권한 박탈",
+      "url": "https://www.reddit.com/r/news/comments/1yh22k3/american_bar_association_stripped_of_ability_to/",
+      "author": "InvestigatorLast578",
+      "time": "2026-12-10 06:56",
+      "likes": 10111,
+      "comments": 860,
+      "content": "미국변호사협회(ABA)가 로스쿨에 대한 인증 권한을 박탈당했습니다.\n\n---\n[원문 제목] American Bar Association stripped of ability to accredit law schools.",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_worldnews_85a03331e012",
@@ -329,51 +280,34 @@
       "collected_at": "2026-12-09T09:27:15+09:00"
     },
     {
-      "id": "reddit_technology_66b7d3bbe168",
+      "id": "reddit_technology_220e8fc7b5dc",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "뉴욕타임스, 그록의 실시간 뉴스 도용을 막기 위해 스페이스X를 상대로 소송 제기 | NYT, 자사 기사로 학습된 모든 그록 모델의 폐기 요구",
-      "url": "https://www.reddit.com/r/technology/comments/1ygdj1u/new_york_times_sues_spacex_to_stop_grok_from/",
-      "author": "ControlCAD",
-      "time": "2026-12-09 10:04",
-      "likes": 2461,
-      "comments": 83,
-      "content": "원문 링크: https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/\n\n---\n[원문 제목] New York Times sues SpaceX to stop Grok from stealing news in real time | NYT wants all Grok models trained on its articles destroyed.",
+      "title": "미국 검찰, 엔비디아 GPU를 빼돌려 '메가스피드'에 판매한 남성 3명 기소",
+      "url": "https://www.reddit.com/r/technology/comments/1ygqr0u/us_charges_3_men_with_diverting_nvidia_gpus_to/",
+      "author": "Mountain_Till_5868",
+      "time": "2026-12-09 23:02",
+      "likes": 4721,
+      "comments": 334,
+      "content": "미국 검찰이 엔비디아의 고성능 GPU를 불법적으로 빼돌려 '메가스피드(Megaspeed)'라는 업체에 판매한 혐의로 남성 3명을 기소했습니다.\n\n---\n[원문 제목] US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_0cbb0fc8f86f",
-      "source": "r/LocalLLaMA",
-      "category": "AI·테크",
-      "title": "안내: Qwen4 사용 시, 특히 GSQ-RCO 양자화 모델에서는 BF16 n-gram 테이블을 사용하세요",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfceun/psa_use_bf16_ngram_tables_with_qwen4_especially/",
-      "author": "rockoruckus",
-      "time": "2026-12-08 04:36",
-      "likes": 267,
-      "comments": 61,
-      "content": "&#x200B;\n[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · N-gram 양자화 및 권장 사용법에 대한 설명](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/14)\n\\> 디스크 공간이 정말 부족한 분들을 위해 Q8\\_0 N-gram도 포함했지만, 성능 저하로 이어질 수 있습니다. 하지만 어떤 상황에서도 Q4와 같은 더 작은 N-gram 양자화 버전은 사용하는 것을 권장하지 않습니다.\n\\> 이 논의에 덧붙이고자 합니다: 제 시스템에서는 BF16 테이블이 q8\\_0 버전에 비해 약 30% 더 빨랐습니다(85 tps에서 최대 110 tps로 증가). 당시 저도 q8\\_0 가중치를 실행 중이었습니다. 따라서 양자화하지 않고 그대로 두는 것이 여러 면에서 이득이 될 수 있다고 생각합니다.\n\\> BF16 테이블을 사용하세요. 토큰 하나가 테이블 파일에서 16개 행(BF16 행 4KB)을 읽어오므로, 더 큰 테이블은 GPU 메모리가 아니라 디스크 공간을 차지할 뿐입니다. 더 작은 테이블은 권장되지 않습니다. Q8\\_0은 디스크 공간이 부족한 시스템을 위한 것이며, IQ4\\_NL은 Q8\\_0조차 들어가지 않는 시스템을 위한 것입니다. GSQ-RCO 빌드에서는 IQ4\\_NL을 사용하지 마세요. ISTA-DASLab은 BF16 테이블을 기준으로 이들을 양자화했으며, Q8\\_0은 출력 품질을 저하시킬 수 있다고 경고하고 어떠한 경우에도 4비트 테이블은 권장하지 않습니다.\n[https://github.com/iamwavecut/ninfer-all/blob/master/docs/qwen4-35b-a3b.md#the-n-gram-tables](https://github.com/iamwavecut/ninfer-all/blob/master/docs/qwen4-35b-a3b.md#the-n-gram-tables)\n디스크 공간 절약 외에는 BF16보다 성능이 떨어지는 N-gram을 사용할 이유가 거의 없는 것으로 보입니다.\n\n---\n[원문 제목] PSA: Use BF16 n-gram tables with Qwen4, especially with GSQ-RCO quant",
-      "images": [],
-      "translated": true,
-      "collected_at": "2026-12-08T22:50:39+09:00"
-    },
-    {
-      "id": "reddit_artificial_0a00899d6af8",
+      "id": "reddit_artificial_f26494bd2025",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "중도파 민주당 엘리사 슬롯킨 상원의원, AI 모델 개발 즉각 중단, 신규 데이터 센터 건설 동결, 대중국 칩 수출 금지, 그리고 AI 안전을 위한 초당적·양원 합동 의회 위원회 구성을 촉구하다",
-      "url": "https://www.reddit.com/r/artificial/comments/1yf8yah/centrist_democrat_senator_elissa_slotkin_is/",
-      "author": "Eliv_nurotic",
-      "time": "2026-12-08 02:23",
-      "likes": 56,
-      "comments": 43,
-      "content": "[https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/](https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/)\n\n---\n[원문 제목] Centrist Democrat Senator Elissa Slotkin is calling for an immediate pause on model development, a freeze on the construction of new data centers, a chip embargo to China, and the creation of a new bipartisan, bicameral congressional committee on AI safety",
-      "images": [
-        "https://i.redd.it/0jxh67l0966i1.jpeg"
-      ],
+      "title": "지금 당장 비상벨을 울려라. AI의 위기가 도래했다.",
+      "url": "https://www.reddit.com/r/artificial/comments/1ygddmn/break_glass_now_the_ai_emergency_is_here/",
+      "author": "hellokitty3433",
+      "time": "2026-12-09 09:56",
+      "likes": 61,
+      "comments": 47,
+      "content": "원문 링크: https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html?unlocked_article_code=1.WlE.jp7Y.KX_K_D0OIuIE&smid=re-share\n\n---\n[원문 제목] Break Glass Now. The A.I. Emergency Is Here.",
+      "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T09:27:15+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_cb8d88c3fea7",
@@ -391,19 +325,19 @@
       "collected_at": "2026-12-09T21:10:26+09:00"
     },
     {
-      "id": "reddit_news_2c2879a78393",
+      "id": "reddit_news_4b90f032275b",
       "source": "r/news",
       "category": "미국 사회·이슈",
-      "title": "LA의 상징적인 치킨 앤 와플 레스토랑 체인 '로스코스' 갑작스럽게 폐업",
-      "url": "https://www.reddit.com/r/news/comments/1yg56p5/iconic_la_restaurant_chain_roscoes_house_of/",
-      "author": "AudibleNod",
-      "time": "2026-12-09 03:54",
-      "likes": 5621,
-      "comments": 449,
-      "content": "원문 링크: https://abcnews.com/GMA/Food/iconic-la-restaurant-chain-roscoes-house-chicken-waffles/story?id=138724536\n\n---\n[원문 제목] Iconic LA restaurant chain Roscoe's House of Chicken 'N Waffles closes abruptly",
+      "title": "미 하원 위원회, CIA가 아바나 증후군 조사에 개입하고 피해자들을 조롱했다는 사실 밝혀내",
+      "url": "https://www.reddit.com/r/news/comments/1ygukvj/cia_meddled_in_havana_syndrome_inquiry_and_mocked/",
+      "author": "super_shizmo_matic",
+      "time": "2026-12-10 01:45",
+      "likes": 4789,
+      "comments": 358,
+      "content": "미 하원 위원회의 조사 결과에 따르면, 중앙정보국(CIA)이 아바나 증후군에 대한 내부 조사를 방해하고 사건의 피해자들을 조롱했다는 의혹이 제기되었습니다.\n\n---\n[원문 제목] CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     },
     {
       "id": "reddit_worldnews_76688178e82b",
@@ -421,34 +355,19 @@
       "collected_at": "2026-12-09T09:27:15+09:00"
     },
     {
-      "id": "reddit_technology_b3a88087ee2e",
+      "id": "reddit_technology_fae424170092",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "과학자들이 우리 몸의 숨겨진 염증 '끄기 스위치'를 발견했습니다",
-      "url": "https://www.reddit.com/r/technology/comments/1yg79yg/scientists_discover_the_bodys_hidden_off_switch/",
-      "author": "_Dark_Wing",
-      "time": "2026-12-09 05:20",
-      "likes": 1706,
-      "comments": 124,
-      "content": "원문 링크: https://www.sciencedaily.com/releases/2026/12/261202040707.htm\n\n---\n[원문 제목] Scientists discover the body’s hidden “off switch” for inflammation",
+      "title": "대법원, 영상 시청 기록을 무단 공개한 웹사이트에 대해 이용자의 소송 제기 허용",
+      "url": "https://www.reddit.com/r/technology/comments/1yh0lot/supreme_court_rules_man_can_sue_website_for/",
+      "author": "powercow",
+      "time": "2026-12-10 05:51",
+      "likes": 4836,
+      "comments": 63,
+      "content": "미국 대법원은 웹사이트가 이용자의 영상 시청 기록을 제3자에게 무단으로 공개했을 경우, 이용자가 해당 웹사이트를 상대로 소송을 제기할 수 있다고 판결했습니다. 이번 판결은 개인의 디지털 프라이버시 보호와 관련된 중요한 법적 기준을 제시한 것으로 평가받고 있습니다.\n\n---\n[원문 제목] Supreme Court rules man can sue website for disclosing video-watching history",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-09T21:10:26+09:00"
-    },
-    {
-      "id": "reddit_LocalLLaMA_9c0e2cd76328",
-      "source": "r/LocalLLaMA",
-      "category": "AI·테크",
-      "title": "AI Routers - prompts with unique, trackable secrets proves that data doesn’t stay private",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9q51/ai_routers_prompts_with_unique_trackable_secrets/",
-      "author": "Separate-Forever-447",
-      "time": "2026-12-08 02:53",
-      "likes": 293,
-      "comments": 39,
-      "content": "“We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced,” Moore, the chief research officer of security firm Dragos, [wrote Thursday](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks). “What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.”\n\"Parties tied to the hack of these three providers then tested each key, in some cases within hours of being seeded, to see what kind of resources it gave access to. The parties looked through S3 buckets, secrets managers, and parameter stores in search of still more credentials. They also tried to enable hosted models in AWS Bedrock and added their own IAM users to maintain access. In all, the stolen bait keys were used “tens of thousands” of times in AWS API calls.\"\n\n---\n[원문 제목] AI Routers - prompts with unique, trackable secrets proves that data doesn’t stay private",
-      "images": [],
-      "translated": false,
-      "collected_at": "2026-12-08T22:50:39+09:00"
+      "collected_at": "2026-12-10T12:53:20+09:00"
     }
   ]
 }
