@@ -1,14 +1,29 @@
 {
-  "updated_at": "2026-12-13 05:18",
+  "updated_at": "2026-12-13 18:22",
   "source_status": {
-    "r/OutOfTheLoop": "error: HTTPStatusError",
+    "r/OutOfTheLoop": "ok (5, arctic)",
     "r/news": "error: HTTPStatusError",
-    "r/worldnews": "ok (5, arctic)",
+    "r/worldnews": "cached (5, HTTPStatusError)",
     "r/technology": "ok (5, arctic)",
-    "r/LocalLLaMA": "ok (5, arctic)",
-    "r/artificial": "error: HTTPStatusError"
+    "r/LocalLLaMA": "cached (5, HTTPStatusError)",
+    "r/artificial": "ok (4, arctic)"
   },
   "posts": [
+    {
+      "id": "reddit_OutOfTheLoop_06d2fca4d7f8",
+      "source": "r/OutOfTheLoop",
+      "category": "미국·글로벌 트렌드",
+      "title": "Crunchycat Luna는 요즘 어떻게 지내나요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yiij32/whats_up_with_luna_the_crunchycat/",
+      "author": "green_fieID",
+      "time": "2026-12-12 03:21",
+      "likes": 139,
+      "comments": 18,
+      "content": "링크 (유튜브 채널): https://youtube.com/@crunchycatluna?si=fRwE69yTdGkTCBRe\n\n유튜브에서 알고리즘으로 그녀의 쇼츠 영상 하나를 추천받게 되어, 근황이 궁금해 계정들을 확인해 봤는데 아무런 소식이 없네요.\n\n가장 최근 쇼츠는 2026년 7월 9일 자이고, 가장 최근 릴스는 6월 4일, 엘리사(Elisa)의 최근 릴스는 3월 18일입니다. 루나의 X(트위터) 마지막 게시물은 2월 2일 자예요. 틱톡 계정은 비공개 상태인데(원래부터 그랬던 건지 모르겠네요... 팔로우 요청은 보냈지만 당연히 수락될지는 미지수고요), 페이스북 마지막 게시물은 6월 5일입니다.\n\n루나와 엘리사의 최신 릴스(그리고 루나의 최신 쇼츠) 댓글창을 보면 갑작스러운 잠적에 대해 묻는 사람들로 가득합니다.\n\n레딧에서 루나에 대해 언급된 마지막 게시물은 2024년 것이었습니다. 그때도 지금과 거의 비슷한 상황이었지만, 당시에는 약 2개월에서 2개월 반 정도 활동이 없었거든요. 그런데 지금은 벌써 6개월 가까이 지났는데 여전히 아무런 소식이 없네요.\n\n제가 너무 걱정하는 것일 수도 있겠지만, 그래도 신경이 쓰이네요. 혹시 루나나 엘리사, 혹은 그들의 주인이나 루나의 다른 형제들에 대해 알고 있는 정보가 있으신 분 계신가요?\n\n---\n[원문 제목] what's up with Luna the Crunchycat?",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
     {
       "id": "reddit_worldnews_fcaf932553cd",
       "source": "r/worldnews",
@@ -32,12 +47,12 @@
       "url": "https://www.reddit.com/r/technology/comments/1yiopw6/microsoft_president_warns_ai_could_disrupt/",
       "author": "powercow",
       "time": "2026-12-12 07:49",
-      "likes": 18635,
-      "comments": 3040,
+      "likes": 20882,
+      "comments": 3386,
       "content": "마이크로소프트의 브래드 스미스(Brad Smith) 사장은 인공지능(AI) 기술이 식량 공급, 수자원 관리, 전력망과 같은 국가 핵심 기반 시설을 60일 이내에 혼란에 빠뜨릴 위험이 있다고 경고했습니다. 그는 이러한 위험을 방지하기 위해 기술 기업과 정부가 협력하여 AI의 안전한 통제와 보안 규제를 강화해야 한다고 강조했습니다.\n\n---\n[원문 제목] Microsoft president warns: AI could disrupt critical food, water, power infrastructure in 60 days",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T05:18:16+09:00"
+      "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_baa98dc658c8",
@@ -55,6 +70,38 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
+      "id": "reddit_artificial_273c60461900",
+      "source": "r/artificial",
+      "category": "AI·테크",
+      "title": "버지니아주 민주당 주지사, 주 정부 차원의 AI 전면 통제 제안 및 AI 검열 우회 시 징역형 추진",
+      "url": "https://www.reddit.com/r/artificial/comments/1yil5oj/democrat_governor_of_virginia_is_proposing_near/",
+      "author": "Eliv_nurotic",
+      "time": "2026-12-12 05:11",
+      "likes": 197,
+      "comments": 130,
+      "content": "버지니아주의 민주당 소속 애비게일 스팬버거 주지사는 \"주 비상사태 선포 시 주지사가 위험한 AI 모델에 대한 컴퓨팅 파워를 제한할 수 있도록 하는\" 법안을 발의했습니다.\n\n해당 법안에는 주지사의 요구를 따르지 않는 기업에 \"하루 100만 달러의 벌금\"을 부과하는 내용이 포함되어 있습니다.\n\n또한 스팬버거 주지사는 \"오픈 웨이트 모델에서 안전 장치를 제거하는 악의적 행위자에 대해 형사 처벌\"을 내리길 원하고 있습니다.\n\n즉, 최근 수학 연구 관련 금지 조치와 같은 검열을 우회하려고 시도할 경우, 감옥에 가게 될 것입니다.\n\n[https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html)\n\n---\n[원문 제목] Democrat Governor of Virginia is proposing near total control over AI at the state government level and seeks jail time for circumventing AI censorship.",
+      "images": [
+        "https://i.redd.it/3tlzmnalmz6i1.jpeg"
+      ],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
+    {
+      "id": "reddit_OutOfTheLoop_778cf45cfa5a",
+      "source": "r/OutOfTheLoop",
+      "category": "미국·글로벌 트렌드",
+      "title": "재키 지에 차이 랑(Jacky Jie Cai Lang)의 죽음에 쏟아지는 엄청난 반응은 대체 무슨 일인가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yjd8n1/whats_going_on_with_the_massive_response_to_the/",
+      "author": "dudeman4297",
+      "time": "2026-12-13 05:39",
+      "likes": 0,
+      "comments": 67,
+      "content": "그의 죽음이 비극적이고, 십 대 청소년들에 의해 저질러졌다는 사실이 많은 이들의 양심에 충격을 준다는 점은 이해합니다. 하지만 제 관점에서는, 이 살인 사건이 왜 최근에 있었던 다른 비극적인 살인 사건들보다 훨씬 더 중요하게 다뤄지는지 잘 모르겠습니다. 정의 구현을 외치며 시위하는 사람들이 많은 것 같은데, 제 생각에는 용의자들은 이미 구금되어 있고 사법 시스템이 절차대로 사건을 처리하고 있는 것으로 알고 있습니다. 그런데 도대체 무엇을 위해 시위하는 것인가요?\nhttps://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally\n\n---\n[원문 제목] What's going on with the massive response to the death of Jacky Jie Cai Lang?",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
+    {
       "id": "reddit_worldnews_aea8ee2bd440",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -70,19 +117,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_a92ecb2a1625",
+      "id": "reddit_technology_53cbd463f746",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "CDC, RFK 주니어가 삭제했던 홍역 사망자 데이터를 드디어 모두 복구하여 보고 | 이번 주, 주(州) 역학 조사관들이 홍역 사망자에 대한 통일된 정의를 발표했다.",
-      "url": "https://www.reddit.com/r/technology/comments/1yivwnx/cdc_finally_reports_all_measles_deaths_after_rfk/",
-      "author": "ControlCAD",
-      "time": "2026-12-12 14:06",
-      "likes": 11957,
-      "comments": 244,
-      "content": "해당 기사는 미국 질병통제예방센터(CDC)가 로버트 F. 케네디 주니어(RFK Jr.)에 의해 데이터에서 누락되었던 홍역 사망자 기록을 다시 모두 보고하게 되었다는 내용을 담고 있습니다. 이번 주, 주 단위 역학 조사관들은 홍역으로 인한 사망을 판정하는 데 있어 일관된 정의를 도입하기로 합의했습니다.\n\n---\n[원문 제목] CDC finally reports all measles deaths after RFK Jr. deleted some from data | This week, state epidemiologists announced a unified definition for measles deaths.",
+      "title": "앤스로픽(Anthropic) 직원들, 새로 얻은 부로 거대한 종말 대비 시설 구축 중",
+      "url": "https://www.reddit.com/r/technology/comments/1yja6ir/anthropic_employees_using_newfound_wealth_to/",
+      "author": "Just-Grocery-2229",
+      "time": "2026-12-13 03:20",
+      "likes": 15950,
+      "comments": 1914,
+      "content": "앤스로픽의 직원들이 회사로부터 얻은 막대한 부를 활용해 미래의 재난이나 종말 상황에 대비한 거대한 방어 시설을 건설하고 있다는 소식입니다.\n\n---\n[원문 제목] Anthropic employees using newfound wealth to build sprawling doomsday compounds",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T05:18:16+09:00"
+      "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_e84f534fd3e9",
@@ -100,6 +147,36 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
+      "id": "reddit_artificial_4b40e44dbd1c",
+      "source": "r/artificial",
+      "category": "AI·테크",
+      "title": "앤스로픽(Anthropic), 지난 평가 이후 ‘파멸적인’ AI 위험이 증가했다고 밝혀",
+      "url": "https://www.reddit.com/r/artificial/comments/1yihjgy/anthropic_says_catastrophic_ai_risks_have_grown/",
+      "author": "Resident-Fall4351",
+      "time": "2026-12-12 02:41",
+      "likes": 35,
+      "comments": 43,
+      "content": "앤스로픽은 지난 평가 이후 인공지능(AI)으로 인한 파멸적인 위험이 더욱 커졌다고 경고했습니다.\n\n---\n[원문 제목] Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
+    {
+      "id": "reddit_OutOfTheLoop_22797723fe49",
+      "source": "r/OutOfTheLoop",
+      "category": "미국·글로벌 트렌드",
+      "title": "닥터 둠 영화가 대체 왜 난리인 건가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yj8g8u/whats_the_deal_with_the_dr_doom_movie/",
+      "author": "EntropyBier",
+      "time": "2026-12-13 02:04",
+      "likes": 0,
+      "comments": 29,
+      "content": "이런 질문을 하면 분명 욕을 먹겠지만, 왜 '둠스데이(Doomsday)' 영화가 이렇게 큰 화제인지 궁금합니다. 마블 영화를 즐겨보긴 하지만, 코믹스에 완전히 빠져 있는 건 아니라서요. 개봉 초기 며칠은 영화관이 매진되고, 디즈니에서 캐릭터를 만나려는 줄도 엄청나게 길고, 제 주변 사람들도 영화 개봉을 기다리며 마블 영화 전편을 정주행 중이라고 난리네요. 이번 작품이 마블 프랜차이즈에서 왜 이렇게 중요한 건가요?\n\n---\n[원문 제목] What’s the deal with the Dr. Doom movie?",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
+    {
       "id": "reddit_worldnews_4db260720559",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -115,19 +192,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_48542d111e23",
+      "id": "reddit_technology_a92ecb2a1625",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "엔비디아 CEO '젠슨 황은 국가보다 이익을 우선시했다'고 고트하이머 하원의원이 비판",
-      "url": "https://www.reddit.com/r/technology/comments/1yj4nkb/nvidia_ceo_jensen_huang_was_focused_on_one_thing/",
-      "author": "Rootmap",
-      "time": "2026-12-12 23:09",
-      "likes": 3243,
-      "comments": 366,
-      "content": "고트하이머 하원의원은 엔비디아의 젠슨 황 CEO가 국가 안보보다는 오직 현금 수익에만 집중했다고 비판했습니다.\n\n---\n[원문 제목] Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "title": "CDC, RFK 주니어가 삭제했던 홍역 사망자 데이터를 드디어 모두 복구하여 보고 | 이번 주, 주(州) 역학 조사관들이 홍역 사망자에 대한 통일된 정의를 발표했다.",
+      "url": "https://www.reddit.com/r/technology/comments/1yivwnx/cdc_finally_reports_all_measles_deaths_after_rfk/",
+      "author": "ControlCAD",
+      "time": "2026-12-12 14:06",
+      "likes": 14408,
+      "comments": 277,
+      "content": "해당 기사는 미국 질병통제예방센터(CDC)가 로버트 F. 케네디 주니어(RFK Jr.)에 의해 데이터에서 누락되었던 홍역 사망자 기록을 다시 모두 보고하게 되었다는 내용을 담고 있습니다. 이번 주, 주 단위 역학 조사관들은 홍역으로 인한 사망을 판정하는 데 있어 일관된 정의를 도입하기로 합의했습니다.\n\n---\n[원문 제목] CDC finally reports all measles deaths after RFK Jr. deleted some from data | This week, state epidemiologists announced a unified definition for measles deaths.",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T05:18:16+09:00"
+      "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_27eeb9d1a96d",
@@ -145,6 +222,36 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
+      "id": "reddit_artificial_fc5359c094bd",
+      "source": "r/artificial",
+      "category": "AI·테크",
+      "title": "메릴랜드주, AI 기반 사이버 공격으로 비상사태 선포",
+      "url": "https://www.reddit.com/r/artificial/comments/1yjcz9d/maryland_declares_state_of_emergency_over/",
+      "author": "SuzannahB1001",
+      "time": "2026-12-13 05:27",
+      "likes": 43,
+      "comments": 29,
+      "content": "세상에! 메릴랜드주가 최근 잇따른 사이버 공격에 대응하기 위해 미국 주 단위에서는 최초로 비상사태를 선포했습니다. 웨스 무어 주지사는 위협에 맞서기 위해 사이버 보안 전문 주 방위군까지 동원했습니다. 보도에 따르면 최소 17개 미국 주가 공격 대상이 되었으며, 일부 주는 실업 보험 포털을 강제로 오프라인 상태로 전환해야 했습니다.\n\n이것은 더 이상 가상의 시나리오도, 공상과학 소설 속 이야기도 아닙니다. 필수적인 정부 서비스가 중단되고 있습니다. 도대체 그 중요한 AI 안전장치들은 다 어디에 있는지 누가 좀 설명해 줄 수 있나요?\n\n깨어나세요, 미국! AI 혁명이 시작되었고, 이는 실리콘밸리가 우리 모두에게 약속했던 기술적 유토피아와는 전혀 다른 모습입니다. 어쩌면 샘 올트먼이 “세상은 이 기술의 혜택을 위해 어느 정도 나쁜 일이 일어나는 것을 받아들여야 한다”라고 말했을 때, 그는 정말로 진지했던 것인지도 모르겠습니다. 그것은 단순히 다가올 미래의 전조였던 것입니다.\n\n출처: 메릴랜드 주정부 공식 발표:\n[https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc)\n\n---\n[원문 제목] Maryland Declares State of Emergency Over AI-Driven Cyberattacks",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
+    {
+      "id": "reddit_OutOfTheLoop_be539d810168",
+      "source": "r/OutOfTheLoop",
+      "category": "미국·글로벌 트렌드",
+      "title": "구글의 제미나이 AI를 사용해 1,120광년 떨어진 곳에서 고등 외계 문명의 증거를 발견했다는 주장은 도대체 어떻게 된 일인가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yjni9j/whats_going_on_with_the_claim_that_someone_used/",
+      "author": "LikeAPhoenixTotally",
+      "time": "2026-12-13 14:42",
+      "likes": 0,
+      "comments": 13,
+      "content": "지구에서 약 1,120광년 떨어진 곳에서 고등 외계 문명의 증거를 발견했다는 이른바 '바이브코더(vibecoder)'에 대한 주장이 돌고 있는 것을 보았습니다.\n\n알려진 바로는 그들이 구글의 '제미나이 4 네온(Gemini 4 Neon)'을 이용해 천문학 데이터를 분석했고, 고등 외계 문명의 존재를 암시할 가능성이 있는 무언가를 확인했다고 합니다.\n\n이 주장이 주목받고는 있지만, 정확히 무엇이 발견된 것인지 설명하는 신뢰할 만한 정보를 찾기가 어렵네요.\n\n관련 정보: https://x.com/Polymarket/status/2131966327015313673\n\n---\n[원문 제목] What's going on with the claim that someone used Google's Gemini AI to discover evidence of an advanced alien civilization 1,120 light-years away?",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
+    {
       "id": "reddit_worldnews_e05993df8ec6",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -160,19 +267,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_a137f0d42029",
+      "id": "reddit_technology_48542d111e23",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "메릴랜드주, 미국 전역의 정부 웹사이트를 겨냥한 사이버 공격으로 비상사태 선포",
-      "url": "https://www.reddit.com/r/technology/comments/1yin1ab/maryland_declares_state_of_emergency_as/",
-      "author": "z8675309z",
-      "time": "2026-12-12 06:32",
-      "likes": 3209,
-      "comments": 99,
-      "content": "미국 전역의 정부 웹사이트에 영향을 미치는 사이버 공격이 발생함에 따라 메릴랜드주가 비상사태를 선포했습니다.\n\n---\n[원문 제목] Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "title": "엔비디아 CEO '젠슨 황은 국가보다 이익을 우선시했다'고 고트하이머 하원의원이 비판",
+      "url": "https://www.reddit.com/r/technology/comments/1yj4nkb/nvidia_ceo_jensen_huang_was_focused_on_one_thing/",
+      "author": "Rootmap",
+      "time": "2026-12-12 23:09",
+      "likes": 5131,
+      "comments": 467,
+      "content": "고트하이머 하원의원은 엔비디아의 젠슨 황 CEO가 국가 안보보다는 오직 현금 수익에만 집중했다고 비판했습니다.\n\n---\n[원문 제목] Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T05:18:16+09:00"
+      "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_1d3d19efbd02",
@@ -190,6 +297,36 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
+      "id": "reddit_artificial_cfb6ba236245",
+      "source": "r/artificial",
+      "category": "AI·테크",
+      "title": "앤스로픽(Anthropic) 직원들, 새로 얻은 부로 거대한 종말 대비 시설 짓는 중",
+      "url": "https://www.reddit.com/r/artificial/comments/1yjc7wc/anthropic_employees_using_newfound_wealth_to/",
+      "author": "esporx",
+      "time": "2026-12-13 04:53",
+      "likes": 68,
+      "comments": 15,
+      "content": "최근 앤스로픽의 직원들이 회사로부터 얻은 막대한 부를 활용해 미래의 재난에 대비하기 위한 거대한 벙커나 피난처 등 이른바 '종말 대비 시설(doomsday compounds)'을 구축하는 데 투자하고 있다는 소식이 전해졌습니다.\n\n---\n[원문 제목] Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
+    {
+      "id": "reddit_OutOfTheLoop_50fa22ae0f1b",
+      "source": "r/OutOfTheLoop",
+      "category": "미국·글로벌 트렌드",
+      "title": "총리와 맨시티 사이에 무슨 일이 있는 건가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yix3pn/whats_going_on_with_the_pm_and_man_city/",
+      "author": "SilentPlanet_23",
+      "time": "2026-12-12 15:18",
+      "likes": 0,
+      "comments": 11,
+      "content": "앤디 번햄과 맨시티 간의 비밀 거래에 대한 이야기가 많은데, 정확히 무엇이 문제로 제기되는 것인지 잘 모르겠습니다. 그가 실제로 잘못을 저지른 건가요, 아니면 단순히 그에게 부정적인 이미지를 씌우려는 필사적인 시도일 뿐인가요?\n\n---\n[원문 제목] What's going on with the PM and Man City?",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-13T18:22:47+09:00"
+    },
+    {
       "id": "reddit_worldnews_a89fe3235598",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -205,19 +342,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_4b42748ea100",
+      "id": "reddit_technology_e9aac6763e00",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "텍사스에 계획된 데이터 센터 3곳 중 2곳, 고객 확보 못 해",
-      "url": "https://www.reddit.com/r/technology/comments/1yih243/twothirds_of_proposed_texas_data_centers_have_no/",
-      "author": "ArgentineBeauty",
-      "time": "2026-12-12 02:22",
-      "likes": 2762,
-      "comments": 143,
-      "content": "텍사스 전력망 운영사(ERCOT)의 감사 결과에 따르면, 주 내에 건설이 제안된 데이터 센터 중 3분의 2가 아직 확보된 고객이 없는 상태인 것으로 나타났습니다. 이는 향후 전력 수요 급증에 대한 우려를 낳고 있습니다.\n\n---\n[원문 제목] Two-thirds of proposed Texas data centers have no customers lined up",
+      "title": "미 국무부 고위 관료이자 백악관 연락 담당자인 조 리튼하우스, 미 여권 및 비자 데이터베이스에서 기록을 절취한 혐의로 기소",
+      "url": "https://www.reddit.com/r/technology/comments/1yiz8w4/senior_state_department_official_and_white_house/",
+      "author": "FitNightly",
+      "time": "2026-12-12 17:37",
+      "likes": 5340,
+      "comments": 99,
+      "content": "미 국무부 고위 관료이자 백악관 연락 담당자인 조 리튼하우스가 미국 여권 및 비자 데이터베이스에서 기밀 기록을 무단으로 빼낸 혐의로 기소되었습니다.\n\n---\n[원문 제목] Senior State Department official and White House liaison Joe Rittenhouse is charged with stealing records from the US passport and visa database.",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T05:18:16+09:00"
+      "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_bef635c67217",
