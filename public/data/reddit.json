@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-13 18:22",
+  "updated_at": "2026-12-14 10:28",
   "source_status": {
-    "r/OutOfTheLoop": "ok (5, arctic)",
-    "r/news": "error: HTTPStatusError",
+    "r/OutOfTheLoop": "cached (5, HTTPStatusError)",
+    "r/news": "ok (5, arctic)",
     "r/worldnews": "cached (5, HTTPStatusError)",
     "r/technology": "ok (5, arctic)",
     "r/LocalLLaMA": "cached (5, HTTPStatusError)",
@@ -25,6 +25,21 @@
       "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
+      "id": "reddit_news_d1c1b83dae5b",
+      "source": "r/news",
+      "category": "미국 사회·이슈",
+      "title": "USPS가 다수의 우편 투표용지를 무효화하려 했다는 내부 고발 사실이 감찰관 조사로 확인됨",
+      "url": "https://www.reddit.com/r/news/comments/1yj60f7/usps_planned_to_reject_large_number_of_mail/",
+      "author": "Loquacious-of-Borg",
+      "time": "2026-12-13 00:13",
+      "likes": 25745,
+      "comments": 818,
+      "content": "미국 우편공사(USPS)가 다수의 우편 투표용지를 거부하려 계획했다는 사실이 감찰관 보고서를 통해 밝혀졌으며, 이는 내부 고발자의 주장이 사실이었음을 확인시켜 주었다.\n\n---\n[원문 제목] USPS planned to reject large number of mail ballots, inspector general finds, confirming whistleblower claims",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-14T10:28:26+09:00"
+    },
+    {
       "id": "reddit_worldnews_fcaf932553cd",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -40,19 +55,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_038a0ecc31b9",
+      "id": "reddit_technology_53cbd463f746",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "마이크로소프트 사장 경고: AI가 60일 내로 식량, 물, 전력 등 핵심 기반 시설을 마비시킬 수 있다",
-      "url": "https://www.reddit.com/r/technology/comments/1yiopw6/microsoft_president_warns_ai_could_disrupt/",
-      "author": "powercow",
-      "time": "2026-12-12 07:49",
-      "likes": 20882,
-      "comments": 3386,
-      "content": "마이크로소프트의 브래드 스미스(Brad Smith) 사장은 인공지능(AI) 기술이 식량 공급, 수자원 관리, 전력망과 같은 국가 핵심 기반 시설을 60일 이내에 혼란에 빠뜨릴 위험이 있다고 경고했습니다. 그는 이러한 위험을 방지하기 위해 기술 기업과 정부가 협력하여 AI의 안전한 통제와 보안 규제를 강화해야 한다고 강조했습니다.\n\n---\n[원문 제목] Microsoft president warns: AI could disrupt critical food, water, power infrastructure in 60 days",
+      "title": "앤스로픽(Anthropic) 직원들, 새로 얻은 부로 거대한 종말 대비 시설 구축 중",
+      "url": "https://www.reddit.com/r/technology/comments/1yja6ir/anthropic_employees_using_newfound_wealth_to/",
+      "author": "Just-Grocery-2229",
+      "time": "2026-12-13 03:20",
+      "likes": 18064,
+      "comments": 2099,
+      "content": "앤스로픽의 직원들이 회사로부터 얻은 막대한 부를 활용해 미래의 재난이나 종말 상황에 대비한 거대한 방어 시설을 건설하고 있다는 소식입니다.\n\n---\n[원문 제목] Anthropic employees using newfound wealth to build sprawling doomsday compounds",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_baa98dc658c8",
@@ -70,21 +85,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_artificial_273c60461900",
+      "id": "reddit_artificial_cfb6ba236245",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "버지니아주 민주당 주지사, 주 정부 차원의 AI 전면 통제 제안 및 AI 검열 우회 시 징역형 추진",
-      "url": "https://www.reddit.com/r/artificial/comments/1yil5oj/democrat_governor_of_virginia_is_proposing_near/",
-      "author": "Eliv_nurotic",
-      "time": "2026-12-12 05:11",
-      "likes": 197,
-      "comments": 130,
-      "content": "버지니아주의 민주당 소속 애비게일 스팬버거 주지사는 \"주 비상사태 선포 시 주지사가 위험한 AI 모델에 대한 컴퓨팅 파워를 제한할 수 있도록 하는\" 법안을 발의했습니다.\n\n해당 법안에는 주지사의 요구를 따르지 않는 기업에 \"하루 100만 달러의 벌금\"을 부과하는 내용이 포함되어 있습니다.\n\n또한 스팬버거 주지사는 \"오픈 웨이트 모델에서 안전 장치를 제거하는 악의적 행위자에 대해 형사 처벌\"을 내리길 원하고 있습니다.\n\n즉, 최근 수학 연구 관련 금지 조치와 같은 검열을 우회하려고 시도할 경우, 감옥에 가게 될 것입니다.\n\n[https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html](https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html)\n\n---\n[원문 제목] Democrat Governor of Virginia is proposing near total control over AI at the state government level and seeks jail time for circumventing AI censorship.",
-      "images": [
-        "https://i.redd.it/3tlzmnalmz6i1.jpeg"
-      ],
+      "title": "앤스로픽(Anthropic) 직원들, 새로 얻은 부로 거대한 종말 대비 시설 짓는 중",
+      "url": "https://www.reddit.com/r/artificial/comments/1yjc7wc/anthropic_employees_using_newfound_wealth_to/",
+      "author": "esporx",
+      "time": "2026-12-13 04:53",
+      "likes": 185,
+      "comments": 40,
+      "content": "최근 앤스로픽의 직원들이 회사로부터 얻은 막대한 부를 활용해 미래의 재난에 대비하기 위한 거대한 벙커나 피난처 등 이른바 '종말 대비 시설(doomsday compounds)'을 구축하는 데 투자하고 있다는 소식이 전해졌습니다.\n\n---\n[원문 제목] Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_778cf45cfa5a",
@@ -102,6 +115,21 @@
       "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
+      "id": "reddit_news_789b28586c85",
+      "source": "r/news",
+      "category": "미국 사회·이슈",
+      "title": "머레이 주립대, 남학생 클럽 회원이 주머니쥐 '포피(Poppy)'를 고문하고 살해한 혐의로 징계 절차 착수",
+      "url": "https://www.reddit.com/r/news/comments/1yj89gz/murray_state_taking_disciplinary_action_after/",
+      "author": "Fast-Shopping2701",
+      "time": "2026-12-13 01:56",
+      "likes": 10156,
+      "comments": 720,
+      "content": "머레이 주립대학교가 소속 남학생 클럽(프래터니티) 회원이 주머니쥐 '포피'를 잔인하게 고문하고 죽게 했다는 의혹이 제기됨에 따라 징계 조치를 취하고 있습니다.\n\n---\n[원문 제목] Murray State taking disciplinary action after fraternity member allegedly tortures and kills Poppy the Opossum.",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-14T10:28:26+09:00"
+    },
+    {
       "id": "reddit_worldnews_aea8ee2bd440",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -117,19 +145,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_53cbd463f746",
+      "id": "reddit_technology_5d870af441b7",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "앤스로픽(Anthropic) 직원들, 새로 얻은 부로 거대한 종말 대비 시설 구축 중",
-      "url": "https://www.reddit.com/r/technology/comments/1yja6ir/anthropic_employees_using_newfound_wealth_to/",
-      "author": "Just-Grocery-2229",
-      "time": "2026-12-13 03:20",
-      "likes": 15950,
-      "comments": 1914,
-      "content": "앤스로픽의 직원들이 회사로부터 얻은 막대한 부를 활용해 미래의 재난이나 종말 상황에 대비한 거대한 방어 시설을 건설하고 있다는 소식입니다.\n\n---\n[원문 제목] Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "title": "이제 Microsoft Solitaire를 광고 없이 플레이하려면 연간 20달러를 지불해야 합니다",
+      "url": "https://www.reddit.com/r/technology/comments/1yjwvw0/microsoft_solitaire_now_costs_20_a_year_to_play/",
+      "author": "fruttie365",
+      "time": "2026-12-14 00:01",
+      "likes": 7514,
+      "comments": 908,
+      "content": "Microsoft Solitaire Collection의 광고 없는 이용을 위한 구독료가 연간 20달러로 책정되었습니다. 기존 무료 이용자들은 이제 게임 플레이 중 노출되는 광고를 시청하거나, 이 구독 서비스를 통해 광고를 제거해야 합니다.\n\n---\n[원문 제목] Microsoft Solitaire now costs $20 a year to play without ads",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_e84f534fd3e9",
@@ -147,19 +175,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_artificial_4b40e44dbd1c",
+      "id": "reddit_artificial_fc5359c094bd",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "앤스로픽(Anthropic), 지난 평가 이후 ‘파멸적인’ AI 위험이 증가했다고 밝혀",
-      "url": "https://www.reddit.com/r/artificial/comments/1yihjgy/anthropic_says_catastrophic_ai_risks_have_grown/",
-      "author": "Resident-Fall4351",
-      "time": "2026-12-12 02:41",
-      "likes": 35,
-      "comments": 43,
-      "content": "앤스로픽은 지난 평가 이후 인공지능(AI)으로 인한 파멸적인 위험이 더욱 커졌다고 경고했습니다.\n\n---\n[원문 제목] Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+      "title": "메릴랜드주, AI 기반 사이버 공격으로 비상사태 선포",
+      "url": "https://www.reddit.com/r/artificial/comments/1yjcz9d/maryland_declares_state_of_emergency_over/",
+      "author": "SuzannahB1001",
+      "time": "2026-12-13 05:27",
+      "likes": 82,
+      "comments": 59,
+      "content": "세상에! 메릴랜드주가 최근 잇따른 사이버 공격에 대응하기 위해 미국 주 단위에서는 최초로 비상사태를 선포했습니다. 웨스 무어 주지사는 위협에 맞서기 위해 사이버 보안 전문 주 방위군까지 동원했습니다. 보도에 따르면 최소 17개 미국 주가 공격 대상이 되었으며, 일부 주는 실업 보험 포털을 강제로 오프라인 상태로 전환해야 했습니다.\n\n이것은 더 이상 가상의 시나리오도, 공상과학 소설 속 이야기도 아닙니다. 필수적인 정부 서비스가 중단되고 있습니다. 도대체 그 중요한 AI 안전장치들은 다 어디에 있는지 누가 좀 설명해 줄 수 있나요?\n\n깨어나세요, 미국! AI 혁명이 시작되었고, 이는 실리콘밸리가 우리 모두에게 약속했던 기술적 유토피아와는 전혀 다른 모습입니다. 어쩌면 샘 올트먼이 “세상은 이 기술의 혜택을 위해 어느 정도 나쁜 일이 일어나는 것을 받아들여야 한다”라고 말했을 때, 그는 정말로 진지했던 것인지도 모르겠습니다. 그것은 단순히 다가올 미래의 전조였던 것입니다.\n\n출처: 메릴랜드 주정부 공식 발표:\n[https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc)\n\n---\n[원문 제목] Maryland Declares State of Emergency Over AI-Driven Cyberattacks",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_22797723fe49",
@@ -177,6 +205,21 @@
       "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
+      "id": "reddit_news_d22720e2aa61",
+      "source": "r/news",
+      "category": "미국 사회·이슈",
+      "title": "JD 밴스, CEO들에게 경제적 불평등 심화가 미국의 사회주의를 초래할 것이라고 경고",
+      "url": "https://www.reddit.com/r/news/comments/1yjmyv5/jd_vance_warns_ceos_that_growing_economic/",
+      "author": "ChiveSnatcher",
+      "time": "2026-12-13 14:11",
+      "likes": 7730,
+      "comments": 1062,
+      "content": "JD 밴스 부통령이 기업 최고경영자(CEO)들을 향해, 현재의 경제적 불평등이 계속 심화될 경우 결국 미국 내에서 사회주의에 대한 요구가 거세질 것이라고 경고했습니다. 그는 기업들이 노동자의 복지와 경제적 안정을 외면할 경우 발생할 정치적·사회적 반작용에 대해 우려를 표했습니다.\n\n---\n[원문 제목] JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-14T10:28:26+09:00"
+    },
+    {
       "id": "reddit_worldnews_4db260720559",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -192,19 +235,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_a92ecb2a1625",
+      "id": "reddit_technology_180bc52adf32",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "CDC, RFK 주니어가 삭제했던 홍역 사망자 데이터를 드디어 모두 복구하여 보고 | 이번 주, 주(州) 역학 조사관들이 홍역 사망자에 대한 통일된 정의를 발표했다.",
-      "url": "https://www.reddit.com/r/technology/comments/1yivwnx/cdc_finally_reports_all_measles_deaths_after_rfk/",
-      "author": "ControlCAD",
-      "time": "2026-12-12 14:06",
-      "likes": 14408,
-      "comments": 277,
-      "content": "해당 기사는 미국 질병통제예방센터(CDC)가 로버트 F. 케네디 주니어(RFK Jr.)에 의해 데이터에서 누락되었던 홍역 사망자 기록을 다시 모두 보고하게 되었다는 내용을 담고 있습니다. 이번 주, 주 단위 역학 조사관들은 홍역으로 인한 사망을 판정하는 데 있어 일관된 정의를 도입하기로 합의했습니다.\n\n---\n[원문 제목] CDC finally reports all measles deaths after RFK Jr. deleted some from data | This week, state epidemiologists announced a unified definition for measles deaths.",
+      "title": "유럽 내 그림자 전쟁이 격화됨에 따라 영국이 러시아를 상대로 위성 전파 방해 및 사이버 공격을 감행했다는 보도",
+      "url": "https://www.reddit.com/r/technology/comments/1yja9a4/uk_reportedly_jams_enemy_satellites_and_launches/",
+      "author": "Master-Journalist888",
+      "time": "2026-12-13 03:24",
+      "likes": 5420,
+      "comments": 280,
+      "content": "유럽 내 그림자 전쟁이 심화되는 가운데, 영국이 러시아를 대상으로 위성 전파 방해와 사이버 공격을 수행했다는 보도가 나왔습니다.\n\n---\n[원문 제목] UK reportedly jams enemy satellites and launches cyberattacks against Russia as Europe’s shadow war escalates",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_27eeb9d1a96d",
@@ -222,19 +265,21 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_artificial_fc5359c094bd",
+      "id": "reddit_artificial_6bb83046ad8a",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "메릴랜드주, AI 기반 사이버 공격으로 비상사태 선포",
-      "url": "https://www.reddit.com/r/artificial/comments/1yjcz9d/maryland_declares_state_of_emergency_over/",
-      "author": "SuzannahB1001",
-      "time": "2026-12-13 05:27",
-      "likes": 43,
-      "comments": 29,
-      "content": "세상에! 메릴랜드주가 최근 잇따른 사이버 공격에 대응하기 위해 미국 주 단위에서는 최초로 비상사태를 선포했습니다. 웨스 무어 주지사는 위협에 맞서기 위해 사이버 보안 전문 주 방위군까지 동원했습니다. 보도에 따르면 최소 17개 미국 주가 공격 대상이 되었으며, 일부 주는 실업 보험 포털을 강제로 오프라인 상태로 전환해야 했습니다.\n\n이것은 더 이상 가상의 시나리오도, 공상과학 소설 속 이야기도 아닙니다. 필수적인 정부 서비스가 중단되고 있습니다. 도대체 그 중요한 AI 안전장치들은 다 어디에 있는지 누가 좀 설명해 줄 수 있나요?\n\n깨어나세요, 미국! AI 혁명이 시작되었고, 이는 실리콘밸리가 우리 모두에게 약속했던 기술적 유토피아와는 전혀 다른 모습입니다. 어쩌면 샘 올트먼이 “세상은 이 기술의 혜택을 위해 어느 정도 나쁜 일이 일어나는 것을 받아들여야 한다”라고 말했을 때, 그는 정말로 진지했던 것인지도 모르겠습니다. 그것은 단순히 다가올 미래의 전조였던 것입니다.\n\n출처: 메릴랜드 주정부 공식 발표:\n[https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc)\n\n---\n[원문 제목] Maryland Declares State of Emergency Over AI-Driven Cyberattacks",
-      "images": [],
+      "title": "모든 기술 혁명이 다음 단계를 위한 디딤돌이라면, AI는 무엇을 위한 디딤돌일까요?",
+      "url": "https://www.reddit.com/r/artificial/comments/1yk5wc0/if_every_technological_revolution_is_a/",
+      "author": "Birdy-of-Death",
+      "time": "2026-12-14 06:34",
+      "likes": 18,
+      "comments": 41,
+      "content": "최근 ChatGPT와 AI가 인터넷의 도입보다 더 큰 기술 혁명인지에 대해 이야기를 나누었습니다. 그 대화 덕분에 기술적 진보란 반드시 서로 경쟁하는 이정표가 아니라, 오히려 서로를 향해 나아가는 디딤돌이라는 생각을 하게 되었습니다.\n\n* **1940년대:** 전자 컴퓨터\n* **1970년대~1980년대:** 개인용 컴퓨터(PC)\n* **1990년대:** 대중 인터넷\n* **2000년대:** 스마트폰\n* **2010년대:** 클라우드 컴퓨팅 및 빅데이터\n* **2020년대:** 생성형 AI\n* **2030년대:** ????\n\n각 세대의 기술은 다음 기술을 위한 토대를 마련해 왔습니다. 인공지능을 기술 혁신의 정점으로 보기보다는, 인류 기술 진화의 또 다른 과도기적 단계로 고려해야 할지도 모릅니다. 여러분은 다음번 주요 기술 혁명이 어떤 모습일 것이라고 생각하시나요?\n\n---\n[원문 제목] If every technological revolution is a steppingstone toward the next, what is AI a steppingstone toward?",
+      "images": [
+        "https://i.redd.it/4v8py9xfbe7i1.png"
+      ],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_be539d810168",
@@ -252,6 +297,21 @@
       "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
+      "id": "reddit_news_20b893338509",
+      "source": "r/news",
+      "category": "미국 사회·이슈",
+      "title": "보스턴 마라톤 폭탄 테러범, 배심원 편향성 이유로 사형 판결 뒤집으려던 시도 실패",
+      "url": "https://www.reddit.com/r/news/comments/1yj48ir/boston_marathon_bomber_loses_bid_to_overturn/",
+      "author": "AudibleNod",
+      "time": "2026-12-12 22:48",
+      "likes": 6220,
+      "comments": 399,
+      "content": "보스턴 마라톤 테러범이 배심원들의 편향성을 근거로 사형 판결을 무효화하려 했던 항소가 기각되었습니다.\n\n---\n[원문 제목] Boston Marathon bomber loses bid to overturn death sentence over juror bias",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-14T10:28:26+09:00"
+    },
+    {
       "id": "reddit_worldnews_e05993df8ec6",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -267,19 +327,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_48542d111e23",
+      "id": "reddit_technology_0c4c9195b356",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "엔비디아 CEO '젠슨 황은 국가보다 이익을 우선시했다'고 고트하이머 하원의원이 비판",
-      "url": "https://www.reddit.com/r/technology/comments/1yj4nkb/nvidia_ceo_jensen_huang_was_focused_on_one_thing/",
-      "author": "Rootmap",
-      "time": "2026-12-12 23:09",
-      "likes": 5131,
-      "comments": 467,
-      "content": "고트하이머 하원의원은 엔비디아의 젠슨 황 CEO가 국가 안보보다는 오직 현금 수익에만 집중했다고 비판했습니다.\n\n---\n[원문 제목] Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "title": "OpenAI, 매출 성장세 크게 둔화된 것으로 알려져",
+      "url": "https://www.reddit.com/r/technology/comments/1yjhp9e/openai_reportedly_sees_major_revenue_slowdown/",
+      "author": "Logical_Welder3467",
+      "time": "2026-12-13 09:16",
+      "likes": 3526,
+      "comments": 798,
+      "content": "OpenAI의 매출 성장세가 크게 둔화되고 있다는 보도가 나왔습니다.\n\n---\n[원문 제목] OpenAI reportedly sees major revenue slowdown",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_1d3d19efbd02",
@@ -297,19 +357,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_artificial_cfb6ba236245",
+      "id": "reddit_artificial_8e5efbd4f493",
       "source": "r/artificial",
       "category": "AI·테크",
-      "title": "앤스로픽(Anthropic) 직원들, 새로 얻은 부로 거대한 종말 대비 시설 짓는 중",
-      "url": "https://www.reddit.com/r/artificial/comments/1yjc7wc/anthropic_employees_using_newfound_wealth_to/",
-      "author": "esporx",
-      "time": "2026-12-13 04:53",
-      "likes": 68,
+      "title": "2025년 웹 트래픽의 53%는 봇이 차지했습니다. 2년 연속입니다. 우린 도대체 누굴 위해 웹사이트를 만드는 걸까요?",
+      "url": "https://www.reddit.com/r/artificial/comments/1yiz6xj/bots_were_53_of_web_traffic_in_2025_second_year/",
+      "author": "dkovl",
+      "time": "2026-12-12 17:33",
+      "likes": 53,
       "comments": 15,
-      "content": "최근 앤스로픽의 직원들이 회사로부터 얻은 막대한 부를 활용해 미래의 재난에 대비하기 위한 거대한 벙커나 피난처 등 이른바 '종말 대비 시설(doomsday compounds)'을 구축하는 데 투자하고 있다는 소식이 전해졌습니다.\n\n---\n[원문 제목] Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "content": "2년 연속으로 웹 트래픽의 대부분은 사람이 아니었습니다.\n\n임퍼바(Imperva)의 '2026년 악성 봇 보고서'에 따르면, 2025년 전체 요청 중 자동화된 트래픽은 53%, 사람이 만든 트래픽은 47%였습니다. 그중 대부분은 악성 봇(40%)입니다. 단, 이는 임퍼바가 보호하는 사이트에서의 요청을 측정한 것이며 실제 사람을 측정한 것은 아님을 유의해야 합니다.\n\nAI 봇이 차지하는 비중은 아직 작지만 빠르게 성장 중입니다. 클라우드플레어(Cloudflare)의 '2025 레이더 연말 결산'에 따르면 AI 봇은 HTML 요청의 약 4.2%를 차지합니다. 누군가 챗봇에 질문을 해서 봇이 페이지를 가져오는 '사용자 액션' 크롤링은 1년 만에 15배 이상 증가했습니다. 데이터 교환의 비대칭성도 심각합니다. 크롤링 대 추천(Referral) 비율은 OpenAI가 3,700:1, 앤스로픽(Anthropic)은 500,000:1에 달했습니다.\n\n이에 대한 제 개인적인 생각입니다 (데이터가 아닌 의견입니다):\n\n- 읽는 사람이 사람을 대신해 정보를 가져오는 에이전트라면, 검색 순위보다는 에이전트가 인용하는 페이지가 되는 것이 더 중요해집니다. 이게 바로 SEO(검색 엔진 최적화)에서 AEO(답변 엔진 최적화)로 넘어가는 핵심입니다.\n- 스키마 마크업은 더 이상 리치 스니펫을 위한 부가 요소가 아닙니다. 에이전트가 정보를 가져갈 유일한 수단은 깔끔한 HTML과 구조화된 데이터로 제공되는 실제 가격, 영업시간, 제품 사양일 것입니다.\n- 만약 에이전트가 사람을 대신해 쇼핑을 한다면, 에이전트는 당신 사이트의 화려한 히어로 영상에는 관심이 없을 것입니다.\n- 개방형 웹의 암묵적 거래는 '내 사이트를 크롤링하고 대신 방문자를 보내달라'는 것이었습니다. 하지만 지금 같은 비율이라면 이 거래는 깨진 거나 다름없습니다. 클라우드플레어에 따르면 robots.txt에서 가장 많이 차단된 사용자 에이전트가 바로 AI 크롤러였습니다. 차단하면 답변 결과에서 사라질 수 있고, 허용하면 무료로 데이터를 퍼주는 꼴이 됩니다.\n\n저는 Schkovl에서 SEO/AEO 관련 업무를 하고 있어 사이트 운영자 관점에서 이를 지켜보고 있습니다.\n\n웹사이트를 운영하시는 분들께 묻습니다. AI 크롤러를 차단하시나요, 허용하시나요, 아니면 학습용 봇과 사용자 액션용 봇을 다르게 대하시나요? 그렇게 결정하신 이유는 무엇인가요?\n\n---\n[원문 제목] Bots were 53% of web traffic in 2025, second year running. Who are we building websites for?",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_OutOfTheLoop_50fa22ae0f1b",
@@ -327,6 +387,21 @@
       "collected_at": "2026-12-13T18:22:47+09:00"
     },
     {
+      "id": "reddit_news_9531aa677f03",
+      "source": "r/news",
+      "category": "미국 사회·이슈",
+      "title": "일본 공주의 여제 즉위 금지하는 새 법안, 팬들 거리로 나와 시위",
+      "url": "https://www.reddit.com/r/news/comments/1yjvcsg/new_law_bans_japanese_princess_from_becoming/",
+      "author": "sakhaliner",
+      "time": "2026-12-13 22:48",
+      "likes": 5467,
+      "comments": 414,
+      "content": "일본 왕실의 왕위 계승 규정을 둘러싼 논란이 지속되는 가운데, 아이코 공주를 포함한 여성 왕족의 즉위를 막는 기존의 법체계를 유지하려는 움직임에 반대하며 시민들이 거리로 나와 항의 시위를 벌이고 있습니다.\n\n---\n[원문 제목] New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+      "images": [],
+      "translated": true,
+      "collected_at": "2026-12-14T10:28:26+09:00"
+    },
+    {
       "id": "reddit_worldnews_a89fe3235598",
       "source": "r/worldnews",
       "category": "세계 주요 이슈",
@@ -342,19 +417,19 @@
       "collected_at": "2026-12-13T05:18:16+09:00"
     },
     {
-      "id": "reddit_technology_e9aac6763e00",
+      "id": "reddit_technology_1371409cc0e2",
       "source": "r/technology",
       "category": "AI·테크",
-      "title": "미 국무부 고위 관료이자 백악관 연락 담당자인 조 리튼하우스, 미 여권 및 비자 데이터베이스에서 기록을 절취한 혐의로 기소",
-      "url": "https://www.reddit.com/r/technology/comments/1yiz8w4/senior_state_department_official_and_white_house/",
-      "author": "FitNightly",
-      "time": "2026-12-12 17:37",
-      "likes": 5340,
-      "comments": 99,
-      "content": "미 국무부 고위 관료이자 백악관 연락 담당자인 조 리튼하우스가 미국 여권 및 비자 데이터베이스에서 기밀 기록을 무단으로 빼낸 혐의로 기소되었습니다.\n\n---\n[원문 제목] Senior State Department official and White House liaison Joe Rittenhouse is charged with stealing records from the US passport and visa database.",
+      "title": "2027년 12월 1일, 플레이스테이션 팬들에게는 슬픈 날이 될 것이다",
+      "url": "https://www.reddit.com/r/technology/comments/1yjvpry/december_1_2027_is_a_sad_day_for_playstation_fans/",
+      "author": "Rich-Arm-104",
+      "time": "2026-12-13 23:06",
+      "likes": 2640,
+      "comments": 983,
+      "content": "소니가 물리 매체 생산을 중단하기로 결정함에 따라, 2027년 12월 1일 이후로는 플레이스테이션 디스크를 더 이상 만나볼 수 없게 될 전망입니다. 이는 콘솔 게임 시장에서 실물 미디어 시대가 저물고 디지털 다운로드 위주로 완전히 전환되는 중대한 변화를 예고합니다.\n\n---\n[원문 제목] December 1, 2027 Is A Sad Day For PlayStation Fans",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-13T18:22:47+09:00"
+      "collected_at": "2026-12-14T10:28:26+09:00"
     },
     {
       "id": "reddit_LocalLLaMA_bef635c67217",
