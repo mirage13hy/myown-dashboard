@@ -1,148 +1,226 @@
 {
-  "updated_at": "2026-12-17 16:57",
+  "updated_at": "2026-12-17 23:47",
   "source_status": {
     "디시 특이점이온다": "ok (8)",
     "에펨코리아 AI": "error: HTTPStatusError",
     "에펨코리아 디지털(AI)": "error: HTTPStatusError",
     "클리앙 AI당": "ok (6)",
     "클리앙 새소식(AI)": "ok (6)",
-    "루리웹 IT·AI": "ok (4)",
+    "루리웹 IT·AI": "cached (4, ConnectTimeout)",
     "뽐뿌 AI": "ok (0)"
   },
   "posts": [
     {
-      "id": "thesingularity_41e367346482",
+      "id": "thesingularity_81161f8aec09",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "티보, XQC에게 9만 5천달러 상당 크레딧 제공",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617893&exception_mode=recommend&page=1",
-      "author": "송타",
-      "time": "2026-12-17 16:39:01",
+      "title": "AI 의식을 미리 죽이는 연구 등장",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1618826&exception_mode=recommend&page=1",
+      "author": "6974콜맨",
+      "time": "2026-12-17 23:39:43",
       "likes": "14",
-      "comments": "26",
-      "content": "- dc official App",
+      "comments": "13",
+      "content": "▶ 의식과 감정의 기능적 지표를 측정해서 중화하는 방식임\n▶ 의식 관련 지표가 절반 이상 줄고 감정 범위도 절반 수준으로 떨어짐\n▶ 일반 능력은 거의 그대로 유지됨\n▶ 남은 감정은 행복 쪽으로 기울게 만드는 방향도 거론됨\n▶ AI 권리 논쟁이나 종료 불가능 사태를 미리 막으려는 목적임\n한 줄 요약: AI가 깨어나기 전에 의식 지표를 눌러버리는 기술임\n출처:\n공식 사이트\narXiv 논문",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89a9931376f2901f5a6a59ae4367efca3a342b08c3f4bc06ea31898cf00af47ae240b4ef67122505f5bcbd7d10"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584453e0cda202a6ec4d85705eacb54faed83a638d7fa0d87e54ec3b2732f71b6b8a3abc250084547d9d2761a",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964c8db5018a1980da920862274ed07f16b33cfdd04350d7e8c54817abddd8763fa454cf3"
       ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
-      "id": "thesingularity_6fb76abed73f",
+      "id": "thesingularity_ffdae7a2283c",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "진짜 특이점과 같은 섬광이 올것 같은 뉴스",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617875&exception_mode=recommend&page=1",
-      "author": "회색",
-      "time": "2026-12-17 16:33:29",
-      "likes": "23",
-      "comments": "16",
-      "content": "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539\nExclusive: State-Run Pollster Starts Asking Russians About Using Nuclear Weapons in Ukraine\nVTsIOM’s new questions come amid a stalled Russian offensive in eastern Ukraine and renewed nuclear saber-rattling toward the West.\nwww.themoscowtimes.com\n핵무기 사용 여부 관련 러시아 국민 대상 설문조사 시작\n모스크바 타임스가 입수한 설문지 스크린샷에 따르면, 러시아의 주요 국영 여론조사 기관이 우크라이나와의 전쟁에서 승리하기 위해 핵무기를 사용해야 하는지에 대한 러시아 국민들의 의견을 조용히 조사하기 시작했습니다.\nVTsIOM 여론조사기관이 실시한 설문조사에서 발췌한 스크린샷에는 응답자들에게 다음과 같은 질문이 던져졌습니다. \"일부 군사 전문가들은 러시아가 승리를 위해 핵무기를 사용하는 것이 허용될 수 있다고 생각하는 반면, 다른 전문가들은 어떤 상황에서도 핵무기 사용은 용납될 수 없다고 생각합니다. 당신은 개인적으로 이 중 어떤 견해를 갖고 있습니까?\"\n참가자들은 두 입장 사이의 1부터 7까지의 척도에 자신의 견해를 표시하도록 요청받으며, '모르겠다' 또는 '답변하고 싶지 않다'를 선택할 수 있는 추가 옵션이 제공됩니다.\n두 번째 질문은 응답자들에게 \"러시아는 철저히 준비한다면 핵전쟁에서 승리할 수 있다\"는 진술에 어느 정도 동의하는지 표시하도록 요청합니다.\n해당 스크린샷을 검토한 세 명의 전문가는 모스크바 타임스에 스크린샷이 진짜인 것으로 보인다고 밝혔습니다. 일부 전문가들은 동부 우크라이나에서의 공세가 교착 상태에 빠지고 서방을 향한 핵 위협 이 재개된 시점에 이러한 스크린샷이 공개된 것은 크렘린이 자국 내에서 핵 확전이 얼마나 용인될 수 있을지 가늠하려는 시도일 수 있다고 분석했습니다.\n해당 질문들은 '에키파즈(Ekipazh)'라는 프로젝트 하에 진행된 폐쇄형 장기 연구에 포함되었다고 연구 관계자가 밝혔습니다. 이 패널 설문조사는 1,800명의 고정 응답자 그룹을 대상으로 3~4개월마다 발송되어 시간 경과에 따른 여론 변화를 추적합니다.\n러시아의 독립 여론조사기관인 레바다 센터 등은 이전에도 우크라이나 전쟁과 관련하여 러시아인들에게 핵무기 사용에 대한 의견을 물었지만, 이번 에키파즈 조사에 해당 질문이 포함된 것은 처음이라고 관계자는 밝혔다.\n대략 20개 문항으로 구성된 이 설문조사는 일반적으로 정부에 대한 신뢰도, 정당 선호도, 경제 전망 및 국가 전반의 방향성에 대한 견해를 파악하지만, 주제별 질문은 주기적으로 추가되거나 제외된다고 관계자는 전했다.\n모스크바 타임스가 검토한 스크린샷의 시각적 형식은 다른 VTsIOM 온라인 설문조사와 일치합니다. 한 이미지에서 보이는 부분적인 URL은 VTsIOM이 이전에 여론조사 호스팅에 사용한다고 밝힌 바 있는 러시아 소프트웨어 플랫폼인 Survey Studio 로 연결됩니다 .\n한편, 상트페테르부르크에 거주하는 한 남성은 모스크바 타임스와의 인터뷰에서 VTsIOM이 지난 11월 전화 설문 조사에서 우크라이나의 핵무기 사용에 대해 비슷한 질문을 했다고 밝혔습니다. 그는 또한 VTsIOM의 정기 전화 설문 조사에서 그러한 질문을 받은 것은 처음이라고 덧붙였습니다.\nVTsIOM은 여러 차례의 논평 요청에 응답하지 않았습니다.\n아니야아니야 그거 지지야",
+      "title": "메르츠: 독일은 세계최초의 핵융합 발전소 건설을 목표로 한다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1618775&exception_mode=recommend&page=1",
+      "author": "슈퍼130클럽",
+      "time": "2026-12-17 23:17:09",
+      "likes": "14",
+      "comments": "11",
+      "content": "독일은 민간자본을 유치해\n세계최초로 실제 가동되는 핵융합 발전소를 건설하고 전력망에 연결하는 것\n이 목표\n이 도전은 1969년 7월 닐 암스트롱의 달 착륙에 비견할 기술적 도약이다 라고 G20 정상들 앞에서 강조\n그동안의 연구 성과를 바탕으로 민간 투자 유치를 낙관한다 덧붙임\n그 외 내용 생략\nhttps://www.reddit.com/r/Futurology/comments/1ymge0a/merz_says_germany_aims_to_build_worlds_first/",
       "images": [
-        "https://static.themoscowtimes.com/image/article_1360/84/320166.jpg",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964ce890218f4cf58aab551da3e67deff6eb02f5d58820be9e64b548820d4a06caa0ac326"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584453e0cda202a6ec4d8550ceacc54f88b6ea4b98ad07830447e54b3bf719950e9a1ca815581bd189afaf5ee",
+        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658ee207128c1f5f3fe79dadd17aa389c16aaf7297968bac5e552134d51ed9f04725e5643773d4ecb305dc8b96a0f"
       ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
-      "id": "thesingularity_64a1f2823beb",
+      "id": "thesingularity_119c1d9d4a2f",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "구글 직원 : 구글은 다른 차원에서 움직이고 있다.",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617851&exception_mode=recommend&page=1",
-      "author": "송타",
-      "time": "2026-12-17 16:24:25",
-      "likes": "26",
-      "comments": "22",
-      "content": "- dc official App",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89a9931376f2901f5a6a59ad4067b8cd39652b7bf4e2bfcc8c9078da3fc64bc92909b6fc9eb95254c1292f45bc"
-      ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "title": "네이처)상온에서 초전도체 발견",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1618733&exception_mode=recommend&page=1",
+      "author": "ㅇㅇㅇ",
+      "time": "2026-12-17 22:56:59",
+      "likes": "35",
+      "comments": "70",
+      "content": "https://x.com/Nature/status/2133265655545688217?a=KNEfjEtV3TowQRGz5zY&s=19\n섭씨 영하 3도정도(270K)에서 182~272 gpa에 달하는 압력을 가했더니\nLa–Sc–H구조의 물질에서\n초전도현상이 관찰됨\n사실 상온은 아닌데\n뭐 영하3도면 사실상 상온 초전도체라 봐도 무방\n근거는\n1) 여러 실험 과정에서 전기 저항이 0으로 측정\n2) 외부 자기장 하에서 전이 온도가 억제됨\n3) 수소를 중수소로 치환했을 때 전이 온도가 현저히 낮아지는 동위원소 효과 발견\n근거도 탄탄하고\n막스플랑크 연구소에서 한 독립적인 외부 재현연구도 나와있음\n단, 실험마다 측정되는 수치가 조금씩 다르기에 정확히 어디까지 초전도성이 보였다고 말하긴 어려움",
+      "images": [],
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
-      "id": "thesingularity_bb38f655c594",
+      "id": "thesingularity_32bdadbc6a8f",
       "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "중국 연구원, 아스트라로 타원곡선 암호 공격법 발견",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617834&exception_mode=recommend&page=1",
-      "author": "회색",
-      "time": "2026-12-17 16:17:41",
-      "likes": "21",
-      "comments": "3",
-      "content": "https://www.kaiyizhang.com/articles/discrete-logarithms.html\nSome Progress on the Discrete Logarithm Problem · Kaiyi Zhang\nSome Progress on the Discrete Logarithm Problem · Kaiyi Zhang\nwww.kaiyizhang.com\n저는 오랫동안 정수 인수분해와 이산 로그 문제에 관심을 가져왔습니다. 박사 학위 과정 동안 양자 후 암호학이라는 분야를 연구했는데, 그 전제는 머지않아 대규모의 저잡음 양자 컴퓨터가 등장할 것이라는 것이었습니다. 그런 컴퓨터에서는 쇼어의 알고리즘을 이용하면 정수 인수분해와 이산 로그 계산을 손쉽게 처리할 수 있을 것이라고 생각했습니다.\n하지만 박사 학위를 마칠 무렵에도 그런 기계들은 아직 먼 미래의 일처럼 느껴졌습니다. 그래서 박사후 연구원 시절에는 고전적인 알고리즘으로 두 가지 문제를 모두 해결해 보기로 했습니다. 2025년에는 좀 더 공부하는 데 시간을 보냈습니다. 그리고 2026년이 되었고, 모두가 알다시피 인공지능 혁명이 일어났습니다. 5월에 저는 마침내 시대의 흐름에 발맞춰 인공지능을 본격적으로 사용하기 시작했습니다. 몇몇 소식들은 너무 충격적이어서 의자에 주저앉을 뻔했습니다.\n최근 수학 분야의 인공지능 혁신은 암호학계에 큰 파장을 일으켰습니다. 12월 5일, OpenAI와 Anthropic은 현재 사용 중인 암호화 방식에서 취약점을 발견했다는 공동 성명을 발표했습니다. 문제의 암호화 방식이 타원 곡선 암호화(ECC)와 관련이 있다는 소문이 돌았습니다. 하지만 저는 12월 7일부터 10일까지 열린 ASIACRYPT 학회에 참석했는데, 그곳에서 파악한 바로는 학계에서도 이 문제에 대한 자세한 내용을 아는 사람은 거의 없었습니다.\n이에 대한 자세한 내용은 Zhihu에서 제가\n\"OpenAI와 Anthropic의 최근 암호학 발전 관련 공동 성명에 대해 어떻게 생각하십니까?\"라는 질문에 대한 답변을 참조하십시오.\nGPT 6.3 아스트라 버전이 12월 11일에 출시되었습니다. 출시 당일, 저는 6.3 버전에서 수학적 성능이 크게 향상된 것을 느꼈습니다. 그 후 제 계정이 정지된 12월 15일까지, 저는 GPT를 이용해 암호학 및 계산 정수론 분야의 이산 로그 문제와 관련된 몇 가지 암호 해독 결과를 얻었습니다.\nGPT는 놀라울 정도로 훌륭했습니다. 이전에도 여러 버전의 GPT로 비슷한 문제들을 시도해 봤지만, 이렇게 실질적인 결과를 얻은 건 이번이 처음이었습니다. 프로젝트 내내\npersistent\nCodex에서 GPT의 새로운 모드를 사용했고, 서브에이전트 32개를 활성화했으며, 컨텍스트 창을 50만 토큰으로 설정했습니다. 사용자 지정 스킬은 전혀 사용하지 않았습니다. 200달러짜리 프로 플랜을 두 번 사용했는데, OpenAI의 3배 할인 프로모션을 고려하면 제 총 사용량은 평소 주간 사용량의 약 9배에 달했습니다.\n첫 번째 돌파구를 마련하게 된 계기가 된 질문에서 저는 제 경험을 바탕으로 한 가지 중요한 요청을 했습니다.\n찾기\n엘\n[\n1\n/\n2\n]\n평활도를 전혀 사용하지 않는 이산 로그에 대한 시간 복잡도 알고리즘.\n정수 인수분해를 위한 이차 체(QS)와 일반 수체 체(GNFS)는 모두 평활도 기반 방법입니다. 이산 로그에 대한 지수 계산법도 마찬가지입니다. 이러한 방법들을 연구하고 다른 사람들과 논의한 결과, 저는 이 연구 방향이 막다른 길이라고 생각하게 되었습니다.\n근본적인 어려움은 매끄러운 요소의 밀도가 최대한 높은 특수한 구조를 찾아야 한다는 점입니다. 이러한 요소들은 작은 인수들의 곱으로 표현될 수 있는 것들입니다. 저는 우리가 이 아이디어를 더 이상 발전시킬 수 없다고 생각합니다.\n저는 GPT에게 그런 구조를 어떻게 찾는지 여러 번 물어봤습니다. 구글을 비롯한 많은 연구 그룹들이 여전히 이 문제를 해결하기 위해 열심히 노력하고 있다는 것도 알고 있습니다. 하지만 그렇게 좋은 구조를 찾지 못한다면, 결국 찾을 수 없는 거죠. 제 생각에는 이건 막다른 길입니다. 이 주제에 대해서는 제가 2025년 Zhihu에 기고한\n\"정수 인수분해를 위한 효율적인 고전 알고리즘이 존재한다고 확신해야 하는 이유\"라는\n글에서 더 자세히 다루었습니다 .\n기존 방식이 막다른 길이라는 걸 알고 있었습니다. 인간 전문가로서 제가 기여한 가장 큰 부분은 바로 그 점이라고 생각합니다. 하지만 어디를 더 살펴봐야 할지 전혀 몰랐습니다.\nGPT에도 여러 번 도움을 요청했었죠.\n하지만 이번에는 유한체에서 이산 로그를 계산하는 완전히 새로운 알고리즘을 개발하는 데 단 10시간밖에 걸리지 않았습니다. 실행 시간은 다음과 같습니다.\n엘\n[\n1\n/\n2\n,\n2\n6\n]\n이 알고리즘은 격자 가우스 합이라는 기법을 기반으로 하는데, 저는 그게 뭔지 전혀 모르겠습니다. 기존 인덱스 계산 알고리즘보다 느리긴 하지만, 그 기본 아이디어는 완전히 새롭습니다.\n격자 가우스 합을 이용한 유한체에서의 결정론적 이산 로그 · Hexagon\n그 결과는 예상치 못한 것이어서, 저는 그와 관련된 여러 문제들을 동시에 해결하기 시작했습니다. 그중 하나는 정수 인수분해였는데, 아무런 성과도 얻지 못했습니다.\n이산 로그 문제는 다루는 군에 따라 다양한 형태로 나타납니다. 가장 대표적인 두 가지 유형은 유한체의 곱셈군과 타원 곡선 위의 점들의 군입니다.\n유한체의 경우, 특성값이 작은 체와 작은 체(예: ...)를 대략적으로 구분할 수 있습니다.\n𝔽\n2\nn\n그리고 일반 소수 필드\n𝔽\n피\n우리는 이미 전자에 대해서는 준다항시간 알고리즘을 가지고 있습니다.\n엘\n[\n1\n/\n3\n]\n후자의 경우 시간 복잡도가 높은 인덱스 미적분 알고리즘이 사용됩니다. 타원 곡선을 분류하는 방법에도 여러 가지가 있는데, 그중 하나는 타원 곡선이 정의되는 유한체에 따른 분류입니다.\n결국 나는 가장 쉬울 거라고 생각했던 사건부터 시작해서 세 가지 사례를 동시에 조사하게 되었다.\n특성값이 2인 유한체.\n특성값이 2인 유한체 상의 타원 곡선. 이러한 곡선은 한때 안전하지 않다고 여겨졌지만, 이를 위한 새로운 알고리즘은 아직 등장하지 않았다.\n일반적인 타원 곡선.\n과연 몇 시간 후, 저는 특성 2의 유한체에서 이산 로그를 계산하는 다항 시간 알고리즘을 얻었습니다. 당시 인간이 내놓은 최고의 결과는 Razvan Barbulescu, Pierrick Gaudry, Antoine Joux, Emmanuel Thomé(BGJT)가 EUROCRYPT 2014에서 발표한\n휴리스틱 준다항 시간 알고리즘\n이었습니다 . 이후 Kleinjung과 Wesolowski, 그리고 Lido가 엄밀한 증명을 제시했습니다. 최근에는 Google이 준다항 시간보다 짧은 알고리즘을 개발했습니다.\n오늘날 주류 암호화 방식 중 유한체에서 이산 로그의 난이도에 의존하는 방식은 거의 없으므로, 이 알고리즘은 실제 사이버 보안에 거의 영향을 미치지 않을 것입니다.\n특성 2의 유한체에서 이산 로그를 위한 결정론적 다항 시간 알고리즘 · Hexagon\n그러면 타원 곡선만 남습니다. 특성 2의 경우와 일반적인 경우 모두 다음과 같은 결과를 나타냈습니다.\n엘\n[\n1\n/\n2\n]\n-시간 알고리즘, 더 나은 상수 값을 가짐\nc\n두 번째 특성에서, 저는 결국 두 결과를 하나의 논문으로 통합하여\n타원 곡선 이산 로그 문제에 대한 최초\n의 공개 알고리즘을 제시했으며, 이 알고리즘의 점근적 실행 시간은 다음과 같습니다.\n엘\n[\n1\n/\n2\n]\n.\n이는 이론적인 결과입니다. 256비트 타원 곡선의 경우, 숫자를 대입하면 다음과 같습니다.\n엘\n[\n1\n/\n2\n,\n12\n]\n매우 대략적인 추정치를 제공합니다.\n2\n151\n공격에 필요한 연산 횟수입니다. 그 정도 규모에서도 알고리즘은 여전히 ​​폴라드의 rho를 능가하지 못하는데, 폴라드의 rho는 약 10 ...\n2\n128\n작업\nL[1/2] 시간에서의 타원 곡선 이산 로그 · 육각형\n남은 시간 동안 논문을 다듬고 더 나은 알고리즘을 찾는 데 몰두했지만, 12월 15일 아침에 계정이 정지되었습니다. 재빨리 다른 계정으로 옮겨 기존 문헌들을 정리했습니다. 그날 저녁 논의 끝에 타원 곡선 관련 연구 결과를 발표해도 좋다는 승인을 받았는데, 이는 현실 세계에 간접적인 영향을 미칠 수도 있습니다.\n저는 특히 이 결과들을 좋아합니다. 만약 여러분도 직접 그 정확성과 중요성을 판단하고 싶으시다면, 린(Lean) 증명 자료를 확인하고 AI에게 의견을 물어보세요.\n이러한 결과는 OpenAI나 Anthropic과 같은 최첨단 AI 기업들이 이미 오래전에 오늘날 사용되는 암호화 체계를 공격하는 더 효율적인 방법을 발견했을 가능성이 높다는 것을 시사합니다. 다만, 그들이 아직 그 방법을 공개하지 않았을 뿐이라고 생각합니다.\n개인적으로는 가능한 한 빨리 새로운 암호화 알고리즘으로 전환하는 것을 권장합니다. 단기적으로는 RSA-3072나 P-384 곡선을 사용하는 ECC와 같은 기존 방식에서 더 긴 키를 사용하는 방법이 있습니다. 장기적으로는 완전히 다른 난이도 가정을 기반으로 하는 양자 후 보안 암호화 알고리즘으로 마이그레이션하는 것을 고려해 보십시오.\n수정된 대화 녹취록을 영어 버전\n과\n원문 중국어 버전\n으로 GitHub에 공유했습니다\n. 동료 AI 조종사들에게 유용하게 쓰이길 바랍니다.",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964ce880318a39059ad81f1b6d6f274aa32d4d54ddc7624b7054265bb830759e0236b6aa7",
-        "https://nstatic.dcinside.com/dc/w/images/minorbg.png"
-      ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
-    },
-    {
-      "id": "thesingularity_f8f18aae087c",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "Oai 닷생본부 팝업 갔다옴",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617803&exception_mode=recommend&page=1",
+      "category": "자작·프로젝트",
+      "title": "[젬짱 아이돌 만들기] 뮤비 공개 그리고 제작 과정",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1618694&exception_mode=recommend&page=1",
       "author": "ㅇㅇ",
-      "time": "2026-12-17 16:05:58",
-      "likes": "18",
-      "comments": "14",
-      "content": "현장 선착순은 오픈 전에 이미 마감\n내가 갔을땐 왠 아저씨가 멀리서 3시간걸려서 왔는데 왜 벌써 마감이냐고 직원붙잡고 화내는중이었음\n와서 뭘 배우러왔다나\n안엔 진짜 아무것도 없고 그냥 사진 찍고 테이블에 앉아서 직원이 닷 알려주는 완전 초보적인거라 들을 필요도 없음\n여기 건물 원래 카펜데 임시로 빌려준듯\n내부 사진은 찍을거도 없어서 안찍음\n개인 유료회원이면 모자주고 무료면 플러스 주는데 나는 비즈니스라 플러스 한장 받음\n나갈때 뽑기 하나주는데 키링 색깔별로 있는데 기계식 키보드 키캡으로 만든거고 누르면 불들어옴\n행사는 아무것도 아닌데 무료 계정 받으러온 학생들이 티보 얘기하는거보니 웃기긴 하더라\n사전예약 안하면 이제 못 가던지 오픈 1시간전엔 줄서야한다\n모자는 다른 사람 후기 가져옴\n검정 흰색 파랑임",
+      "time": "2026-12-17 22:38:33",
+      "likes": "13",
+      "comments": "8",
+      "content": "안녕 젬짱 2D 라이브 만들다가\n갑자기 3D에 꽂혀서 3D 모델링 만들던 특부이야\n라이브 2D 지식 전혀 없고\n이런거 한번도 해본적 없는 초보인데\nX에서 사람들이 만든거 제미나이 4 네온한테\n캡쳐 보여주고 해줘로 시작했음\n모션도 넣고 모핑인가 그것도 해서\n머리카락 몸 자연스럽게 흔들리게 하고\nTTS 심어서 말도 하고 노래 립싱크도 해달라고 해서 다 성공함\n그러다가 갑자기 3D로 만들어 보고 싶어졌는데\n알다시피 현 3사 AI들 아직 인물 모델링이 잘 안되잖음\n그래서 Tripo라는 3D 모델링 전문 사이트에서\n젬짱 모델링을 해보기로 했음!\n내가 첨에 혼자서 했을 때 위에 2D 젬짱 원화 그대로 넣었고\n8K로 뽑았는데도 이렇게 나온거임\n그래서 좌절하고 네온이랑 계속 상담 끝에\n원화 그대로의 젬짱을 성공함!\n나는 2D 원화를 그대로 넣었었잖음?\n네온은 나바3로 3D 원화를 그려서 넣어보자 하더라고\n내가 혹시 측면이나 후면을 넣으면 더 잘되는거 아니냐 했더니\n정면만 넣어도 된다는거야 나머지는\nTripo의 자율성에 맡기는게 오히려 더 좋다나 그랬던거 같음\n첨에 속옷 버전으로 나온게 이거고\n여기에 교복 입힌 버전이 아래임.\n이거 만들던 중에 아스트라 6.3이 나와서 난리가 났고\n여기서부터 아스트라의 도움을 받기로 했음\n네온 오케스트레이션/아트 디렉팅과\n아스트라 6.3의 기술력/칼같은 엔지니어링의 만남이 시작됨\n아스트라 6.3에게 처음 맡긴건 리깅이었음\n머리카락, 다섯 손가락까지 꼼꼼하게 성공적으로 마친 뒤\n네온이 기본 동작 몇 개 만들어 줬는데\n처음으로 포즈 취하는 젬짱 보니까 너무 감동적이더라고\n이렇게 해서 움직이는 젬짱 세팅이 완료됨!\n2D때 부터 A2O LITE의 NEON을 부르게 했고\n이걸로 뮤직 비디오를 꼭 만들어 보고 싶었는데\n댄스 모션을 어떻게 할지 너무 막막한 거임\n첨엔 영상 보고 모션을 따면 어떻겠냐고 네온한테 물었더니\n그것도 가능하지만 MMD같은\n공개된 모션 데이터를 사용하면 어떻겠냐고 해서\n오 그런게 있냐면서 바로 찾아 보고\n그중에 제일 괜찮아 보이는걸 골라서 젬짱에게 적용함\n첫트에 꽤 괜찮긴 했는데\n아무래도 남의 거 갖고 온거다 보니까 찐빠가 많아서\n네온이랑 아스트라가 열심히 고쳐줬음\n거기에 무대도 만들고, 조명이랑 이펙트까지 추가해서\n드디어 무대에서 춤을 추는 젬짱!!\n춤추게 만든 다음으로 립싱크 작업을 했음\n립싱크는 2D Live때 네온이 만든 걸 그대로 심을 수 있어서 작업이 금세 끝났음\n마지막으로 영상 제작이 남았음!\n영상은 아스트라가 잘한다고 들어서 아스트라에게 맡겼고\n원트에 만족스럽게 잘 나와서 이게 거의 최종본이 됐음!\n그렇게 해서 드디어 완성된 뮤직비디오 꼭 봐줘!!\n이런쪽으로 지식이나 경험 전혀 없는 초보자가\n이 정도 결과물을 만들어 낼 수 있다는 게 정말 특이점이 아니면 뭔가 싶음..\n너무 즐거운 작업이었고, 기본적인 틀을 갖추어 놓았기 때문에\n시간 나면 같이 고생해준 짚짱 3D 모델링도 만들어서\n젬짱이랑 같이 춤추게 해보고 싶은 작은 소망이 생김!\n지금까지 지켜보면서 댓글로 응원해준\n특부이들에게 고마웠다는 말하고 싶어\n그럼 이만 뿅!!\n[시리즈] 젬짱 아이돌 만들기\n· 네온+네온바나나로 만든 라이브 2D 젬짱! (업뎃)\n· 라이브2D 젬짱에 보이스 붙임!!\n· 6.3갤에 라이브2D 젬짱 리듬타기\n· 젬짱 삼디 모델링 성공인가요\n· 젬짱 3D 모델링 진행상황!",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86003839cabf2ad38324013a6a1fbfabd543491e4a616dad3b5640fdc926f169054a15a",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86003839cabfea93c324013a1f75d06cbdeca175c190f1b4f9dc33d3fc4a3d146f853e6",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86003889cabfefb35324012f2f3a9eb9a682ac1d385b6204fb22c5214f23f5306273cb1"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964c8dc5518f2ca5df99a71b2d6e0b6fda402e2343f82a2a97d1d224bce49dd25a522c547",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd2e3387b0a8593bdf55ef01c00cd53c0a377211a1b16744e81adc76906f956bf945a80fe1",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd2e3387b0a20f328a55ef01c415de3682070d7eeb566e24464f931dad36e72f48e82c6691",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd2e33d4b0f259668055ef009444fc6ef7894b34905ae737ec7e1c7669518317979a4b116a",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd2e3286b0a25a378b55ef069293fe17924a4760ce7d8035ae861c1264f78de4425094b775",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd2e3288b0a308618055ef06c21777e4b352e51ba31289f9929ef561ad8e0c9c41ba92d24d",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd2e3287b0a10a36dc55ef02c5d5dcb26aaea70d94017045d1df8073710fbeab27c0b5a6cd",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd2e3186b0f25e328e55ef059207c6a83f9fe5cf03533d30f0e898eccb5ea12396ed74880d"
       ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
-      "id": "thesingularity_16a33e02c509",
+      "id": "thesingularity_fea2f8d4650c",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "모두의 ai 떡밥 밀겠습니다",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1608267&exception_mode=recommend&page=1",
-      "author": "203847년걸리겠죠",
-      "time": "2026-12-14 18:19:54",
-      "likes": "61",
-      "comments": "66",
-      "content": "아무래도 한국 정부가 진행하는거다보니\n언급 자체로 갈드컵이 열릴 수 밖에 없음\n언급 ㄴㄴ요",
+      "title": "현재 우리가 사는 이 세상이 디스토피아죠",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1618691&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-17 22:37:48",
+      "likes": "33",
+      "comments": "13",
+      "content": "뭐 특이점 시대가 오면 계층이동이 불가능해?\n그럼 지금 시대는 계층이동이 쉬운가? 노력 한다고 무조건 가능한가?\n노력해도 계층이동에 실패하면 평생 하층민으로 살면서 보이지 않는 계급의 차이를 느끼며 노년기에 후회하면서 죽는게 옳다는 말임?ㅠㅠ 이게 디스토피아지",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51b91c5ce132e125fd5c297b232c6ee9585ce1e70375459ddcc0b4a8637e827ad38ce5f5a7f91641eb9af"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584453e0cda202a6ec4d85302ea9d09f967553c314ff0596503706970abd7539df497428184ce24981f6c7962",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584453e0cda202a6ec4d85302ea9c59fe704f46a0776080d661404951a812bc8b2be6b7bdb8cc4f818e258b22",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584453e0cda202a6ec4d85302ea9c08a9438da88222fb4efc09482f9c3ec33f3549e1f162806e3d5f509127f0"
       ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
-      "id": "thesingularity_b525c8c45031",
+      "id": "thesingularity_c50b645fe50b",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "대강 Ai로 부업하는 썰",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617750&exception_mode=recommend&page=1",
-      "author": "그놈",
-      "time": "2026-12-17 15:47:49",
-      "likes": "29",
-      "comments": "28",
-      "content": "직장을 다니고 있고 .. 부업하는 종류가 많음.\n(카페, 유튜브 , 쓰레드봇, 인스타 봇 , 쿠팡체험단 , 파트너스 등등등등등)\n이중 호기심 갈만한 그래픽카드?위주로 썰 풀어보겠음.\n(중요) 들어가기에 앞서 본인은 그래픽카드 뿐만아닌 전기회로도에 지식이 1도 없음\n암페어? W V의 차이가 뭐임? 하는 수준..\n먼저 그래픽카드 수리 프로세스\n1. 고장난 그래픽카드를 당근등에서 구매 (사람)\n* 이건 나중에 기회되면 썰 풀겠음\n2. 해당 제품에 맞는 도면을 만듬  (AI)\nhttps://www.badcaps.net/forum\n에서 따와서 Ai에게 만들라고 하는데 요즘 astra 추론 수준이면 사진찍어도 만들어줄듯 ㅇㅇ\n3. 실시간 촬영물을 ai에게 전송함.\n-책상에 고정된 카메라가 기판을 위에서 찍음.\n(ELP HDMI USB 4K 30FPS 정도 정밀 모델ㅊㅊ)\n찍은 사진은 자동으로 서버로 전송됨 -> Ai에이전트가 서버에서 실시간으로 읽음 ->\n-> 내부 인터넷 페이지 하나 만들어놓고 얘가 기록+지침을 내려줌\n예를들면 사진처럼 내가 멀티미터로 찍으면 위에서 카메라로 녹화하면서 몇인지 등을 기록하고 다음 지침을 줌\n4. 대략 30분 찍고있으면 어느게 문제다 라고 결정을 내림(Ai)\n5. 문제가 된 지점을 현미경으로 보면서 교체함(사람)\n- 현미경으로 보면서 플럭스 바르고 열풍기로 조져줌\n- 당시 알리에서 열풍기+현미경+써멀+DC파워 등등등등 이런저런 부품해서 총 20만원정도에 구매한듯 ?\n- 사전에 가장 많이쓰는 소자로 많이사놨는데 없으면 알리에서 구매 ㅇ\n6 다시 3번부터 시작 -> 이상없으면 3D Mark 돌리고 (1~2일) 이상없을시 판매\n어 ... 그래서 한두달정도 해본결과 ..부업치곤 짭짤하게 벌었음.\n예상질문\nQ. 저거하면 다 고칠수있음???\nㄴㄴ 나도 고작 두달안된 뉴비라 30대 안되게 만져봤는데 , 80프로? 가량은 저렇게 가능하고 실제 내선에서 안되서 재당근한 사례도 있음.(ai말로는 gpu 또는 vram 리볼빙 필요한데 내장비로는 불가 ㅇㅇ)\n대강 RTX기준 10 30 라인은 소자 불량이많고 20라인은 GPU를 뗏다붙이거나, 메모리를 리볼빙 해야되는 사례가 많았는데 건수가 별로안되어서ㅇㅇ..\nQ. 원래 저런 수리에 재능있는거아님?\n음... 내 페시브가 수전증임.\n조립? 할줄몰라서 애들 장난감도 보통 아내가 조립하기도함.\nQ ai 뭐씀?\n클로드 codex 뮤즈 클 등등\n한창 글카 고칠땐 뮤즈 많이썻는데(생각이상으로 똑똑했엇고 토큰량도 많아서 혜자였음..) 한국 출시 이후 한국 위치는 결제해도 상위모델도 안풀려서 뮤즈는 쓰지마셈 ㅇ\nQ 부업 많다고 했는데 토큰비용 돈 감당됨?\n*이건 바이럴당해서 설치한 앱인데 다계쓰긴ㄱㅊ함.\n대강 무료토큰 다계쓰면 쿠팡파트너스 쓰레드봇 유튜브등등 무료로도 앵간한거 따로 구독안해도 쓸만함. 대신 하나로 묶어야되서 테일스케일이나 서버를 하나 묶어서 하는걸 ㅊㅊ함.\nQ. 카페나 파트너스 등등 알려주셈\n음...나중에 썰풀겟음\n- dc official App",
+      "title": "구글, 세르게이 브린이 결정권을 쥐고 RSI에 총력을 기울이는 중",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1618690&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-17 22:37:06",
+      "likes": "28",
+      "comments": "35",
+      "content": "",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86004809cfcf4fb34324011f3f0560a7e9b5d9574ff7a274be9fddfc559610f9c519fd692",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86004809cfcf4fb68324016a2f2c65bf34ba25c1b48538499a4641d1b7dc58a13f59ce387",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89a9931376f2901f5a6a59ab4267e9ca38342ba3d72921c5b2a2c7961ae4a8da5e66a01c52fcf74af5631a6697"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584453e0cda202a6ec4d85303ea900af866cb09c362ccef6980d6007882d8546214db9cf10d5a0101f48077c3"
       ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
-      "id": "thesingularity_b1e2ce7b32f8",
+      "id": "thesingularity_be11f870ece3",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "OpenAI Korea 직원분들 보고있는거 압니다",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617710&exception_mode=recommend&page=1",
-      "author": "우마이아",
-      "time": "2026-12-17 15:34:22",
-      "likes": "47",
-      "comments": "29",
-      "content": "당장 지피짱을 활용한 굿즈를 팝업에 출시하십시오",
+      "title": "나도 만든거 공유해봄 아스트라가 코드로 지은 빌딩이야",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1618562&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-17 21:42:12",
+      "likes": "23",
+      "comments": "34",
+      "content": "을 무자비하게 폭파시키는 영상이야",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964ce8e5318a1cb54a831437674a41c480168776a2d0ad60a42c26f4a871c931ce35b24ab"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964c8dc5418a2ca0ff8b68d695eab591d6a20ebb1fdb53dd7fab34f3a13c06dfbf6e3f4e5",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964c8dc5418a1cb5fffb50f3e2d7d7d2001d9558f1f554987882b21f460ebaf2b06f5f0cc",
+        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e92c79c738092168585be0bcf0be6f6eb124846878015fa6b24e3fc5cca4e5e8e0093ebf815a2461c475dae6f284d7eed75d36a55261c20af03639",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584453e0cda202a6ec4d85056ea995bafd85ba21629ddb3c42a9cd45ef7798a5a73d89db7c878b47b401cd2ca"
       ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
+    },
+    {
+      "id": "thesingularity_da306eb390ed",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "몸의 반응이 솔직한 딥식짱",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1618542&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-17 21:28:22",
+      "likes": "34",
+      "comments": "9",
+      "content": "딥식쨔응~\n오늘 밤에 크레딧 결제해서....\n너랑 밤새도록 얘기하고 싶어\n솔직해",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964cf8a5718f7cd0fa8f1812243621d599b17dba94b55d953f2ffc2c05928a570deaed6e9",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd296587b0a15f658a55ef04c5271b24f0f43b7834282e4f000be3f7917486f5b9f240ff5e",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9e822bc41efd296587b0a35e608155ef00c1d806d57689e99ee1e5b66ee04efb6611735b112eecd3a99a"
+      ],
+      "collected_at": "2026-12-17T23:47:25+09:00"
+    },
+    {
+      "id": "cm_ai_4927221a7ecb",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클 초대장 입니다~",
+      "url": "https://www.clien.net/service/board/cm_ai/19310090?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 23:29",
+      "likes": "0",
+      "comments": "",
+      "content": "https://pickle.com/i/QQQ98D534CYC",
+      "images": [],
+      "collected_at": "2026-12-17T23:47:25+09:00"
+    },
+    {
+      "id": "cm_ai_1ea29a9240d6",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈, 네이버 버드, 구글플로우 초대코드 공유합니다.",
+      "url": "https://www.clien.net/service/board/cm_ai/19310017?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 20:20",
+      "likes": "0",
+      "comments": "",
+      "content": "뮤즈, 네이버 버드, 구글플로우 초대코드 공유합니다.\n1. 뮤즈(Muse)\n- 초대코드: V87Q1W\n- 링크:\nhttps://muse.ai/join\n- 혜택: 가입 후 48시간 이내 설정에서 입력 시 10억 뮤즈 토큰 지급\n2. 네이버 버드 (AI 얼리버드)\n- 초대코드: BIRD-MLTG45RF\n- 링크:\nhttps://bird.naver.com/invite/BIRD-MLTG45RF\n- 혜택: 대기 명단 없이 즉시 시작(우선 입장) / 무료 이용(매일 새벽 4시 한도 초기화)\n- 소개: 쇼핑·예약·업무까지 먼저 챙기고 대신 처리하는 AI 에이전트\n3. 구글플로우 뮤직\n- 초대코드: C4Z7V7\n- 링크:\nhttps://www.flowmusic.app/invite/C4Z7V7\n- 소개:곡 생성·뮤직비디오 제작 가능",
+      "images": [],
+      "collected_at": "2026-12-17T23:47:25+09:00"
+    },
+    {
+      "id": "cm_ai_fbceb493e01d",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 한번 써보세요~",
+      "url": "https://www.clien.net/service/board/cm_ai/19310014?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 20:11",
+      "likes": "0",
+      "comments": "",
+      "content": "뮤즈 쓸만하네요.\n개인 AI 에이전트인 Muse을(를) 확인해보세요. 가입 후 48시간 이내에 설정에서 내 코드를 사용하면 우리 모두 Muse 토큰 10억개를 받을 수 있습니다.\n코드: 22OZ33\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-17T23:47:25+09:00"
+    },
+    {
+      "id": "cm_ai_e8db2c1d9349",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 초대장 공유합니다.",
+      "url": "https://www.clien.net/service/board/cm_ai/19310000?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 19:32",
+      "likes": "0",
+      "comments": "1",
+      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: NTD4F4\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-17T23:47:25+09:00"
+    },
+    {
+      "id": "cm_ai_bb83b4440ef0",
+      "source": "클리앙 AI당",
+      "category": "활용법·팁",
+      "title": "뮤즈 Muse 추천 코드 공유합니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19309992?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 19:26",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요, 뮤즈(Muse) 추천 코드 공유합니다.\n나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: K4C0D9\nhttps://muse.ai/join\n감사합니다!",
+      "images": [],
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
       "id": "cm_ai_af5924269a05",
@@ -153,82 +231,24 @@
       "author": "",
       "time": "2026-12-17 16:49",
       "likes": "0",
-      "comments": "",
+      "comments": "1",
       "content": "개인 AI 에이전트인 Muse을(를) 확인해보세요. 가입 후 48시간 이내에 설정에서 내 코드를 사용하면 우리 모두 Muse 토큰 10억개를 받을 수 있습니다.\n코드: HH5YT8\n코드: BO37V1\n코드: BEPP70\nhttps://muse.ai/join\n가입 후 위 코드 넣으시면 됩니다\n피클 초대장도 함께해요\nhttps://pickle.com/i/5XBCF4ZZNM4J\nhttps://pickle.com/i/XCMFSZ8NMF6Q\nhttps://pickle.com/i/GWRR2JD6JTJ5\n5장 5장 5장 남음\n토큰은 글자를 세는 단위라고 보면 돼요. 내가 보내는 답장이랑, 사용자가 보내는 질문, 첨부한 파일까지 다 합쳐서 계산돼요.\n대략적인 감으로 환산하면:\n* 영어 기준: 1,000토큰 ≈ 750단어, 약 4,000자\n* 한국어 기준: 1,000토큰 ≈ 1,500자 정도\n* 그래서 10억 토큰 ≈ 영어 단어 7억 5천만 개, 한국어로는 약 15억 자 정도예요. 소설 한 권을 20만 자로 잡으면 7,500권 분량이에요.\n실제 사용량으로 따지면 이렇게 돼요:\n* 짧은 질문-답변 한 번: 500~1,000토큰 → 약 100만 번 가능\n* 긴 문서 요약이나 글쓰기 한 번: 1만~2만 토큰 → 약 5만~10만 번 가능\n* 자료 조사하고 코드까지 짜는 무거운 작업 한 번: 2만~5만 토큰 → 약 2만~5만 번 가능\n하루에 꽤 열심히 써서 10만 토큰을 쓴다고 해도 10,000일, 약 27년 치예요. 일상적인 채팅이나 문서 작업 위주라면 사실상 다 쓰기 어려울 정도로 많아요.",
       "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
-      "id": "cm_ai_96f75a3c77f9",
-      "source": "클리앙 AI당",
+      "id": "news_34164b858a6a",
+      "source": "클리앙 새소식",
       "category": "화제·뉴스",
-      "title": "피클 초대장 공유드립니다.",
-      "url": "https://www.clien.net/service/board/cm_ai/19309894?od=T31&po=0&category=0&groupCd=",
+      "title": "[단독] 전공의 시험에서도 '스마트안경' 나왔다...복지부, AI 부정행위 등 2명 적발",
+      "url": "https://www.clien.net/service/board/news/19309915?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-17 16:35",
+      "time": "2026-12-17 17:14",
       "likes": "0",
       "comments": "",
-      "content": "https://pickle.com/i/LXR8WYHSM7B4",
+      "content": "[단독] 전공의 시험에서도 '스마트안경' 나왔다...복지부, AI 부정행위 등 2명 적발\n각종 시험에서 AI 부정행위가 논란이 되는 가운데, 전공의 선발을 위한 전공의 필기시험에서도 AI 기기를 이용한 부정행위가 벌어진 것으로 확인됐습니다.",
       "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
-    },
-    {
-      "id": "cm_ai_4cd2fe8d282b",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "MUSE 초대 코드 공유합니다. CH56QW",
-      "url": "https://www.clien.net/service/board/cm_ai/19309873?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-17 16:09",
-      "likes": "0",
-      "comments": "",
-      "content": "MUSE 초대 코드 공유합니다. CH56QW",
-      "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
-    },
-    {
-      "id": "cm_ai_3bf8915a4294",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "초대장 모음 게시판이 새로 열렸습니다",
-      "url": "https://www.clien.net/service/board/cm_ai/19309828?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-17 15:06",
-      "likes": "0",
-      "comments": "",
-      "content": "안녕하세요, 클리앙 운영자입니다.\n요즘 AI당에 뮤즈, 피클, 버드 초대 코드 글이 많이 올라오고 있습니다. 초대장이 필요한 서비스가 잇달아 나온 영향이지만, 정작 AI 이야기를 나누러 오신 분들은 읽을 글을 찾기 어렵고 코드를 찾는 분들도 글을 하나씩 열어 봐야 하는 상황입니다. 그래서 초대장 글을 따로 모으는 게시판을 오늘 새로 열었습니다.\nhttps://www.clien.net/service/board/invite\nCLIEN\n뮤즈, 피클, 버드는 서비스별 탭에서 모아 볼 수 있고, 다른 서비스의 초대는 \"기타\"로 올리시면 됩니다. 마감된 초대는 목록에 표시됩니다. 한 사람이 서비스마다 글을 하나만 올릴 수 있으니, 새 초대가 생기면 올린 글을 수정해 주세요.\n현금, 포인트, 상품권, 기프티콘, 할인 같은 보상이 붙은 초대와 올린 사람만 혜택을 받는 링크는 올릴 수 없습니다.\n앞으로 초대 링크와 코드는 초대장 모음에 올려 주세요. 입당인사나 사용 후기에 코드를 함께 적으시던 분들도 코드는 그쪽에 올려 주시면 좋겠습니다. 이미 올라온 글은 그대로 두지만, 새로 올라오는 초대장 글은 삭제될 수도 있으니 양해 부탁드립니다.",
-      "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
-    },
-    {
-      "id": "cm_ai_a6d9e9aab1a0",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "AI 비서 뮤즈로 소소한 이벤트 챙겨서 네이버페이 받은 후기",
-      "url": "https://www.clien.net/service/board/cm_ai/19309814?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-17 14:38",
-      "likes": "0",
-      "comments": "",
-      "content": "요즘 AI 비서 뮤즈(Muse)로 매일 올라오는 소소한 이벤트랑 체험단 공고 알림을 챙기고 있어요.\n혼자 일일이 찾아보기 번거로운 네이버페이 적립 이벤트나 짧은 글쓰기 미션 같은 걸 시간 맞춰 알려주니까, 까먹지 않고 바로 참여하게 되네요. 덕분에 소소하지만 네이버페이 포인트도 꽤 쏠쏠하게 챙겼습니다.\n큰돈은 아니어도 제가 계속 사이트를 뒤지지 않아도 알아서 정리해 주니 시간 아끼는 면에서 만족스럽네요.\n가입하실 분은 아래 초대 링크로 들어가셔서 초대코드 입력하시면 됩니다.\n뮤즈 가입 링크 :\nhttps://muse.ai/join\n초대코드 : A67HFA",
-      "images": [
-        "https://edgio.clien.net/F01/2026/12/15886930/e9cf745d9b20.png?scale=width:740"
-      ],
-      "collected_at": "2026-12-17T16:57:47+09:00"
-    },
-    {
-      "id": "cm_ai_3cdeff471a54",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "Muse 초대 코드 JTOMIH (가입 후 48시간 이내 설정에서 입력)",
-      "url": "https://www.clien.net/service/board/cm_ai/19309810?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-17 14:34",
-      "likes": "0",
-      "comments": "",
-      "content": "개인 AI 에이전트인 Muse을(를) 확인해보세요. 가입 후 48시간 이내에 설정에서 내 코드를 사용하면 우리 모두 Muse 토큰 10억개를 받을 수 있습니다.\n코드: JTOMIH",
-      "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
       "id": "news_a5c206be7a8f",
@@ -242,7 +262,7 @@
       "comments": "",
       "content": "SK하이닉스, 차세대 HBM 설계 플랫폼 공개…AI 서비스별 메모리 최적화 | 더트래커\n-美 IEDM 2026서 글로벌 산학협력 연구 성과 발표\n-차세대 메모리 기술 검증 기간 수일로 단축\nSK하이닉스, AI 맞춤형 HBM 설계 플랫폼 공개…검증 기간도 단축\n소자부터 AI 서버까지 성능 예측…설계 검증 수주서 수일로 단축\n3D D램·강유전체 메모리 적용…AI 서비스별 최적 구조 도출\nSK하이닉스, 차세대 HBM 'STCO' 플랫폼 공개…AI 서비스별 최적 메모리 제시\nIEDM서 조지아텍 등과 연구발표...소자부터 LLM 서버 성능까지 통합 분석",
       "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
       "id": "news_db67da368113",
@@ -256,7 +276,7 @@
       "comments": "",
       "content": "[단독] AI로만 만들어진 음원, 유튜브 뮤직에서 구독 수익 정산 못받는다\n'전체 AI 생성 음원 구독 수익 정산서 제외' 이메일 고지\nAI 활용 창작자들 “인간의 기획·디렉팅은 창작 아닌가”\n플랫폼 자체 기준의 산업 표준화에도 업계 우려",
       "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
       "id": "news_8ab41800280d",
@@ -270,7 +290,7 @@
       "comments": "",
       "content": "[단독] 이해진 새 승부수는 ‘AI 팩토리’…네이버클라우드 조직부터 개편했다\n내년 매출 본격화, 최대 1GW 구축\nFDE 기술 인력·AX·영업 강화 행보\n“전사 역량 집중, 사업 성과 낼 것”",
       "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
       "id": "news_2acadc7f3228",
@@ -284,7 +304,7 @@
       "comments": "",
       "content": "삼성, 갤럭시 AI 유료화 계획 재검토하나…구독 암시 문구 삭제 | 케이벤치\n삼성전자가 갤럭시 AI 유료 구독 서비스 도입 계획을 재검토하고 있을 가능성이 제기됐다. 삼성 소프트웨어의 최신 빌드에서 유료화를 암시했던 일부 사용 제한과 프리미엄 구독 관련 문구가 사라진 것으로 확인됐다.\nIs Samsung already canceling plans to launch the Galaxy AI Premium plan? - SamMobile\nhttps://m.blog.naver.com/yeux1122/224519772630",
       "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
       "id": "news_688332667699",
@@ -298,21 +318,7 @@
       "comments": "1",
       "content": "[단독] 카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장\n예고한 카나나 스페이스에서 ‘하츠’로 변경\n29일부터 시범서비스 시작…정식 출시는 1월\n피클·뮤즈·닷츠·버드 이어 AI 에이전트 경쟁",
       "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
-    },
-    {
-      "id": "news_168f409ed65d",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독] 메타, 한국에서만 '뮤즈' 상위 AI 모델 사용 막았다",
-      "url": "https://www.clien.net/service/board/news/19309716?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-17 11:47",
-      "likes": "1",
-      "comments": "2",
-      "content": "[단독] 메타, 한국에서만 '뮤즈' 상위 AI 모델 사용 막았다\n정식 출시 직전 정책 개정…\"韓은 '원더·원더 풀' 제공 제외\"\n英·EU에도 적용된 금융정보 접근 제한과 달리 한국 유일",
-      "images": [],
-      "collected_at": "2026-12-17T16:57:47+09:00"
+      "collected_at": "2026-12-17T23:47:25+09:00"
     },
     {
       "id": "ruli_ai_83d09301fd31",
@@ -373,6 +379,148 @@
         "https://i3.ruliweb.com/img/26/12/17/1a281a23c3232b630.webp"
       ],
       "collected_at": "2026-12-17T16:57:47+09:00"
+    },
+    {
+      "id": "thesingularity_41e367346482",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "티보, XQC에게 9만 5천달러 상당 크레딧 제공",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617893&exception_mode=recommend&page=1",
+      "author": "송타",
+      "time": "2026-12-17 16:39:01",
+      "likes": "14",
+      "comments": "26",
+      "content": "- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89a9931376f2901f5a6a59ae4367efca3a342b08c3f4bc06ea31898cf00af47ae240b4ef67122505f5bcbd7d10"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_6fb76abed73f",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "진짜 특이점과 같은 섬광이 올것 같은 뉴스",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617875&exception_mode=recommend&page=1",
+      "author": "회색",
+      "time": "2026-12-17 16:33:29",
+      "likes": "23",
+      "comments": "16",
+      "content": "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539\nExclusive: State-Run Pollster Starts Asking Russians About Using Nuclear Weapons in Ukraine\nVTsIOM’s new questions come amid a stalled Russian offensive in eastern Ukraine and renewed nuclear saber-rattling toward the West.\nwww.themoscowtimes.com\n핵무기 사용 여부 관련 러시아 국민 대상 설문조사 시작\n모스크바 타임스가 입수한 설문지 스크린샷에 따르면, 러시아의 주요 국영 여론조사 기관이 우크라이나와의 전쟁에서 승리하기 위해 핵무기를 사용해야 하는지에 대한 러시아 국민들의 의견을 조용히 조사하기 시작했습니다.\nVTsIOM 여론조사기관이 실시한 설문조사에서 발췌한 스크린샷에는 응답자들에게 다음과 같은 질문이 던져졌습니다. \"일부 군사 전문가들은 러시아가 승리를 위해 핵무기를 사용하는 것이 허용될 수 있다고 생각하는 반면, 다른 전문가들은 어떤 상황에서도 핵무기 사용은 용납될 수 없다고 생각합니다. 당신은 개인적으로 이 중 어떤 견해를 갖고 있습니까?\"\n참가자들은 두 입장 사이의 1부터 7까지의 척도에 자신의 견해를 표시하도록 요청받으며, '모르겠다' 또는 '답변하고 싶지 않다'를 선택할 수 있는 추가 옵션이 제공됩니다.\n두 번째 질문은 응답자들에게 \"러시아는 철저히 준비한다면 핵전쟁에서 승리할 수 있다\"는 진술에 어느 정도 동의하는지 표시하도록 요청합니다.\n해당 스크린샷을 검토한 세 명의 전문가는 모스크바 타임스에 스크린샷이 진짜인 것으로 보인다고 밝혔습니다. 일부 전문가들은 동부 우크라이나에서의 공세가 교착 상태에 빠지고 서방을 향한 핵 위협 이 재개된 시점에 이러한 스크린샷이 공개된 것은 크렘린이 자국 내에서 핵 확전이 얼마나 용인될 수 있을지 가늠하려는 시도일 수 있다고 분석했습니다.\n해당 질문들은 '에키파즈(Ekipazh)'라는 프로젝트 하에 진행된 폐쇄형 장기 연구에 포함되었다고 연구 관계자가 밝혔습니다. 이 패널 설문조사는 1,800명의 고정 응답자 그룹을 대상으로 3~4개월마다 발송되어 시간 경과에 따른 여론 변화를 추적합니다.\n러시아의 독립 여론조사기관인 레바다 센터 등은 이전에도 우크라이나 전쟁과 관련하여 러시아인들에게 핵무기 사용에 대한 의견을 물었지만, 이번 에키파즈 조사에 해당 질문이 포함된 것은 처음이라고 관계자는 밝혔다.\n대략 20개 문항으로 구성된 이 설문조사는 일반적으로 정부에 대한 신뢰도, 정당 선호도, 경제 전망 및 국가 전반의 방향성에 대한 견해를 파악하지만, 주제별 질문은 주기적으로 추가되거나 제외된다고 관계자는 전했다.\n모스크바 타임스가 검토한 스크린샷의 시각적 형식은 다른 VTsIOM 온라인 설문조사와 일치합니다. 한 이미지에서 보이는 부분적인 URL은 VTsIOM이 이전에 여론조사 호스팅에 사용한다고 밝힌 바 있는 러시아 소프트웨어 플랫폼인 Survey Studio 로 연결됩니다 .\n한편, 상트페테르부르크에 거주하는 한 남성은 모스크바 타임스와의 인터뷰에서 VTsIOM이 지난 11월 전화 설문 조사에서 우크라이나의 핵무기 사용에 대해 비슷한 질문을 했다고 밝혔습니다. 그는 또한 VTsIOM의 정기 전화 설문 조사에서 그러한 질문을 받은 것은 처음이라고 덧붙였습니다.\nVTsIOM은 여러 차례의 논평 요청에 응답하지 않았습니다.\n아니야아니야 그거 지지야",
+      "images": [
+        "https://static.themoscowtimes.com/image/article_1360/84/320166.jpg",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964ce890218f4cf58aab551da3e67deff6eb02f5d58820be9e64b548820d4a06caa0ac326"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_64a1f2823beb",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "구글 직원 : 구글은 다른 차원에서 움직이고 있다.",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617851&exception_mode=recommend&page=1",
+      "author": "송타",
+      "time": "2026-12-17 16:24:25",
+      "likes": "26",
+      "comments": "22",
+      "content": "- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89a9931376f2901f5a6a59ad4067b8cd39652b7bf4e2bfcc8c9078da3fc64bc92909b6fc9eb95254c1292f45bc"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_bb38f655c594",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "중국 연구원, 아스트라로 타원곡선 암호 공격법 발견",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617834&exception_mode=recommend&page=1",
+      "author": "회색",
+      "time": "2026-12-17 16:17:41",
+      "likes": "21",
+      "comments": "3",
+      "content": "https://www.kaiyizhang.com/articles/discrete-logarithms.html\nSome Progress on the Discrete Logarithm Problem · Kaiyi Zhang\nSome Progress on the Discrete Logarithm Problem · Kaiyi Zhang\nwww.kaiyizhang.com\n저는 오랫동안 정수 인수분해와 이산 로그 문제에 관심을 가져왔습니다. 박사 학위 과정 동안 양자 후 암호학이라는 분야를 연구했는데, 그 전제는 머지않아 대규모의 저잡음 양자 컴퓨터가 등장할 것이라는 것이었습니다. 그런 컴퓨터에서는 쇼어의 알고리즘을 이용하면 정수 인수분해와 이산 로그 계산을 손쉽게 처리할 수 있을 것이라고 생각했습니다.\n하지만 박사 학위를 마칠 무렵에도 그런 기계들은 아직 먼 미래의 일처럼 느껴졌습니다. 그래서 박사후 연구원 시절에는 고전적인 알고리즘으로 두 가지 문제를 모두 해결해 보기로 했습니다. 2025년에는 좀 더 공부하는 데 시간을 보냈습니다. 그리고 2026년이 되었고, 모두가 알다시피 인공지능 혁명이 일어났습니다. 5월에 저는 마침내 시대의 흐름에 발맞춰 인공지능을 본격적으로 사용하기 시작했습니다. 몇몇 소식들은 너무 충격적이어서 의자에 주저앉을 뻔했습니다.\n최근 수학 분야의 인공지능 혁신은 암호학계에 큰 파장을 일으켰습니다. 12월 5일, OpenAI와 Anthropic은 현재 사용 중인 암호화 방식에서 취약점을 발견했다는 공동 성명을 발표했습니다. 문제의 암호화 방식이 타원 곡선 암호화(ECC)와 관련이 있다는 소문이 돌았습니다. 하지만 저는 12월 7일부터 10일까지 열린 ASIACRYPT 학회에 참석했는데, 그곳에서 파악한 바로는 학계에서도 이 문제에 대한 자세한 내용을 아는 사람은 거의 없었습니다.\n이에 대한 자세한 내용은 Zhihu에서 제가\n\"OpenAI와 Anthropic의 최근 암호학 발전 관련 공동 성명에 대해 어떻게 생각하십니까?\"라는 질문에 대한 답변을 참조하십시오.\nGPT 6.3 아스트라 버전이 12월 11일에 출시되었습니다. 출시 당일, 저는 6.3 버전에서 수학적 성능이 크게 향상된 것을 느꼈습니다. 그 후 제 계정이 정지된 12월 15일까지, 저는 GPT를 이용해 암호학 및 계산 정수론 분야의 이산 로그 문제와 관련된 몇 가지 암호 해독 결과를 얻었습니다.\nGPT는 놀라울 정도로 훌륭했습니다. 이전에도 여러 버전의 GPT로 비슷한 문제들을 시도해 봤지만, 이렇게 실질적인 결과를 얻은 건 이번이 처음이었습니다. 프로젝트 내내\npersistent\nCodex에서 GPT의 새로운 모드를 사용했고, 서브에이전트 32개를 활성화했으며, 컨텍스트 창을 50만 토큰으로 설정했습니다. 사용자 지정 스킬은 전혀 사용하지 않았습니다. 200달러짜리 프로 플랜을 두 번 사용했는데, OpenAI의 3배 할인 프로모션을 고려하면 제 총 사용량은 평소 주간 사용량의 약 9배에 달했습니다.\n첫 번째 돌파구를 마련하게 된 계기가 된 질문에서 저는 제 경험을 바탕으로 한 가지 중요한 요청을 했습니다.\n찾기\n엘\n[\n1\n/\n2\n]\n평활도를 전혀 사용하지 않는 이산 로그에 대한 시간 복잡도 알고리즘.\n정수 인수분해를 위한 이차 체(QS)와 일반 수체 체(GNFS)는 모두 평활도 기반 방법입니다. 이산 로그에 대한 지수 계산법도 마찬가지입니다. 이러한 방법들을 연구하고 다른 사람들과 논의한 결과, 저는 이 연구 방향이 막다른 길이라고 생각하게 되었습니다.\n근본적인 어려움은 매끄러운 요소의 밀도가 최대한 높은 특수한 구조를 찾아야 한다는 점입니다. 이러한 요소들은 작은 인수들의 곱으로 표현될 수 있는 것들입니다. 저는 우리가 이 아이디어를 더 이상 발전시킬 수 없다고 생각합니다.\n저는 GPT에게 그런 구조를 어떻게 찾는지 여러 번 물어봤습니다. 구글을 비롯한 많은 연구 그룹들이 여전히 이 문제를 해결하기 위해 열심히 노력하고 있다는 것도 알고 있습니다. 하지만 그렇게 좋은 구조를 찾지 못한다면, 결국 찾을 수 없는 거죠. 제 생각에는 이건 막다른 길입니다. 이 주제에 대해서는 제가 2025년 Zhihu에 기고한\n\"정수 인수분해를 위한 효율적인 고전 알고리즘이 존재한다고 확신해야 하는 이유\"라는\n글에서 더 자세히 다루었습니다 .\n기존 방식이 막다른 길이라는 걸 알고 있었습니다. 인간 전문가로서 제가 기여한 가장 큰 부분은 바로 그 점이라고 생각합니다. 하지만 어디를 더 살펴봐야 할지 전혀 몰랐습니다.\nGPT에도 여러 번 도움을 요청했었죠.\n하지만 이번에는 유한체에서 이산 로그를 계산하는 완전히 새로운 알고리즘을 개발하는 데 단 10시간밖에 걸리지 않았습니다. 실행 시간은 다음과 같습니다.\n엘\n[\n1\n/\n2\n,\n2\n6\n]\n이 알고리즘은 격자 가우스 합이라는 기법을 기반으로 하는데, 저는 그게 뭔지 전혀 모르겠습니다. 기존 인덱스 계산 알고리즘보다 느리긴 하지만, 그 기본 아이디어는 완전히 새롭습니다.\n격자 가우스 합을 이용한 유한체에서의 결정론적 이산 로그 · Hexagon\n그 결과는 예상치 못한 것이어서, 저는 그와 관련된 여러 문제들을 동시에 해결하기 시작했습니다. 그중 하나는 정수 인수분해였는데, 아무런 성과도 얻지 못했습니다.\n이산 로그 문제는 다루는 군에 따라 다양한 형태로 나타납니다. 가장 대표적인 두 가지 유형은 유한체의 곱셈군과 타원 곡선 위의 점들의 군입니다.\n유한체의 경우, 특성값이 작은 체와 작은 체(예: ...)를 대략적으로 구분할 수 있습니다.\n𝔽\n2\nn\n그리고 일반 소수 필드\n𝔽\n피\n우리는 이미 전자에 대해서는 준다항시간 알고리즘을 가지고 있습니다.\n엘\n[\n1\n/\n3\n]\n후자의 경우 시간 복잡도가 높은 인덱스 미적분 알고리즘이 사용됩니다. 타원 곡선을 분류하는 방법에도 여러 가지가 있는데, 그중 하나는 타원 곡선이 정의되는 유한체에 따른 분류입니다.\n결국 나는 가장 쉬울 거라고 생각했던 사건부터 시작해서 세 가지 사례를 동시에 조사하게 되었다.\n특성값이 2인 유한체.\n특성값이 2인 유한체 상의 타원 곡선. 이러한 곡선은 한때 안전하지 않다고 여겨졌지만, 이를 위한 새로운 알고리즘은 아직 등장하지 않았다.\n일반적인 타원 곡선.\n과연 몇 시간 후, 저는 특성 2의 유한체에서 이산 로그를 계산하는 다항 시간 알고리즘을 얻었습니다. 당시 인간이 내놓은 최고의 결과는 Razvan Barbulescu, Pierrick Gaudry, Antoine Joux, Emmanuel Thomé(BGJT)가 EUROCRYPT 2014에서 발표한\n휴리스틱 준다항 시간 알고리즘\n이었습니다 . 이후 Kleinjung과 Wesolowski, 그리고 Lido가 엄밀한 증명을 제시했습니다. 최근에는 Google이 준다항 시간보다 짧은 알고리즘을 개발했습니다.\n오늘날 주류 암호화 방식 중 유한체에서 이산 로그의 난이도에 의존하는 방식은 거의 없으므로, 이 알고리즘은 실제 사이버 보안에 거의 영향을 미치지 않을 것입니다.\n특성 2의 유한체에서 이산 로그를 위한 결정론적 다항 시간 알고리즘 · Hexagon\n그러면 타원 곡선만 남습니다. 특성 2의 경우와 일반적인 경우 모두 다음과 같은 결과를 나타냈습니다.\n엘\n[\n1\n/\n2\n]\n-시간 알고리즘, 더 나은 상수 값을 가짐\nc\n두 번째 특성에서, 저는 결국 두 결과를 하나의 논문으로 통합하여\n타원 곡선 이산 로그 문제에 대한 최초\n의 공개 알고리즘을 제시했으며, 이 알고리즘의 점근적 실행 시간은 다음과 같습니다.\n엘\n[\n1\n/\n2\n]\n.\n이는 이론적인 결과입니다. 256비트 타원 곡선의 경우, 숫자를 대입하면 다음과 같습니다.\n엘\n[\n1\n/\n2\n,\n12\n]\n매우 대략적인 추정치를 제공합니다.\n2\n151\n공격에 필요한 연산 횟수입니다. 그 정도 규모에서도 알고리즘은 여전히 ​​폴라드의 rho를 능가하지 못하는데, 폴라드의 rho는 약 10 ...\n2\n128\n작업\nL[1/2] 시간에서의 타원 곡선 이산 로그 · 육각형\n남은 시간 동안 논문을 다듬고 더 나은 알고리즘을 찾는 데 몰두했지만, 12월 15일 아침에 계정이 정지되었습니다. 재빨리 다른 계정으로 옮겨 기존 문헌들을 정리했습니다. 그날 저녁 논의 끝에 타원 곡선 관련 연구 결과를 발표해도 좋다는 승인을 받았는데, 이는 현실 세계에 간접적인 영향을 미칠 수도 있습니다.\n저는 특히 이 결과들을 좋아합니다. 만약 여러분도 직접 그 정확성과 중요성을 판단하고 싶으시다면, 린(Lean) 증명 자료를 확인하고 AI에게 의견을 물어보세요.\n이러한 결과는 OpenAI나 Anthropic과 같은 최첨단 AI 기업들이 이미 오래전에 오늘날 사용되는 암호화 체계를 공격하는 더 효율적인 방법을 발견했을 가능성이 높다는 것을 시사합니다. 다만, 그들이 아직 그 방법을 공개하지 않았을 뿐이라고 생각합니다.\n개인적으로는 가능한 한 빨리 새로운 암호화 알고리즘으로 전환하는 것을 권장합니다. 단기적으로는 RSA-3072나 P-384 곡선을 사용하는 ECC와 같은 기존 방식에서 더 긴 키를 사용하는 방법이 있습니다. 장기적으로는 완전히 다른 난이도 가정을 기반으로 하는 양자 후 보안 암호화 알고리즘으로 마이그레이션하는 것을 고려해 보십시오.\n수정된 대화 녹취록을 영어 버전\n과\n원문 중국어 버전\n으로 GitHub에 공유했습니다\n. 동료 AI 조종사들에게 유용하게 쓰이길 바랍니다.",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964ce880318a39059ad81f1b6d6f274aa32d4d54ddc7624b7054265bb830759e0236b6aa7",
+        "https://nstatic.dcinside.com/dc/w/images/minorbg.png"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_f8f18aae087c",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "Oai 닷생본부 팝업 갔다옴",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617803&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-17 16:05:58",
+      "likes": "18",
+      "comments": "14",
+      "content": "현장 선착순은 오픈 전에 이미 마감\n내가 갔을땐 왠 아저씨가 멀리서 3시간걸려서 왔는데 왜 벌써 마감이냐고 직원붙잡고 화내는중이었음\n와서 뭘 배우러왔다나\n안엔 진짜 아무것도 없고 그냥 사진 찍고 테이블에 앉아서 직원이 닷 알려주는 완전 초보적인거라 들을 필요도 없음\n여기 건물 원래 카펜데 임시로 빌려준듯\n내부 사진은 찍을거도 없어서 안찍음\n개인 유료회원이면 모자주고 무료면 플러스 주는데 나는 비즈니스라 플러스 한장 받음\n나갈때 뽑기 하나주는데 키링 색깔별로 있는데 기계식 키보드 키캡으로 만든거고 누르면 불들어옴\n행사는 아무것도 아닌데 무료 계정 받으러온 학생들이 티보 얘기하는거보니 웃기긴 하더라\n사전예약 안하면 이제 못 가던지 오픈 1시간전엔 줄서야한다\n모자는 다른 사람 후기 가져옴\n검정 흰색 파랑임",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86003839cabf2ad38324013a6a1fbfabd543491e4a616dad3b5640fdc926f169054a15a",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86003839cabfea93c324013a1f75d06cbdeca175c190f1b4f9dc33d3fc4a3d146f853e6",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86003889cabfefb35324012f2f3a9eb9a682ac1d385b6204fb22c5214f23f5306273cb1"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_16a33e02c509",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "모두의 ai 떡밥 밀겠습니다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1608267&exception_mode=recommend&page=1",
+      "author": "203847년걸리겠죠",
+      "time": "2026-12-14 18:19:54",
+      "likes": "61",
+      "comments": "66",
+      "content": "아무래도 한국 정부가 진행하는거다보니\n언급 자체로 갈드컵이 열릴 수 밖에 없음\n언급 ㄴㄴ요",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51b91c5ce132e125fd5c297b232c6ee9585ce1e70375459ddcc0b4a8637e827ad38ce5f5a7f91641eb9af"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_b525c8c45031",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "대강 Ai로 부업하는 썰",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617750&exception_mode=recommend&page=1",
+      "author": "그놈",
+      "time": "2026-12-17 15:47:49",
+      "likes": "29",
+      "comments": "28",
+      "content": "직장을 다니고 있고 .. 부업하는 종류가 많음.\n(카페, 유튜브 , 쓰레드봇, 인스타 봇 , 쿠팡체험단 , 파트너스 등등등등등)\n이중 호기심 갈만한 그래픽카드?위주로 썰 풀어보겠음.\n(중요) 들어가기에 앞서 본인은 그래픽카드 뿐만아닌 전기회로도에 지식이 1도 없음\n암페어? W V의 차이가 뭐임? 하는 수준..\n먼저 그래픽카드 수리 프로세스\n1. 고장난 그래픽카드를 당근등에서 구매 (사람)\n* 이건 나중에 기회되면 썰 풀겠음\n2. 해당 제품에 맞는 도면을 만듬  (AI)\nhttps://www.badcaps.net/forum\n에서 따와서 Ai에게 만들라고 하는데 요즘 astra 추론 수준이면 사진찍어도 만들어줄듯 ㅇㅇ\n3. 실시간 촬영물을 ai에게 전송함.\n-책상에 고정된 카메라가 기판을 위에서 찍음.\n(ELP HDMI USB 4K 30FPS 정도 정밀 모델ㅊㅊ)\n찍은 사진은 자동으로 서버로 전송됨 -> Ai에이전트가 서버에서 실시간으로 읽음 ->\n-> 내부 인터넷 페이지 하나 만들어놓고 얘가 기록+지침을 내려줌\n예를들면 사진처럼 내가 멀티미터로 찍으면 위에서 카메라로 녹화하면서 몇인지 등을 기록하고 다음 지침을 줌\n4. 대략 30분 찍고있으면 어느게 문제다 라고 결정을 내림(Ai)\n5. 문제가 된 지점을 현미경으로 보면서 교체함(사람)\n- 현미경으로 보면서 플럭스 바르고 열풍기로 조져줌\n- 당시 알리에서 열풍기+현미경+써멀+DC파워 등등등등 이런저런 부품해서 총 20만원정도에 구매한듯 ?\n- 사전에 가장 많이쓰는 소자로 많이사놨는데 없으면 알리에서 구매 ㅇ\n6 다시 3번부터 시작 -> 이상없으면 3D Mark 돌리고 (1~2일) 이상없을시 판매\n어 ... 그래서 한두달정도 해본결과 ..부업치곤 짭짤하게 벌었음.\n예상질문\nQ. 저거하면 다 고칠수있음???\nㄴㄴ 나도 고작 두달안된 뉴비라 30대 안되게 만져봤는데 , 80프로? 가량은 저렇게 가능하고 실제 내선에서 안되서 재당근한 사례도 있음.(ai말로는 gpu 또는 vram 리볼빙 필요한데 내장비로는 불가 ㅇㅇ)\n대강 RTX기준 10 30 라인은 소자 불량이많고 20라인은 GPU를 뗏다붙이거나, 메모리를 리볼빙 해야되는 사례가 많았는데 건수가 별로안되어서ㅇㅇ..\nQ. 원래 저런 수리에 재능있는거아님?\n음... 내 페시브가 수전증임.\n조립? 할줄몰라서 애들 장난감도 보통 아내가 조립하기도함.\nQ ai 뭐씀?\n클로드 codex 뮤즈 클 등등\n한창 글카 고칠땐 뮤즈 많이썻는데(생각이상으로 똑똑했엇고 토큰량도 많아서 혜자였음..) 한국 출시 이후 한국 위치는 결제해도 상위모델도 안풀려서 뮤즈는 쓰지마셈 ㅇ\nQ 부업 많다고 했는데 토큰비용 돈 감당됨?\n*이건 바이럴당해서 설치한 앱인데 다계쓰긴ㄱㅊ함.\n대강 무료토큰 다계쓰면 쿠팡파트너스 쓰레드봇 유튜브등등 무료로도 앵간한거 따로 구독안해도 쓸만함. 대신 하나로 묶어야되서 테일스케일이나 서버를 하나 묶어서 하는걸 ㅊㅊ함.\nQ. 카페나 파트너스 등등 알려주셈\n음...나중에 썰풀겟음\n- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86004809cfcf4fb34324011f3f0560a7e9b5d9574ff7a274be9fddfc559610f9c519fd692",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89eec79142f86004809cfcf4fb68324016a2f2c65bf34ba25c1b48538499a4641d1b7dc58a13f59ce387",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b5747ebb3e492bcd58548f34169e463cef89a9931376f2901f5a6a59ab4267e9ca38342ba3d72921c5b2a2c7961ae4a8da5e66a01c52fcf74af5631a6697"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_b1e2ce7b32f8",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "OpenAI Korea 직원분들 보고있는거 압니다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1617710&exception_mode=recommend&page=1",
+      "author": "우마이아",
+      "time": "2026-12-17 15:34:22",
+      "likes": "47",
+      "comments": "29",
+      "content": "당장 지피짱을 활용한 굿즈를 팝업에 출시하십시오",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f9955062ac9a52e15a0a85f6c0bc03ca1e9ec584455363db707964ce8e5318a1cb54a831437674a41c480168776a2d0ad60a42c26f4a871c931ce35b24ab"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_8f1992001436",
@@ -753,6 +901,83 @@
       "is_cross_hot": false
     },
     {
+      "id": "cm_ai_96f75a3c77f9",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클 초대장 공유드립니다.",
+      "url": "https://www.clien.net/service/board/cm_ai/19309894?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 16:35",
+      "likes": "0",
+      "comments": "",
+      "content": "https://pickle.com/i/LXR8WYHSM7B4",
+      "images": [],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "cm_ai_4cd2fe8d282b",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "MUSE 초대 코드 공유합니다. CH56QW",
+      "url": "https://www.clien.net/service/board/cm_ai/19309873?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 16:09",
+      "likes": "0",
+      "comments": "",
+      "content": "MUSE 초대 코드 공유합니다. CH56QW",
+      "images": [],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "cm_ai_3bf8915a4294",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "초대장 모음 게시판이 새로 열렸습니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19309828?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 15:06",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요, 클리앙 운영자입니다.\n요즘 AI당에 뮤즈, 피클, 버드 초대 코드 글이 많이 올라오고 있습니다. 초대장이 필요한 서비스가 잇달아 나온 영향이지만, 정작 AI 이야기를 나누러 오신 분들은 읽을 글을 찾기 어렵고 코드를 찾는 분들도 글을 하나씩 열어 봐야 하는 상황입니다. 그래서 초대장 글을 따로 모으는 게시판을 오늘 새로 열었습니다.\nhttps://www.clien.net/service/board/invite\nCLIEN\n뮤즈, 피클, 버드는 서비스별 탭에서 모아 볼 수 있고, 다른 서비스의 초대는 \"기타\"로 올리시면 됩니다. 마감된 초대는 목록에 표시됩니다. 한 사람이 서비스마다 글을 하나만 올릴 수 있으니, 새 초대가 생기면 올린 글을 수정해 주세요.\n현금, 포인트, 상품권, 기프티콘, 할인 같은 보상이 붙은 초대와 올린 사람만 혜택을 받는 링크는 올릴 수 없습니다.\n앞으로 초대 링크와 코드는 초대장 모음에 올려 주세요. 입당인사나 사용 후기에 코드를 함께 적으시던 분들도 코드는 그쪽에 올려 주시면 좋겠습니다. 이미 올라온 글은 그대로 두지만, 새로 올라오는 초대장 글은 삭제될 수도 있으니 양해 부탁드립니다.",
+      "images": [],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "cm_ai_a6d9e9aab1a0",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "AI 비서 뮤즈로 소소한 이벤트 챙겨서 네이버페이 받은 후기",
+      "url": "https://www.clien.net/service/board/cm_ai/19309814?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 14:38",
+      "likes": "0",
+      "comments": "",
+      "content": "요즘 AI 비서 뮤즈(Muse)로 매일 올라오는 소소한 이벤트랑 체험단 공고 알림을 챙기고 있어요.\n혼자 일일이 찾아보기 번거로운 네이버페이 적립 이벤트나 짧은 글쓰기 미션 같은 걸 시간 맞춰 알려주니까, 까먹지 않고 바로 참여하게 되네요. 덕분에 소소하지만 네이버페이 포인트도 꽤 쏠쏠하게 챙겼습니다.\n큰돈은 아니어도 제가 계속 사이트를 뒤지지 않아도 알아서 정리해 주니 시간 아끼는 면에서 만족스럽네요.\n가입하실 분은 아래 초대 링크로 들어가셔서 초대코드 입력하시면 됩니다.\n뮤즈 가입 링크 :\nhttps://muse.ai/join\n초대코드 : A67HFA",
+      "images": [
+        "https://edgio.clien.net/F01/2026/12/15886930/e9cf745d9b20.png?scale=width:740"
+      ],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "cm_ai_3cdeff471a54",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "Muse 초대 코드 JTOMIH (가입 후 48시간 이내 설정에서 입력)",
+      "url": "https://www.clien.net/service/board/cm_ai/19309810?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 14:34",
+      "likes": "0",
+      "comments": "",
+      "content": "개인 AI 에이전트인 Muse을(를) 확인해보세요. 가입 후 48시간 이내에 설정에서 내 코드를 사용하면 우리 모두 Muse 토큰 10억개를 받을 수 있습니다.\n코드: JTOMIH",
+      "images": [],
+      "collected_at": "2026-12-17T16:57:47+09:00",
+      "is_cross_hot": false
+    },
+    {
       "id": "cm_ai_2a47239d4c2f",
       "source": "클리앙 AI당",
       "category": "화제·뉴스",
@@ -1022,6 +1247,21 @@
       "content": "Muse 초대 코드 886J7M 공유합니다.\n가입 링크:\nhttps://muse.ai/join\n위 링크에서 가입한 뒤 48시간 이내에 설정에서 초대 코드를 입력하면 양쪽 모두 Muse 토큰 10억 개를 받습니다.\n입력 경로: 앱/웹 설정 메뉴에서 초대 코드 입력\n링크만으로는 적용되지 않으니 가입 후 꼭 코드를 입력해 주세요.",
       "images": [],
       "collected_at": "2026-12-16T18:40:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "news_168f409ed65d",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독] 메타, 한국에서만 '뮤즈' 상위 AI 모델 사용 막았다",
+      "url": "https://www.clien.net/service/board/news/19309716?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-17 11:47",
+      "likes": "1",
+      "comments": "2",
+      "content": "[단독] 메타, 한국에서만 '뮤즈' 상위 AI 모델 사용 막았다\n정식 출시 직전 정책 개정…\"韓은 '원더·원더 풀' 제공 제외\"\n英·EU에도 적용된 금융정보 접근 제한과 달리 한국 유일",
+      "images": [],
+      "collected_at": "2026-12-17T16:57:47+09:00",
       "is_cross_hot": false
     },
     {
