@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18 04:31",
+  "updated_at": "2026-12-18 10:05",
   "source_status": {
-    "r/OutOfTheLoop": "cached (5, HTTPStatusError)",
-    "r/news": "ok (5, arctic)",
+    "r/OutOfTheLoop": "ok (5, arctic)",
+    "r/news": "cached (5, HTTPStatusError)",
     "r/worldnews": "ok (5, arctic)",
     "r/technology": "ok (5, arctic)",
     "r/LocalLLaMA": "ok (5, arctic)",
-    "r/artificial": "ok (4, arctic)"
+    "r/artificial": "cached (4, HTTPStatusError)"
   },
   "posts": [
     {
@@ -17,12 +17,12 @@
       "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1ymrg69/whats_up_with_the_president_saying_greenland_is/",
       "author": "DeeDee_Z",
       "time": "2026-12-17 11:23",
-      "likes": 353,
-      "comments": 167,
+      "likes": 760,
+      "comments": 372,
       "content": "제목: *트럼프, \"그린란드는 이제 우리 것\"이라며 합의 도출에 기여한 덴마크와 NATO에 감사 표해*\n링크: https://www.timesnownews.com/world/us/us-news/trump-says-greenland-is-now-ours-thanks-denmark-and-nato-for-reaching-arrangement-article-156683386\n링크된 기사를 보면, 한편으로는 \"덴마크 의회가 지난 11월 합의안을 승인했고, 그린란드 의회도 이를 지지했다\"고 되어 있습니다. 하지만 다른 한편으로는 \"이번 합의는 워싱턴의 방위 관련 접근권을 대폭 확대하면서도, 덴마크의 주권과 그린란드의 자결권을 공식적으로 재확인하는 것\"이라고 명시되어 있습니다.\n우리(미국)가 또 다른 섬을 차지한 건가요?\n\n---\n[원문 제목] What's up with the President saying \"Greenland 'Is Now Ours\" -- did we annex it, or what??",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-17T23:48:23+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_news_8bb5faf8d321",
@@ -52,7 +52,7 @@
       "content": "러시아 법원이 우크라이나 군대에 250달러를 기부했다는 이유로 74세의 우크라이나 여성에게 징역 13년형을 선고했습니다.\n\n---\n[원문 제목] Russia Sentences 74-Year-Old Ukrainian Woman to 13 Years in Prison for Donating $250 to Ukraine’s Military",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_technology_9536be67e4eb",
@@ -67,24 +67,24 @@
       "content": "관련 기사 링크: https://news.sky.com/share/13624220\n\n---\n[원문 제목] TikTok has been fined €1,900,000,000 by the EU for “addictive design” features.",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_6d955fe1c3d4",
+      "id": "reddit_LocalLLaMA_660d57fc75a2",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "공용 인터넷을 통해 7개국 11대의 GPU에 DeepSeek V4 Pro(1.6T)를 배포하여 17.8 tok/s의 속도를 구현했습니다 (오픈 소스)",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymnxkb/we_served_deepseek_v4_pro_16t_across_11_gpus_in_7/",
-      "author": "erfan_mhi",
-      "time": "2026-12-17 08:32",
-      "likes": 775,
-      "comments": 77,
-      "content": "저희는 1.6T 파라미터 모델인 DeepSeek V4 Pro를 7개 유럽 국가에 분산된 11대의 RTX PRO 6000 GPU에 파이프라인 방식으로 연결하여, 오직 공용 인터넷망만으로 서비스를 구현했습니다. 해당 모델은 체크포인트의 기본 정밀도를 유지하면서 스트림당 평균 17.8 tok/s의 속도로 작동했습니다.\n\n또한, 4개국 8대의 GPU에서 MiMo-V2.6-Pro(1.02T)를 구동하여 26.6 tok/s를 달성했고, 더 작은 모델인 DeepSeek V4 Flash는 76.4 tok/s를 기록했습니다.\n\n저희가 아는 한, 이 정도로 1T 이상의 모델을 실사용 가능한 속도로 서비스한 사례는 지금까지 없었습니다. 연구 논문에서 발견한 인터넷 기반 파이프라인 모델 중 가장 큰 규모는 2023년 Petals가 유럽과 북미에 걸쳐 서비스했던 BLOOM-176B로, 당시 속도는 추측 디코딩 없이 스트림당 0.83 tok/s였습니다.\n\n사용된 추론 엔진, GPU 커널 및 배치 알고리즘은 Apache 2.0 라이선스로 오픈 소스화되어 있습니다.\n\n블로그: [https://pluralis.ai/blog/decentralized-serving-of-1t-models/](https://pluralis.ai/blog/decentralized-serving-of-1t-models/)\n코드: [https://github.com/PluralisResearch/lampas](https://github.com/PluralisResearch/lampas)\n\n공개: 저는 이 기술을 개발한 Pluralis Research에서 일하고 있습니다. 코드는 공개되어 있으며, 궁금한 점이 있으시면 답변해 드리겠습니다.\n\n---\n[원문 제목] We served DeepSeek V4 Pro (1.6T) across 11 GPUs in 7 countries over the public internet at 17.8 tok/s (open source)",
+      "title": "Mistral NemoChonk 95BA7B & 422BA24B",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/mistral_nemochonk_95ba7b_422ba24b/",
+      "author": "rerri",
+      "time": "2026-12-18 00:10",
+      "likes": 534,
+      "comments": 120,
+      "content": "원문 링크: https://i.redd.it/2dbgdm0gy48i1.png\n\n---\n[원문 제목] Mistral NemoChonk 95BA7B & 422BA24B",
       "images": [
-        "https://i.redd.it/753aurrg808i1.png"
+        "https://i.redd.it/2dbgdm0gy48i1.png"
       ],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_artificial_2e6dc2c4cd6d",
@@ -104,19 +104,19 @@
       "collected_at": "2026-12-18T04:31:58+09:00"
     },
     {
-      "id": "reddit_OutOfTheLoop_9b1c0ce2bfb5",
+      "id": "reddit_OutOfTheLoop_d06e27a4677d",
       "source": "r/OutOfTheLoop",
       "category": "미국·글로벌 트렌드",
-      "title": "카이 세나트(Kai Cenat)와 어벤져스에게 무슨 일이 있는 건가요?",
-      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1ylqu87/what_is_going_on_with_kai_cenat_and_the_avengers/",
-      "author": "mango_necklace",
-      "time": "2026-12-16 05:45",
-      "likes": 342,
-      "comments": 136,
-      "content": "그가 좀 민망한 행동을 하는 영상들을 계속 보게 되네요. 인터뷰를 망쳤다는 글도 봤어요. 저는 그의 방송을 보지 않는데, 어벤져스 출연진들이 그와 함께 출연했다는 사실이 놀랍네요.\n\n---\n[원문 제목] What is going on with Kai Cenat and the Avengers?",
+      "title": "요즘 대학 미식축구판에 도대체 무슨 일이 일어나고 있는 건가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1ymcg1g/what_is_going_on_with_college_football_right_now/",
+      "author": "RegularNormalAdult",
+      "time": "2026-12-17 00:33",
+      "likes": 255,
+      "comments": 75,
+      "content": "레딧 곳곳에서 법원 명령, 판사, 해고되는 코치들, 그리고 그런 법원 명령을 무시하는 대학들에 관한 글들이 계속 올라오고 있네요.\n[https://www.reddit.com/r/CFB/comments/1ylop2g/thamel_news_a_court_ruling_in_kentucky_today/](https://www.reddit.com/r/CFB/comments/1ylop2g/thamel_news_a_court_ruling_in_kentucky_today/)\n도대체 무슨 일이 벌어지고 있는 건가요?!\n\n---\n[원문 제목] What is going on with College Football right now?",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-17T23:48:23+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_news_d8272d10f807",
@@ -146,7 +146,7 @@
       "content": "앤디 번엄(Andy Burnham) 맨체스터 시장이 영국을 개혁하기 위한 10년 비전을 발표하며, 현행 상원(House of Lords)을 폐지하고 이를 대체할 새로운 기구를 도입하겠다는 계획을 제시했습니다.\n\n---\n[원문 제목] House of Lords to be abolished under Andy Burnham’s 10-year plan for Britain",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_technology_d6070b051d78",
@@ -161,24 +161,22 @@
       "content": "OpenAI는 최근 수십억 달러 규모의 가치가 있는 수학적 난제를 해결하는 데 성공했다고 발표했습니다. 이번 성과는 인공지능이 복잡한 수학적 추론을 수행하는 능력이 비약적으로 발전했음을 보여주는 중요한 사례로 평가받고 있습니다. 관련 내용은 phys.org의 기사를 통해 자세히 확인할 수 있습니다.\n\n---\n[원문 제목] OpenAI says it has solved another million-dollar math problem",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_660d57fc75a2",
+      "id": "reddit_LocalLLaMA_b20545822f04",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "Mistral NemoChonk 95BA7B & 422BA24B",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/mistral_nemochonk_95ba7b_422ba24b/",
-      "author": "rerri",
-      "time": "2026-12-18 00:10",
-      "likes": 534,
-      "comments": 120,
-      "content": "원문 링크: https://i.redd.it/2dbgdm0gy48i1.png\n\n---\n[원문 제목] Mistral NemoChonk 95BA7B & 422BA24B",
-      "images": [
-        "https://i.redd.it/2dbgdm0gy48i1.png"
-      ],
+      "title": "어떻게 다들 1214억 파라미터 모델을 비압축(non-lobotomized) 양자화 버전으로 돌리는 건가요?",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymvspm/how_are_so_many_people_running_ds_1214_at/",
+      "author": "Borkato",
+      "time": "2026-12-17 15:22",
+      "likes": 39,
+      "comments": 74,
+      "content": "다들 진짜로 512GB 램 환경을 아무렇지 않게 갖추고 계신 건가요?\n\n---\n[원문 제목] How are so many people running DS 1214 at non-lobotomized quants?",
+      "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_artificial_2678551ff207",
@@ -196,19 +194,19 @@
       "collected_at": "2026-12-18T04:31:58+09:00"
     },
     {
-      "id": "reddit_OutOfTheLoop_aba17227b9b5",
+      "id": "reddit_OutOfTheLoop_2c42487f0bd5",
       "source": "r/OutOfTheLoop",
       "category": "미국·글로벌 트렌드",
-      "title": "'모든 것을 해결하는 버튼'은 대체 무슨 의미인가요?",
-      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yliamy/whats_the_deal_with_the_button_that_fixes/",
-      "author": "PinoyStef14EE",
-      "time": "2026-12-15 23:58",
-      "likes": 233,
-      "comments": 143,
-      "content": "최근 인스타그램 댓글창에서 범죄나 경찰 관련 게시물에 '모든 것을 해결하는 버튼'이라는 댓글을 정말 많이 보고 있습니다. \"안 돼, 모든 것을 해결하는 버튼을 함부로 누르면 안 돼\" 같은 식의 반어적인 반응들도 꽤 보이더라고요.\n\n이거 제가 모르는 새로운 밈(meme)인가요?\n[예시 (버튼 대신 스위치로 된 버전)](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2F0gkf4l4g5cxf1.jpeg%3Fwidth%3D777%26auto%3Dwebp%26s%3D27b1e35f61041150b4e11310a24c1a93f34bb34a)\n\n---\n[원문 제목] What's the deal with the \"button that fixes everything\"?",
+      "title": "앤드루 테이트와 그에게 새로 추가된 혐의들은 도대체 어떻게 된 일인가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1ymkp7x/whats_going_on_with_andrew_tate_and_all_the_new/",
+      "author": "QuantumQuicksilver",
+      "time": "2026-12-17 06:08",
+      "likes": 86,
+      "comments": 26,
+      "content": "앤드루 테이트가 성범죄 혐의를 받고 있다는 건 알고 있지만, 그 외에 구체적으로 어떤 혐의를 받고 있는지, 그리고 현재 상황이 어떻게 돌아가는지 잘 모르겠습니다. 이번 주 영국 검찰이 그에게 4건의 혐의를 추가했는데, 온라인에서는 그가 앞으로 수년간 감옥을 들락날락할 것이라는 이야기가 나오고 있습니다.\n\n그는 또한 최근 영상에서 전망 없는 직장에서 일하며 사는 것이 감옥과 다를 바 없다며, 차라리 6개월은 감옥에 있고 6개월은 밖에 있는 편이 낫다는 식의 발언을 하기도 했습니다.\n\n현재 그가 받고 있는 모든 혐의는 무엇이며, 어느 나라에서 진행 중인 건가요? 그리고 실제로 그가 감옥에 갈 가능성이 높을까요?\n\n출처:\n* 앤드루 테이트의 흥미로운 영상, 약 1년 전부터 감옥에 대해 반어적으로 언급하기 시작함 (9:43부터 시작): [https://rumble.com/v6t1han-the-water-lambo-tate-confidential-ep-297.html?start=583](https://rumble.com/v6t1han-the-water-lambo-tate-confidential-ep-297.html?start=583)\n* 영국 검찰청(CPS) 발표: [https://www.cps.gov.uk/national-news/news/cps-decides-bring-further-charges-against-andrew-tate](https://www.cps.gov.uk/national-news/news/cps-decides-bring-further-charges-against-andrew-tate)\n* BBC: [https://www.bbc.com/news/articles/c6jeqpj7zvwjo](https://www.bbc.com/news/articles/c6jeqpj7zvwjo)\n* Verity: [https://www.verity.news/story/2026/andrew-tate-charged-with-more-uk-sex-offenses?p=re5121](https://www.verity.news/story/2026/andrew-tate-charged-with-more-uk-sex-offenses?p=re5121)\n* 가디언(The Guardian): [https://www.theguardian.com/news/2026/dec/09/andrew-tate-charged-with-further-four-sex-offences](https://www.theguardian.com/news/2026/dec/09/andrew-tate-charged-with-further-four-sex-offences)\n\n---\n[원문 제목] What's going on with Andrew Tate and all the new charges against him?",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-17T23:48:23+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_news_41a46099f11f",
@@ -238,7 +236,7 @@
       "content": "젤렌스키 우크라이나 대통령이 우크라이나 전쟁에 대한 도널드 트럼프 전 대통령의 입장과 태도를 강도 높게 비판했습니다.\n\n---\n[원문 제목] Zelenskyy Launches Outspoken Attack On Trump Over Ukraine War",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_technology_ed19ec1ee0c5",
@@ -253,22 +251,22 @@
       "content": "구글 검색 결과 페이지를 3페이지 넘기면 로그인을 요구하기 시작했습니다. 자세한 내용은 링크된 안드로이드 오소리티(Android Authority) 기사를 확인해 보세요.\n\n원문 링크: https://www.androidauthority.com/google-search-require-login-3747502/\n\n---\n[원문 제목] Google Search now forces you to log in after 3 pages of results",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_535cf463fa13",
+      "id": "reddit_LocalLLaMA_7f6f600a5642",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "열일하는 Strata 개발자들",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/strata_devs_in_action/",
-      "author": "jslominski",
-      "time": "2026-12-17 09:22",
-      "likes": 125,
-      "comments": 57,
-      "content": "원문 링크: https://v.redd.it/kee3tmkvj08i1\n\n---\n[원문 제목] Strata devs in action",
+      "title": "Qwen4 35B-A3B vs Qwen 3.8 Flash Next - 두 모델의 성능 비교는 어떤가요?",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymp53a/qwen4_35ba3b_vs_qwen_38_flash_next_how_do_they/",
+      "author": "citrusalex",
+      "time": "2026-12-17 09:27",
+      "likes": 51,
+      "comments": 58,
+      "content": "Qwen4 35B-A3B가 출시된 지 충분한 시간이 흘러 이제는 많은 분이 실전에서 충분히 검증해 보셨을 거라 생각합니다. Qwen 3.8 Flash Next도 함께 경험해 보신 분들께 여쭙고 싶습니다. 실제 성능 비교는 어떤가요? 정말로 QFN과 동등하거나 그보다 나은가요, 아니면 특정 작업에서는 여전히 Flash Next가 우위를 점하고 있나요?\n\n벤치마크나 리더보드도 물론 유용하지만, 실무적인 작업만큼 확실한 기준은 없다고 봅니다.\n\n두 모델을 사용하면서 느낀 전반적인 경험, 어떤 작업에 활용하셨는지, 어떤 양자화 정밀도(quant precision)를 사용하셨는지, 그리고 현재 여러분의 주력 모델은 무엇인지 공유해 주시면 감사하겠습니다. 이 정보가 저뿐만 아니라 이제 막 시작하는 다른 많은 분께도 큰 도움이 될 것입니다.\n\n---\n[원문 제목] Qwen4 35B-A3B vs Qwen 3.8 Flash Next - how do they compare?",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_artificial_c602dce53292",
@@ -286,19 +284,19 @@
       "collected_at": "2026-12-18T04:31:58+09:00"
     },
     {
-      "id": "reddit_OutOfTheLoop_d06e27a4677d",
+      "id": "reddit_OutOfTheLoop_242c71503864",
       "source": "r/OutOfTheLoop",
       "category": "미국·글로벌 트렌드",
-      "title": "요즘 대학 미식축구판에 도대체 무슨 일이 일어나고 있는 건가요?",
-      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1ymcg1g/what_is_going_on_with_college_football_right_now/",
-      "author": "RegularNormalAdult",
-      "time": "2026-12-17 00:33",
-      "likes": 225,
-      "comments": 69,
-      "content": "레딧 곳곳에서 법원 명령, 판사, 해고되는 코치들, 그리고 그런 법원 명령을 무시하는 대학들에 관한 글들이 계속 올라오고 있네요.\n[https://www.reddit.com/r/CFB/comments/1ylop2g/thamel_news_a_court_ruling_in_kentucky_today/](https://www.reddit.com/r/CFB/comments/1ylop2g/thamel_news_a_court_ruling_in_kentucky_today/)\n도대체 무슨 일이 벌어지고 있는 건가요?!\n\n---\n[원문 제목] What is going on with College Football right now?",
+      "title": "어벤져스: 둠스데이(2026)에 대한 부정적인 반응은 왜 그런 건가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1yn4mq7/whats_up_with_the_negative_feedback_on_avengers/",
+      "author": "Quirky_Psychology871",
+      "time": "2026-12-17 23:57",
+      "likes": 0,
+      "comments": 24,
+      "content": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday 위키백과를 보니 이 영화에 부정적인 평가가 있다고 나오던데, 혹시 다른 마블 영화들 중에서도 부정적인 평가를 받은 작품들이 또 있나요?\n\n---\n[원문 제목] What’s up with the negative feedback on Avengers Doomsday (2026)?",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-17T23:48:23+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_news_7a4ea55dcc81",
@@ -328,7 +326,7 @@
       "content": "러시아의 학교들이 10세에서 16세 사이의 소녀 수백 명을 대상으로 '전통적 훈육' 수업을 시작했습니다. 이 수업에서는 학생들에게 '배려심 깊은 아내와 어머니'가 되는 법을 가르치며, 바지를 입는 것을 자제하도록 권고하고 있습니다.\n\n---\n[원문 제목] Russian schools have begun implementing \"traditional upbringing\" classes attended by hundreds of girls aged 10 to 16, who are taught to become \"caring wives and mothers\" and discouraged from wearing trousers.",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_technology_892bf391440e",
@@ -343,22 +341,22 @@
       "content": "반도체 기술 유출 혐의로 중국 당국에 구금되었던 한국인이 최근 중국 법원으로부터 징역 8년형을 선고받았다. 해당 인물은 과거 중국 내 반도체 기업에서 근무하며 기술 유출 관련 제보를 했던 것으로 알려졌으며, 이번 판결을 두고 양국 간의 외교적 파장과 반도체 업계의 우려가 커지고 있다.\n\n---\n[원문 제목] South Korean Who Reported Semiconductor Tech Leak Sentenced to 8 Years in Prison in China",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_b20545822f04",
+      "id": "reddit_LocalLLaMA_344cf6b78819",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "어떻게 다들 1214억 파라미터 모델을 비압축(non-lobotomized) 양자화 버전으로 돌리는 건가요?",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymvspm/how_are_so_many_people_running_ds_1214_at/",
-      "author": "Borkato",
-      "time": "2026-12-17 15:22",
-      "likes": 39,
-      "comments": 74,
-      "content": "다들 진짜로 512GB 램 환경을 아무렇지 않게 갖추고 계신 건가요?\n\n---\n[원문 제목] How are so many people running DS 1214 at non-lobotomized quants?",
+      "title": "인터넷이 차단된 호스트에서 llama.cpp 빌드 실패",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn5gq1/llamacpp_build_failed_on_airgapped_host/",
+      "author": "Haeppchen2010",
+      "time": "2026-12-18 00:32",
+      "likes": 92,
+      "comments": 26,
+      "content": "제 의견을 말씀드리자면, 서버나 백엔드용 소프트웨어의 빌드 과정이나 설치 스크립트가 이유를 불문하고 예고 없이 인터넷에 연결되는 것을 좋아하지 않습니다.\n\n많은 '계층형(strata)' 엔진에서 보이는 \"편의를 위해 우리가 선택한 것을 다운로드한다\"는 식의 방식은 보안상 모범 사례가 아닐뿐더러, 해당 서버가 더 이상 존재하지 않을 경우 빌드가 실패할 수도 있습니다.\n\n지금까지 저는 llama.cpp가 이 부분에서 안전하고 보수적인 선택이라고 생각했습니다. 하지만 오늘 인터넷 접속이 안 되는 호스트에서 소스 코드를 빌드하다 실패했고, 그 원인이 최근의 이 커밋(https://github.com/ggml-org/llama.cpp/pull/33639) 때문임을 확인했습니다.\n\n해당 커밋은 빌드 과정에서 'shaderc'와 그 종속성 패키지를 다운로드하려고 시도합니다. 이 커밋을 통해 기존의 glslc 컴파일 코드는 삭제되었습니다.\n\n결국 llama.cpp도 \"사용자 동의 없이 타사 소프트웨어를 인터넷에서 다운로드하는\" 무리에 합류하게 된 셈입니다.\n\n이를 비활성화할 옵션도 없습니다(GGML_VULKAN=OFF로 아예 끄는 것 제외). 즉, '-DLLAMA_USE_PREBUILT_UI=OFF'와 같은 대체 옵션이 없는데, 셰이더는 반드시 필요하기 때문입니다. 제 생각에 이런 기능은 \"shaderc를 찾을 수 없음, docs/build.md 참조\"와 같은 에러를 띄우며 사용자가 명시적으로 선택하게(opt-in) 만들어야 합니다. 문서에는 shaderc 종속성 트리를 로컬에 준비하는 방법이 나와 있으니, 저는 이제 그 방식을 따를 예정입니다.\n\n이번 변경의 의도(런타임 셰이더 컴파일의 필요성 등)를 폄하하려는 것은 아니지만, 이는 Vulkan 빌드 시 새로 추가된 기본 동작이며, 누군가에게는 텔레메트리(원격 데이터 전송)처럼 느껴질 수 있습니다. 대부분의 사용자에게는 괜찮겠지만, 보안이나 개인정보 보호를 중요하게 생각하신다면 이 사실을 알고 계셔야 합니다.\n\n---\n[원문 제목] llama.cpp build failed on airgapped host",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_artificial_0dbd280286dc",
@@ -376,19 +374,19 @@
       "collected_at": "2026-12-18T04:31:58+09:00"
     },
     {
-      "id": "reddit_OutOfTheLoop_a3455ad26041",
+      "id": "reddit_OutOfTheLoop_826266128f6f",
       "source": "r/OutOfTheLoop",
       "category": "미국·글로벌 트렌드",
-      "title": "AI 보조 기능을 써서 PC로 GTA 6를 플레이한다는 사람들은 대체 뭔가요?",
-      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1ylmjh4/whats_up_with_people_playing_gta_6_on_pc_using_ai/",
-      "author": "JayQuips",
-      "time": "2026-12-16 02:51",
+      "title": "HellOnEarth_III의 캐릭터 논란은 대체 무슨 일인가요?",
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1ym1pjs/whats_going_on_with_hellonearth_iii_characters/",
+      "author": "OddOffice141",
+      "time": "2026-12-16 14:25",
       "likes": 0,
-      "comments": 76,
-      "content": "더 나은 프레임, DLSS 5, 1인칭 카메라 등을 사용해 PC로 GTA 6를 플레이하고 있다는 게시물들을 계속 보게 됩니다. 하지만 제가 본 영상들은 전부 그냥 걷거나 운전만 하는 모습뿐이었거든요. 이 사람들이 실제로 게임을 완전히 플레이할 수 있는 건가요? 전투나 스토리 미션, 사이드 미션, 사람들이 많은 지역에 진입하는 것 같은 것들 말이에요.\n\n---\n[원문 제목] What’s up with people playing GTA 6 on PC using AI assistance?",
+      "comments": 7,
+      "content": "혹시 모르시는 분들을 위해 설명하자면, HellOnEarth_III는 'ST Denis Academy'라는 웹코믹 시리즈와 다양한 캐릭터 디자인, 심지어 'Cute Couple' 만화 트렌드로도 잘 알려진 만화가입니다. 최근 엑스(트위터)를 보면 'Funa'라고 불리는 히스패닉계의 폭로 문화(callout culture) 운동이 갑자기 일어나고 있습니다.\n\n주장에 따르면, HOE의 캐릭터 '세실리아(Cecilia)'는 원래 데비안아트에서 아동을 괴롭혔던 'ChernobylFreak'을 기반으로 만들어졌다고 합니다. 그 캐릭터는 수십 년 동안 잘 알려지지 않은 프로필로 남아 있었지만, 한 사용자 'Alexis Nicole'이 세실이라는 캐릭터가 실제 그루머(아동 성착취 가해자)의 페르소나이며 미성년자들을 대상으로 부적절한 행동을 했다는 사실을 밝혀냈습니다. 또한 HellOnEarth 본인도 그루밍의 피해자였다는 주장도 제기되고 있습니다.\n\n문화적 장벽 때문인지 서구권 커뮤니티에서 이 작가를 둘러싼 논란을 눈치챈 사람이 있는지 궁금합니다.\n\n출처:\n[https://www.youtube.com/watch?v=KE57q8auk68&t=112s](https://www.youtube.com/watch?v=KE57q8auk68&t=112s)\n[https://www.canva.com/design/DAHdMpNOgAk/poHcCNWJwuEM8l5cAPn63g/view?utm_content=DAHdMpNOgAk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he49d44ee49#1](https://www.canva.com/design/DAHdMpNOgAk/poHcCNWJwuEM8l5cAPn63g/view?utm_content=DAHdMpNOgAk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he49d44ee49#1)\n[https://docs.proton.me/doc?mode=open-url&token=XPRNG0D3PC&linkId=JIDTwiuXfgM_uWAvKNSajg#bvJoYlds1UsS](https://docs.proton.me/doc?mode=open-url&token=XPRNG0D3PC&linkId=JIDTwiuXfgM_uWAvKNSajg#bvJoYlds1UsS)\n\n---\n[원문 제목] What's going on with  HellOnEarth_III Characters Controversy?",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-17T23:48:23+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_news_225dad57ff1d",
@@ -418,7 +416,7 @@
       "content": "유럽이 기록적인 규모의 해상 마약 압수에도 불구하고 '코카인 쓰나미' 위기에 직면했다고 보고서가 전했습니다.\n\n---\n[원문 제목] Europe faces 'cocaine tsunami' despite record maritime seizures",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
       "id": "reddit_technology_bda934c51704",
@@ -433,22 +431,22 @@
       "content": "미국의 최대 전력망 운영사인 PJM 인터커넥션(PJM Interconnection)이 전력망 과부하로 인한 순환 정전을 막기 위해 데이터센터에 대한 전력 공급을 일시적으로 제한하거나 차단하는 방안을 검토하고 있습니다. 최근 AI 및 클라우드 서비스 확대로 인해 데이터센터의 전력 수요가 급증하면서 전력 공급 안정성에 대한 우려가 커진 데 따른 조치로 풀이됩니다.\n\n---\n[원문 제목] America's largest power grid operator may cut electricity to data centers to prevent rolling blackouts",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     },
     {
-      "id": "reddit_LocalLLaMA_7f6f600a5642",
+      "id": "reddit_LocalLLaMA_f731a2d8a26f",
       "source": "r/LocalLLaMA",
       "category": "AI·테크",
-      "title": "Qwen4 35B-A3B vs Qwen 3.8 Flash Next - 두 모델의 성능 비교는 어떤가요?",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymp53a/qwen4_35ba3b_vs_qwen_38_flash_next_how_do_they/",
-      "author": "citrusalex",
-      "time": "2026-12-17 09:27",
-      "likes": 51,
-      "comments": 58,
-      "content": "Qwen4 35B-A3B가 출시된 지 충분한 시간이 흘러 이제는 많은 분이 실전에서 충분히 검증해 보셨을 거라 생각합니다. Qwen 3.8 Flash Next도 함께 경험해 보신 분들께 여쭙고 싶습니다. 실제 성능 비교는 어떤가요? 정말로 QFN과 동등하거나 그보다 나은가요, 아니면 특정 작업에서는 여전히 Flash Next가 우위를 점하고 있나요?\n\n벤치마크나 리더보드도 물론 유용하지만, 실무적인 작업만큼 확실한 기준은 없다고 봅니다.\n\n두 모델을 사용하면서 느낀 전반적인 경험, 어떤 작업에 활용하셨는지, 어떤 양자화 정밀도(quant precision)를 사용하셨는지, 그리고 현재 여러분의 주력 모델은 무엇인지 공유해 주시면 감사하겠습니다. 이 정보가 저뿐만 아니라 이제 막 시작하는 다른 많은 분께도 큰 도움이 될 것입니다.\n\n---\n[원문 제목] Qwen4 35B-A3B vs Qwen 3.8 Flash Next - how do they compare?",
+      "title": "2027년: MoE의 해가 될 것; sRAM과 드라이브 가격 하락세",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4xuj/2027_year_of_the_moe_sram_drive_prices_are_falling/",
+      "author": "tomByrer",
+      "time": "2026-12-18 00:10",
+      "likes": 66,
+      "comments": 39,
+      "content": "시스템 RAM 가격 하락으로 내년에는 MoE(Mixture of Experts) 모델의 가성비가 훨씬 좋아질 것이라고 생각합니다.\n\n그동안 업자들에 의해 가격이 부풀려졌던 것 같은데, 이제 DDR4 현물 가격이 떨어지고 있네요. 이베이(eBay)에서 중국 기반의 메모리 판매자들에게 어디까지 가격을 낮출 수 있는지 문의해 보기 좋은 시기인 것 같습니다.\n\n고용량 칩(32GB 이상)은 가격이 생각보다 많이 내려가지 않을 수도 있지만, 현재 16GB를 사용 중이고 메모리 슬롯이 비어 있는 분들에게는 좋은 소식입니다.\n\n[마이크로센터에서 왜 CPU+메인보드를 사면 16GB RAM을 무료로 끼워주는지](https://www.microcenter.com/product/5007674/amd-ryzen-5-5500f,-gigabyte-b550m-ds3h-ac-r2-am4,-gskill-ripjaws-v-16gb-ddr4-3200-kit,-computer-build-bundle) 이유를 알 것 같네요.\n\n---\n[원문 제목] 2027: year of the MoE; sRAM & drive prices are falling",
       "images": [],
       "translated": true,
-      "collected_at": "2026-12-18T04:31:58+09:00"
+      "collected_at": "2026-12-18T10:05:29+09:00"
     }
   ]
 }
