@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 23:29",
+  "updated_at": "2026-12-19 04:21",
   "source_status": {
     "디시 특이점이온다": "ok (8)",
     "에펨코리아 AI": "error: HTTPStatusError",
@@ -10,6 +10,409 @@
     "뽐뿌 AI": "ok (0)"
   },
   "posts": [
+    {
+      "id": "thesingularity_1495907e2dce",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "지피티가 평가한 AI관련 8인",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1621484&exception_mode=recommend&page=1",
+      "author": "사슴뿔드래고니안여고생쟝",
+      "time": "2026-12-19 00:17:03",
+      "likes": "18",
+      "comments": "23",
+      "content": "AI관련 유명한 애들 한번 일생을 조사해보고 평가 해보라고 해봤는데 결과과 재밌어서 인포그래픽, 모션그래픽으로도 만들어보라했음\n근데 아무리 그래봤자 독자적 판단보다는 평소 나랑 한 대화에 영향을 많이 받긴 한거 같음\n일론은 낭만이 있다, 이번에 딥시크 봤냐, 아모데이 씹창년 이런것들ㅋㅋㅋ\n근데 이 그림체 내가 만들었지만 매력있음...내 그림이 레퍼런스인데, 나도 못그리는걸 잘 그려내내",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331b1eb8622bf84eebcab2586f6a6706050c0f75dad54a844934d3f126f4d2359caf974d6cede4ad10746",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331b1eb8622bf84eebcab2585afa7732bf2e8f24d9f3f3af1ae7c0b8980f522467021404a9e4e5a3a0109",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331b1eb8622bf84eebcab2584a2ab7594879ad303e5de11987d7d8b2b55a358508dd037c438e51e32a6e4",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331b1eb8622bf84eebcab2583a4a621896f077e8e43560b6c514b0d2b2a1b6b41ea404efdebcef57b5bb4",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331b1eb8622bf84eebcab2583f1f773cb3e21b004d80835d5211bbbe37b6a611fe3ba4292ba9629505cb3"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "thesingularity_7fb0af1b4e4e",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "지삐지삐 제파제파",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1621826&exception_mode=recommend&page=1",
+      "author": "IAMF",
+      "time": "2026-12-19 02:29:26",
+      "likes": "12",
+      "comments": "12",
+      "content": "",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "thesingularity_3dc4d7a3dccd",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "150년 묵은 수학 문제를 프랑스 대학원생이 GPT로 풀어버림 ㅋㅋ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1621761&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-19 01:55:26",
+      "likes": "17",
+      "comments": "6",
+      "content": "n! + 1 = m²\n이 식 만족하는 자연수 n 찾는 문제임\n4! + 1 = 25 = 5²\n5! + 1 = 121 = 11²\n7! + 1 = 5041 = 71²\nn이 4, 5, 7일 때 딱 세 번 나오고 끝임. 8 이상에서는 없다는 걸 150년 동안 아무도 증명을 못 했음. 1876년에 브로카가 처음 냈고 라마누잔도 1913년에 따로 다시 냈어서 브로카-라마누잔 문제(에르되시 문제 398번)라고 불림\n컴퓨터로 10^15까지는 해가 없다는 걸 확인했다는데, 찾아봐서 없다는 거랑 모든 자연수에 대해 없다는 증명은 완전 다르니까 추측으로만 남아 있었음\n이게 이번 주에 풀렸음. 프랑스 대학원생 Florent Tariolle이 arXiv에 논문을 올렸는데, GPT-6.3 아스트라 에이전트들이랑 같이 Lean 4로 증명을 끝냈다고 함. 저자 한 명에 논문 9쪽임\n어떻게 했나 보니까\nm² = n! + 1에서 (m-1)(m+1) = n!로 바꾸고 X = (m-1)/2, Y = (m+1)/2 두면 연속한 두 수가 나옴. 연속한 두 수는 서로소라서 n!/4에 있는 소인수들이 전부 X 아니면 Y 한쪽으로만 몰림. 문제는 어느 쪽으로 몰렸는지 모른다는 거였음\n여기서 이번 주 초에 오픈AI가 공개한 수학 라이브러리(openai/math)에 있던 '스펙트럴 높이 부등식'을 가져다 씀. (X,Y)에 한 번, (-Y,-X)에 한 번, 정반대로 두 번 적용해서 더했더니 양쪽 무게가 0.309 + 0.155 = 0.464로 똑같아짐. 어느 쪽에 소인수가 몰렸든 상관없어지는 거임\n그럼 n이 커질수록 부등식이 안 맞아서 100만 이상은 답이 아예 없게 됨. 남은 8 ~ 999,999는 소수로 나눈 나머지 가지고 '이 n은 제곱수가 될 수 없음'을 보여주는 인증서를 43개 모듈로 뽑은 다음 Lean 커널한테 전부 직접 검사시킴\n전체 860개 모듈 빌드 성공이고 sorry 없음. Lean 기본 공리 세 개 말고 추가로 가정한 건 없음. 다만 아직 수학 저널 동료평가를 거치진 않았고, Erdős Problem a Day라는 데서 따로 다시 빌드해서 확인했다고 함\nㄹㅇ 소름인 게 이 부등식도 오픈AI가 내부 모델로 증명해서 이번 주에 같이 공개한 거임. AI가 만든 증명 위에 AI가 또 올라가서 150년 묵은 문제를 증명하고 그걸 또 Lean으로 형식화한 거임\n논문에 보면 비슷한 시기에 Alex Berish라는 사람도 독립적으로 같은 문제 Lean 증명을 올렸다고 적혀 있음. 이제 수학도 사람이 이해하는 속도가 병목이라는 소리 나올 만하다 싶음\n논문: https://arxiv.org/abs/2612.26449\n코드:\nhttps://github.com/Tariolle/brocard-ramanujan",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331b1eb8622bf84b6efab2580a3f27773228323c8e7d8c61f4638337e7deee8d7545478096897f7b558d5",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331b1eb8622bf84b6efac2587f4f074fce1221958bd0cf4438399d2ecacb140d7c612a61a72d4b8ee4753"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "thesingularity_f46015a4c8b0",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "공식 제미나이 헬륨 벤치 (AA index 기준 5.5오푸스 / 카본과 동급)",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1621703&exception_mode=recommend&page=1",
+      "author": "야하이잇",
+      "time": "2026-12-19 01:36:17",
+      "likes": "14",
+      "comments": "10",
+      "content": "https://x.com/GoogleDeepMind/status/2133963958016999919?a=Eeyrt2jFJLDgCyPIhNQ&s=20\n참고로 AA index 5.1 기준 카본 & 5.5 오푸스랑 동점임",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331b1eb8622bf84b6eeaa2580aef123c143378047425f49f78cfdc6d9ddf5712454f1f12a4d4238404bbc",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331dc848772ec8eefbfab309af2f1206f92605c8f7c1978d4071269a01a947e831cc201d351d09fa92b70de"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "thesingularity_e558b9d963aa",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "앤트로픽, 러스트 대체할 llm 전용 언어 rattle 공개",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1621629&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-19 01:12:21",
+      "likes": "24",
+      "comments": "37",
+      "content": "Anthropic이 방금 Rattle을 공개했다. AI가 대부분의 코드를 작성하는 미래를 위해 자체 개발한 Rust 계열의 프로그래밍 언어다.\n👀\n정말 놀랍다.\n-x86 실행 파일의 바이너리 바이트 수준까지 이어지는 엔드투엔드 정형 검증.\n-Rust보다 10배 빠른 디버그 빌드 목표. 코드 수정부터 바이너리 생성까지 100ms 미만.\n-LLVM O3에 필적하는 성능을 갖춘, 완전히 검증된 자체 호스팅(Self-hosted) O3 최적화 컴파일러 백엔드.\n-자체 증명 보조기인 AnTT와 Lean으로 작성된 x86 및 Linux 정형 모델을 함께 제공.\nREADME에 명시된 이들의 핵심 철학은 다음과 같다.\n“LLM이 대부분의 코드를 작성하는 시대에 정확하고 안전한 소프트웨어 개발을 가능하게 하는 핵심 기술은 프로그램의 정형 검증이다.”\n아래는 요약\nhttps://github.com/anthropics/rattle/tree/main",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96616605b63ee54295b0f33a9c4d3c9aa59bbf97ca27d261d359cb1fd272cce2a1fbb338fc02f9ab841d278cb32",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96616605b63ee54295b0f33a9c4d3c9ab09bcf9c0c6f9680473ae0685b04c41c5fe4bbf67de0f15c840343fc9bb",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96616605b63ee54295b0f33a9c4d3c8fe0de7f9871f6fa94d91b894c1a11ef6e02dd392ccece2b2ab12e09a9310",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96616605b63ee54295b0f33a9c4d3c8fc5cbef92ae442dc1b38b8da64d64cc5d00aaeeb557cdeebfc408a2690a5",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96616605b63ee54295b0f33a9c4d3c8fd0aeef9e80422a08bfa09936b07dcb598078be615a322a2ed86465b2275",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96616605b63ee54295b0f33a9c4d3c8fb58ebf9c016405e5b51055c22304c9d9be9cd0ca77b4e642be9293a086d",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96616605b63ee54295b0f33a9c4d3c8f95aeaf9282188a11525844b24ed2818e4ae8479f048bc2b0ba7eb2842ea",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96616605b63ee54295b0f33a9c4d3c8f65ae6f92da989302a0be1319f3237eeb7360ee8511c804c873f0c72bcf1"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "thesingularity_b1004049304a",
+      "source": "디시 특이점이온다",
+      "category": "자작·프로젝트",
+      "title": "젬 공앱에 헬륨떴어",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1621494&exception_mode=recommend&page=1",
+      "author": "티바트바트",
+      "time": "2026-12-19 00:21:01",
+      "likes": "24",
+      "comments": "41",
+      "content": "근데 반중력에는 안뜸..\n반중력에도 헬륨 업뎃완료",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331dc848772ec8eefe7fa6c9aa0f67346727aa48f32c7b5fba32b40092d4cb59eec577a1cc983e078c98707",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331dc848772ec8eefe7fa6c9af2f074b97e8ee9de2c024e2c8d6a023d062bb905ed54e174106cdb8a2da1ac",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99b507c136939bf2a27504303ba9b7a982ea38331dc848772ec8eefe7fe319aa6a126fe0f9608b87ed4ab7d4c5569b0d0da4c3e7812926f13638c2ad8dca6"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "thesingularity_757f76545f27",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "이게 지피쨩 6.3 젖탱이임",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1621474&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-19 00:08:45",
+      "likes": "39",
+      "comments": "20",
+      "content": "이게아스트라임",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96651345dd57bc546c17960c8e8d2b37e38aae1df48ee450681642a7b3dcaff63cdd8740c69bb79aa5bb4",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96651345dd57bc546cb7930c8e985b37e38a0e811cd243b439a4362c43dd728c704a6bab4ec64ef0ba060"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "thesingularity_b5c389178c8f",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "대식좌) 디스토피아가 온다면 앤트로픽 때문",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1621469&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-19 00:06:41",
+      "likes": "50",
+      "comments": "22",
+      "content": "",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132e1f5fd3cb93bf34c090ca4b5ef41a900ad9799870d193473de9e116e4512b1430e7f5b3",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96651345dd57bc546c97930cfed87b37e3fabe88caf352534ca64bebbd86cb6f7c52973680986f61abc",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b57a7ebb8ac19da56e0ef46eb3cabe1fb96651345dd57bc546c979379ae9d3b37e3dace979f3bd73b1a00b309ad6fbaee8785c909945b2498052"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "cm_ai_9c46443c33b8",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클, 뮤즈 초대코드 입니다.",
+      "url": "https://www.clien.net/service/board/cm_ai/19310672?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 21:25",
+      "likes": "0",
+      "comments": "",
+      "content": "피클 초대코드\nhttps://pickle.com/i/4DXLYVLZLMXB\n뮤즈 초대코드\n나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: JB1Y8K\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "cm_ai_d9a5f752d530",
+      "source": "클리앙 AI당",
+      "category": "활용법·팁",
+      "title": "피클 및 뮤즈 Muse 추천 코드 공유합니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19310616?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 19:26",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요, 피클과 뮤즈 추천 코드 공유합니다.\n1. 피클 (Pickle) 초대 링크\n나만의 AI 에이전트, 피클에 초대해요. 피클에 가입하면 서로의 피클끼리 이야기할 수 있어요.\nhttps://pickle.com/i/BWHSPB4CZ752\n2. 뮤즈 (Muse) 추천 코드\n나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: K4C0D9\nhttps://muse.ai/join\n감사합니다!",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "cm_ai_18bcb070378b",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클, 뮤즈, 네이버 버드, 구글플로우 초대코드와 링크 공유합니다. 필요하신 분 편하",
+      "url": "https://www.clien.net/service/board/cm_ai/19310485?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 14:58",
+      "likes": "0",
+      "comments": "",
+      "content": "피클, 뮤즈, 네이버 버드, 구글플로우 초대코드와 링크 공유합니다. 필요하신 분 편하게 사용하세요!\n1. 피클(Pickle)\n- 초대링크:\nhttps://pickle.com/i/9KLPVXWFPGZF\n2. 뮤즈(Muse)\n- 초대코드: V87Q1W\n- 링크:\nhttps://muse.ai/join\n- 혜택: 가입 후 48시간 이내 설정에서 입력 시 10억 뮤즈 토큰 지급\n3. 네이버 버드 (AI 얼리버드)\n- 초대코드: BIRD-MLTG45RF\n- 링크:\nhttps://bird.naver.com/invite/BIRD-MLTG45RF\n- 혜택: 대기 명단 없이 즉시 시작(우선 입장) / 무료 이용(매일 새벽 4시 한도 초기화)\n- 소개: 쇼핑·예약·업무까지 먼저 챙기고 대신 처리하는 AI 에이전트\n4. 구글플로우 뮤직\n- 초대코드: C4Z7V7\n- 링크:\nhttps://www.flowmusic.app/invite/C4Z7V7\n- 혜택: 초대 링크 가입 시 무료 500 크레딧 지급(곡 생성·뮤직비디오 제작 가능)\n- 소개: 곡 생성·뮤직비디오 제작 가능",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "cm_ai_91c71693458e",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "미스트랄 5, 작은 쪽은 출력 100만 토큰에 0.3달러네요",
+      "url": "https://www.clien.net/service/board/cm_ai/19310474?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 14:32",
+      "likes": "0",
+      "comments": "",
+      "content": "API로 작업을 여러 번 돌리다 보면 답변 길어지는 것도 은근히 비용인데, 미스트랄 5 나노는 출력 100만 토큰에 0.30달러로 나왔네요. 입력은 같은 기준으로 0.105달러입니다. 정액 구독료가 아니라 사용량에 따라 붙는 API 요금이고요.\n17일 공개된 프리뷰로, 엔비디아와 함께 만든 나노와 플래시 두 가지입니다. 플래시는 입력 0.21달러, 출력 0.60달러라 나노의 두 배고, 둘 다 한 번에 다룰 수 있는 문맥 길이를 100만 토큰까지 지원한다고 합니다. 긴 문서를 넣을 수 있는 것과 그 안에서 필요한 내용을 잘 찾아내는 건 별개라 이 부분은 실제 평가가 더 나와야겠네요.\n가중치도 공개해서 직접 설치할 수 있습니다. 다만 나노가 GPU 한 장에서 돌아간다는 설명의 기준은 서버용 호퍼 GPU입니다. 이름에 나노가 붙어도 전체 크기는 약 950억 매개변수라 집에 있는 그래픽카드 한 장을 떠올리면 곤란하겠네요 ㅎㅎ.\n라이선스도 확인할 부분이 있습니다. 공개 모델이긴 하지만 수정된 MIT 계열이고, 모델 호스팅 업체나 일정 규모 이상 기업에는 별도 조건이 붙습니다. 업무 서비스에 넣을 분들은 다운로드가 된다는 것만 보고 바로 쓰기보다는 사용 조건부터 봐야겠습니다.\n문서 분류나 초안 작성처럼 반복해서 돌리는 일은 이 가격에 결과가 얼마나 안정적으로 나오는지가 관건일 듯합니다. 아직 프리뷰라 한국어 답변이나 도구 호출에서 어느 정도인지가 궁금하네요.",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "cm_ai_23d383b8b522",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 초대를 멈춰주세요!!",
+      "url": "https://www.clien.net/service/board/cm_ai/19310406?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 12:49",
+      "likes": "2",
+      "comments": "1",
+      "content": "뮤즈 초대장 공급자만 넘쳐나고 수요자는 거의 없습니다.\n아무도사용하지 않는 초대장은 이제 그만해주세요.\n그리고 초대는 초대 게시판으로",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "cm_ai_eac5f0cb7bc3",
+      "source": "클리앙 AI당",
+      "category": "자작·프로젝트",
+      "title": "muse 앱 실행시 나도 모르는 땅굴....",
+      "url": "https://www.clien.net/service/board/cm_ai/19310395?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 12:34",
+      "likes": "0",
+      "comments": "",
+      "content": "이런저런 테스트 중에 내 맥의 공개 도메인이 필요해서 Tailscale 을 설치하고 실행 했는데 난데없이 muse 가 보이더군요\nmacbook-air-m3 는 제가 필요해서 터널링 1개만 추가한건데 생각지도 못한 muse 가 왜 여기서 나와...\n누가 내 맥에 나도모르게 땅굴을 뚤어놓은 이 쌔한 느낌... 메타 털리면 뮤즈앱 설치한 모든 사람들의 PC도 다 털리는거 아닌가 하는 생각이 드네요...\n나만 특정 작업 중에 muse 가 생성 한걸까요? 확인들 해보세요",
+      "images": [
+        "https://edgio.clien.net/F01/2026/12/15887641/92e3cd30bca10.png?scale=width:740"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "news_ed85473dc27c",
+      "source": "클리앙 새소식",
+      "category": "자작·프로젝트",
+      "title": "OpenAI가 Dots를 지원하는 첫 Apple Watch용 ChatGPT 앱을 출시했습니다",
+      "url": "https://www.clien.net/service/board/news/19310446?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 14:00",
+      "likes": "0",
+      "comments": "3",
+      "content": "OpenAI가 Dots를 지원하는 첫 Apple Watch용 ChatGPT 앱을 출시했습니다\nOpenAI가 애플 워치용 첫 ChatGPT 앱을 출시했습니다.\n이제 시계 화면이나 맥 메뉴 바에서 Dot에 접근할 수 있습니다.\nhttps://twitter.com/ChatGPT/status/2133750211990425714\nhttps://twitter.com/ChatGPT/status/2133750213110321174\nhttps://twitter.com/ChatGPT/status/2133750214498587071\nhttps://twitter.com/ChatGPT/status/2133750215706571160",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "news_1bee8fee53ad",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "KAI, 장거리 저가 소모성 무인기(KAI-LUCAS) 기술검증 시작",
+      "url": "https://www.clien.net/service/board/news/19310344?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 11:31",
+      "likes": "0",
+      "comments": "",
+      "content": "KAI, 장거리 저가 소모성 무인기(KAI-LUCAS) 기술검증 시작\n- 기술검증 위한 시험비행 진행... 내년 초 엔진 탑재 시제기 초도비행 목표\n- 유·무인기 개발 경험으로 제작 단가 절감 및 대량 생산 기반 확보 추진\n□ 한국항공우주산업(주)(이하 KAI)가 장거리 저가 소모성 무인기(이하 KAI-LUCAS) 개발을 위해 제어검증기를 활용한 기술검증에 착수했다.\n□ KAI가 자체 개발 중인 KAI-LUCAS는 개전 초기 적 방공망에 대응하기 위한 장거리 타격 플랫폼이다. 회수를 전제로 하지 않는 소모성 무인기로 제작 단가를 낮추고 대량 생산이 가능하도록 개발하고 있다.\n‣ KAI-LUCAS는 장거리 비행과 표적 타격에 필요한 항법·유도 기능을 갖춘다. 또한, 모듈형으로 구성해 고객의 운용 요구에 따라 다양한 임무 장비를 선택적으로 적용할 수 있도록 개발할 계획이다.\n‣ 올해 7월 개발에 착수했으며, 2027년 1월 시제기 초도비행을 목표로 개발을 진행하고 있다.\n□ KAI는 제어검증기의 시험비행을 통해 기본 비행제어 성능과 비행 중 임무 수행 기능을 확인했다.\n‣ 제어검증기는 시제기와 같은 전장 3m, 전폭 2.6m 크기로 제작됐으며, 모터를 동력원으로 사용하고 지상 이착륙을 위한 랜딩기어를 장착했다.\n‣ KAI는 이번 시험 결과를 바탕으로 검증 범위를 넓혀 후속 임무 수행에 필요한 기능도 순차적으로 확인할 계획으로, 내년 초 엔진을 탑재한 시제기의 초도비행이 예정되어 있다.\n□ KAI는 군단급 정찰무인기 ‘송골매’를 시작으로 차기군단급무인기, 다목적 무인기(AAP), 공중발사무인기(ALE), 소형 다기능 모듈화 비행체(CMMAV)를 개발하며 무인기 체계종합 역량을 축적해 왔다.\n‣ 정찰무인기에서 유·무인 협업에 활용되는 다목적 무인기로 개발 영역을 넓혀 왔으며, 이번 장거리 저가 소모성 무인기 개발을 통해 다양한 운용 수요에 대응할 수 있는 무인기 제품군을 확대하고 있다.\n□ KAI 관계자는 “무인기는 임무에 필요한 성능을 갖추면서도 도입과 운용에 드는 비용을 낮추는 것이 중요하다“며 “그동안 유·무인기 개발 과정에서 쌓은 설계와 시험평가 경험을 바탕으로 성능과 가격 경쟁력을 함께 갖춘 플랫폼을 성공적으로 개발하겠다”고 말했다.",
+      "images": [
+        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/9e6BdNQgEyoekXzszhpldTmf.jpg"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "news_18e25f49f2be",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "​KAI, KF-21 체계개발사업 원가정산 완료",
+      "url": "https://www.clien.net/service/board/news/19310343?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 11:29",
+      "likes": "1",
+      "comments": "1",
+      "content": "KAI, KF-21 개발 사업 최종 금액 정산 - 디일렉(THE ELEC)\n최종으로 확정된 계약금은 6조6785억원이다. 기존 7조9210억원보다 15.7% 줄어든 수치다.\nKAI, KF-21 체계개발사업 원가정산 완료\n- 10년 6개월간 투입된 개발 비용 검증 및 최종 금액 확정\n- 17일 방사청 주관 정산원가 간담회 개최...정산 완료 기념 및 발전 방향 논의\n□ KAI(한국항공우주산업㈜)가 지난 7월 29일 종결 기념식을 통해 공식적으로 개발 성공을 알린 KF-21 체계개발사업의 원가정산을 완료했다고 밝혔다.\n‣ 원가정산 완료는 KF-21 체계개발사업의 약 10년 6개월간 실제 투입된 비용을 면밀히 검증해 최종 금액을 확정했다는 의미다.\n‣ KF-21 체계개발 주관업체인 KAI는 2015년 12월부터 10년 이상 사업을 수행하면서 비용 및 원가자료를 체계적으로 관리해 왔다.\n‣ 특히 최종 정산을 앞둔 최근 1년간 방위사업청, 참여업체, 회계법인 등과 긴밀히 협의하며 정산 자료 정리·분류부터 주요 쟁점 검토 및 합의까지 전 과정을 차질 없이 매듭지었다.\n□ 이와 관련해 17일 대전에서 방위사업청 주관으로 ‘KF-21 체계개발사업 정산원가 종료 간담회’가 열렸다.\n‣ 간담회에는 방위사업청 미래전력사업원가팀과 KAI를 비롯해 LIG D&A, 한화에어로스페이스, M&C솔루션, 퍼스텍 등 개발 참여업체 원가부서, 정산원가 산정을 담당한 태성회계법인 관계자가 참석해 원가정산 완료를 기념하고 향후 발전 방향을 논의했다.\n‣ 참석자들은 KF-21 원가정산 추진 경험과 노하우를 공유하고, ▲원가자료 관리 ▲원가산정 기준 ▲정산업무 수행절차 등 실무 과정에서 식별된 제도적 보완사항과 업체 건의사항을 폭넓게 논의했다. 아울러 향후 대형 무기체계 연구개발 사업의 원활한 정산을 뒷받침할 방산원가 제도개선 방향에 대해서도 의견을 모았다.\n‣ 방위사업청 미래전력사업원가팀 박경숙 팀장은 “이번 KF-21 체계개발사업 정산과정에서 축적된 경험과 지식은 방산원가분야의 소중한 자산으로 향후 제도개선에 적극 활용하겠다”고 밝혔다.\n‣ KAI 원가관리실 전영명 실장은 “장기간 진행된 체계개발사업의 원가정산이 마무리된 것을 뜻깊게 생각하며, 정산 과정에서 보여준 방위사업청과 유관기관 모두의 협조에 감사드린다. 앞으로도 정부와 업체 간 지속적인 소통과 협력을 통해 방산원가분야가 상생발전 하도록 함께 노력하겠다”고 화답하였다.\n한국항공우주/단일판매ㆍ공급계약체결/2026.12.17\n정정신고(보고)\n정정일자\n2026-12-17\n1. 정정관련 공시서류\n단일판매ㆍ공급계약체결\n2. 정정관련 공시서류제출일\n2015-12-28\n3. 정정사유\n수정계약 체결(원가정산 결과 반영)\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역\n- 계약금액(원)\n7,921,000,000,000\n6,678,521,121,920\n2. 계약내역\n- 매출액대비(%)\n342.2\n288.5\n5. 계약기간\n- 종료일\n-\n2026-06-30\n9. 기타 투자판단과 관련한 중요사항\n마. 상기의 내용은 향후 진행상황에 따라 변경될 수 있으며, 변경이 생길 경우 재공시 하겠음.\n(삭제)\n9. 기타 투자판단과 관련한 중요사항\n바. 본 사업은 일반개산계약으로 계약기간 종료일(2026-06-30) 이후 방사청 원가정산 등을 통해 계약금액이 확정됨.\n마. 본 사업은 일반개산계약으로 계약기간 종료일(2026-06-30) 이후 방사청 원가정산 등을 통해 계약금액이 확정됨.(수정계약 체결일: 2026-12-15)\n-\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n상품공급\n- 체결계약명\n한국형전투기(KF-X) 체계개발사업 계약\n2. 계약내역\n계약금액(원)\n6,678,521,121,920\n최근매출액(원)\n2,314,883,595,002\n매출액대비(%)\n288.5\n대규모법인여부\n해당\n3. 계약상대\n대한민국 방위사업청\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n대한민국\n5. 계약기간\n시작일\n2015-12-28\n종료일\n2026-06-30\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n-\n7. 계약(수주)일자\n2015-12-28\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n가. 본 사업은 한국 공군의 노후 전투기(F-4, F-5)를 대체하고, 미래 전장 환경에 적합한 성능을 갖춘 한국형전투기를 개발하여 납품하는 사업임.\n나. 전체 개발비용(계약금액) 중 인도네시아 정부 분담금이 6,000억원으로 조정되고 부족재원은 한국정부와 당사를 포함한 국내업체가 분담함.\n다. 상기 2항의 계약금액은 관급전환(FMS무장, AESA레이더)을 제외한 금액이며, 부가가치세 포함 금액임.\n라. 상기 2항의 최근 매출액은 2014년 연결기준 금액임.\n마. 본 사업은 일반개산계약으로 계약기간 종료일(2026-06-30) 이후 방사청 원가정산 등을 통해 계약금액이 확정됨.(수정계약 체결일: 2026-12-15)\n※ 관련공시\n2011-07-26 기타 경영사항(자율공시)\n2015-03-30 기타 경영사항(자율공시)\n2015-12-28 단일판매ㆍ공급계약체결\n2026-06-09 단일판매ㆍ공급계약체결\n2026-06-30 단일판매ㆍ공급계약체결",
+      "images": [
+        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/4zFp638joc3E8M2zjHhd4cbC.jpg",
+        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/iDjdgg9O4gprfGDt5p99.jpg"
+      ],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "news_2bcb0411f89f",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독] 전기차 가상 엔진음, 재미 넘어 안전으로…현대모비스, AI로 소리 바꾼다",
+      "url": "https://www.clien.net/service/board/news/19310339?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 11:25",
+      "likes": "0",
+      "comments": "6",
+      "content": "[단독] 전기차 가상 엔진음, 재미 넘어 안전으로…현대모비스, AI로 소리 바꾼다\n심박수·표정·혈색까지 읽어 운전자 파악\n소리 무뎌지면 높낮이·크기 바꿔 사고 예방\n전기차 안전 경고, 보행자에서 운전자로 진화",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "news_938e8f249f81",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독] 쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았다",
+      "url": "https://www.clien.net/service/board/news/19310337?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 11:25",
+      "likes": "0",
+      "comments": "1",
+      "content": "[단독] 쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았다\n부정 예약 의심 사례 속출\n위반 땐 경고 없이 이용 정지\n“공정한 예약 기회 보호”",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "news_6aeaa9e0f39e",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "현대차그룹, 새만금 AI 데이터센터· 태양광 발전 투자협약 체결",
+      "url": "https://www.clien.net/service/board/news/19310309?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-18 10:49",
+      "likes": "0",
+      "comments": "",
+      "content": "글로벌 투자 유치로 AI 데이터센터 사업비 10조 원으로 확대\n현대차그룹, 새만금 AI 데이터센터· 태양광 발전 투자협약 체결\n- 18일 정부세종청사서 새만금 AI 데이터센터 및 태양광 발전 1단계 투자협약식\n… 올 2월 포괄적 투자 MOU의 후속 협약… 투자 규모, 입지, 일정, 기관별 역할 등 구체화\n- 정부 및 글로벌 테크 기업 등 파트너십 바탕으로 새만금 AI 밸리 프로젝트 가속도\n- ▲ AI 데이터센터 : 새만금 AI 밸리 첫 사업으로 내년 3월 착공해 ’29년 서비스 개시\n… 로봇 · 자율주행 · 제조 AI 등 피지컬 AI 및 연구개발 분야 역량 고도화의 핵심 거점\n- ▲ 태양광 발전 : 200MW 규모 1단계 사업에 3,442억 원 투자… ’27년 4분기 착공\n… 향후 기가와트(GW)급으로 개발해 새만금 AI 밸리 내 주요 시설에 청정에너지 공급\n- 로봇 제조 공장·수전해 플랜트·AI 수소 시티 등 연계 프로젝트도 단계별 일정 따라 추진\n현대자동차그룹이 새만금개발청, 전북특별자치도, 군산시, 한국농어촌공사 등 관계 기관과 새만금 AI 밸리 핵심 프로젝트인 AI 데이터센터 및 태양광 발전 세부 투자협약을 체결하며 사업을 본격화했다.\n이번 협약은 지난 2월 현대차그룹이 정부 및 지자체와 체결했던 ‘새만금 로봇·수소 첨단산업 육성 및 AI 수소시티 조성을 위한 투자양해각서(MOU)’의 후속 조치다. AI 데이터센터 건립, GPU 인프라 서비스(GPUaaS) 사업, 200MW 규모 1단계 태양광 발전 사업 등의 구체적 투자 규모와 입지, 추진 일정을 비롯해 부지 공급과 인허가 등 관계 기관별 지원 역할을 구체화했다.\n18일 정부세종청사에서 열린 협약식에는 한성숙 국무총리, 이원택 전북특별자치 도지사, 김이탁 국토교통부1차관, 강감찬 산업통상부 산업정책실장, 문성요 새만금 개발청장, 김재준 군산시장, 김인중 한국농어촌공사 사장, 나경균 새만금개발공사 사장 등 주요 인사들이 참석했다.\n현대차그룹에서는 장재훈 부회장과 최서호 RH 사업기획담당 전무, HMG AI 데이터센터 박상준 대표이사, HMG AI 팩토리 권혁민 대표이사, RH1단계새만금태양광 박민수 대표이사 등 사업별 특수목적법인 대표들이 협약식에 자리했다. 협약에 앞서 한성숙 국무총리와 장재훈 부회장은 사전 환담을 가졌다.\n■ AI 데이터센터 건립 · GPUaaS 서비스 투자… 약 10조 원 규모로 내년 3월 착공\n현대차그룹은 새만금 AI 데이터센터와 관련해 데이터센터 건립과 GPU 인프라 기반 연산 서비스(GPUaaS) 사업에 대한 투자협약을 각각 체결했다.\n협약에 따라 그룹의 특수목적법인 ‘HMG AI 데이터센터’는 새만금 국가산업단지 내 하이퍼 스케일 데이터센터를 건립 및 운영하고, ‘HMG AI 팩토리’는 AI 학습에 필요한 고성능 연산 자원 및 이를 활용한 서비스를 제공한다.\n새만금개발청은 부지 공급과 인허가를 지원하고, 전북특별자치도와 군산시는 관계 법령과 조례에 따라 행정, 재정적 지원에 협력한다. 한국농어촌공사는 부지 공급과 기반시설 마련에 필요한 업무를 지원한다.\n이번 협약을 바탕으로 현대차그룹은 관계 기관 인허가 및 기반시설 협의를 거쳐 2027년 3월 AI 데이터센터를 착공할 계획이며 2029년 완공 및 정식 서비스 개시에 나선다는 목표다.\nAI 데이터센터는 현대차그룹의 자율주행·로봇·제조 AI 등 피지컬 AI 핵심 기술 내재화 및 연구개발 역량 고도화의 거점이다. 레벨 4 이상 자율주행 구현을 위해 방대한 주행 데이터와 가상 시뮬레이터 합성 데이터를 끊임없이 학습하고, 디지털 트윈 환경 속에서 피지컬 AI 구현을 위한 고난도 로봇 행동 모델을 집중 훈련한다.\n차량 연구개발 과정 역시 초기 디자인 구상부터 가상 충돌 시험, 공기역학 해석, 배터리 열관리 등 각 엔지니어링 단계마다 고성능 AI를 활용함으로써 연구원들의 단순 반복 업무를 줄이고, 개발 효율과 품질도 크게 향상시킬 수 있다.\n현대차그룹은 AI 데이터센터의 안정적인 인프라 구축과 경쟁력 극대화를 위해 정책금융기관 및 글로벌 빅테크 기업 등과의 협력도 논의하고 있다.\n특히 지난달 AI 데이터센터에 대한 국민성장펀드 지원 결정에 이어 최근 글로벌 투자 유치가 최종 결정되며 AI 데이터센터의 총 투자 규모는 5조 8천억 원에서 10조 원으로 확대됐다.\n10조 원은 데이터센터 건립과 전기·냉각 등 기반시설 조성, 대규모 연산 인프라 구축 등을 모두 더한 종합 사업비로, 이에 따른 현대차그룹 새만금 AI 밸리 프로젝트의 전체 투자 규모 역시 확대가 예상된다.\n■ 200MW 규모 1단계 태양광 발전 시설 투자… 장기적으로 기가와트 급으로 확대\n현대차그룹은 새만금 AI 밸리 주요 시설에 필요 전력을 공급하기 위한 태양광 발전 건립에도 속도를 낸다.\n그룹의 태양광 특수목적법인 ‘RH1단계새만금태양광’은 3,442억 원을 투자해 2027년 12월 착공, 2029년 말 완공을 목표로 새만금 지역에 200MW 규모의 태양광 발전 시설을 구축한다.\n새만금개발청과 새만금개발공사는 부지 확보와 이용 및 전력계통 확보 등을 위해 필요한 절차를 지원하고, 전북특별자치도와 군산시는 관련 법령과 조례에 따른 행정적 지원 등을 제공한다.\n태양광 발전 시설에서 생산된 전력은 AI 데이터센터 등 새만금 AI 밸리 주요 시설에 공급된다. 이를 통해 주요 시설의 안정적 에너지 공급 기반을 마련하고, 사용 전력의 100%를 재생에너지로 전환하는 RE100 이행 가속화에도 기여할 수 있을 것으로 기대된다.\n현대차그룹은 이번 협약 대상인 1단계 200MW를 시작으로, 향후 기가와트(GW) 급 태양광 발전 개발을 단계적으로 추진한다. 이를 위한 사업 규모와 부지 면적, 구체적 사업 일정 등은 관계 기관과 협의할 예정이다.\n■ 차질 없는 프로젝트 추진으로 미래 첨단 생태계 구축… 맞춤형 인재 양성도 지원\n현대차그룹은 AI 데이터센터와 태양광 발전을 시작으로 수전해 플랜트, 로봇 제조 클러스터, AI 수소 시티 등 미래 첨단 생태계 구축을 위한 새만금 AI 밸리 프로젝트의 연계 사업도 차질 없이 추진한다.\n새만금 지역 풍부한 재생에너지를 활용해 대규모 청정 수소를 생산하는 ‘수전해 플랜트’는 사업성 고도화와 전략적 파트너십 구축을 거쳐 2027년 이후 착공할 예정이다. 세계 최고 수준의 제조 역량을 고객 맞춤형 로보틱스 기술로 확대 구현할 로봇 제조 클러스터와 친환경 수요응답형 교통(DRT) 등 AI 수소 시티 사업도 단계별 일정에 맞춰 구체화되고 있다.\n현대차그룹은 새만금 AI 밸리 투자의 실행력과 지속가능성을 높이기 위해 미래 핵심 산업을 이끌어갈 맞춤형 인재 양성에도 힘을 쏟고 있다. 이를 위해 지난 7월 전북특별자치도, 전북대와 체결한 업무협약을 바탕으로 AI·로봇·수소 에너지 분야 계약학과 신설을 추진하고, 산업 현장 수요를 반영한 공동연구 과제를 발굴 중이다.\n또한 지역 내 첨단산업 생태계 대전환과 신규 일자리 창출을 통해 혁신 역량을 보유한 우수 인재들의 지역 정착을 적극 지원함으로써, 새만금을 첨단 산업과 지역이 함께 호흡하며 성장하는 미래 산업 거점으로 조성하고, 전북 지역 및 국가 경제에 기여할 방침이다.\n현대차그룹 관계자는 “이번 투자협약은 지난 2월 발표한 새만금 투자 구상이 AI 데이터센터와 태양광 발전을 시작으로 본궤도에 올랐음을 알리는 신호탄”이라며 “관계 기관과의 긴밀한 협력을 바탕으로 새만금 AI 밸리 프로젝트를 속도감 있게 추진해 대한민국의 미래 산업 혁신성장거점으로 육성하겠다”고 말했다.",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "ruli_ai_ca4433bd34c3",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "AI 영상으로 기업가치 '150억달러' 노린다…힉스필드의 성장 전략",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361475",
+      "author": "",
+      "time": "2026-12-19 01:03",
+      "likes": "",
+      "comments": "",
+      "content": "AI 영상 플랫폼 힉스필드가 전문 창작자와 기업 고객을 공략하며 성장하고 있다. 기업 고객이 매출의 60%를 차지하며, 최근 150억달러의 기업가치로 추가 투자 유치를 추진하는 것으로 알려졌다.",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "ruli_ai_3e72735acba3",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361473",
+      "author": "",
+      "time": "2026-12-19 00:29",
+      "likes": "",
+      "comments": "",
+      "content": "수주 걸리던 분석도 수분 만에",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "ruli_ai_a8e00cdae14a",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "AI 에이전트 3개가 동시에 코딩…오픈소스 '오르카' 주목",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361468",
+      "author": "",
+      "time": "2026.12.18",
+      "likes": "",
+      "comments": "",
+      "content": "오픈소스 개발환경 오르카는 여러 AI 에이전트를 병렬 실행하고 PC·원격 서버·스마트폰에서 작업을 이어가도록 설계됐다. 개발자가 구독한 AI 도구를 묶어 쓰는 구조로, 채팅·터미널 전환과 모바일 연동도 지원한다.",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "ruli_ai_52fd85bb8442",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "유럽 AI 자존심 미스트랄, 中 모델에 도전장…저비용·고성능 모델 2종 ...",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361465",
+      "author": "",
+      "time": "2026.12.18",
+      "likes": "",
+      "comments": "",
+      "content": "미스트랄이 오픈웨이트 AI 모델 '미스트랄 나노'와 '미스트랄 플래시 5'를 공개했다. 저비용·고속 구동을 앞세워 중국 오픈 모델과의 경쟁에 나섰다.",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "ruli_ai_4c81385bce34",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "패러독스, 전 직원 AI 강제 \"안 쓰면 이유 설명하라\"",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361451",
+      "author": "",
+      "time": "2026.12.18",
+      "likes": "",
+      "comments": "",
+      "content": "전략게임 명가 패러독스 인터랙티브가 전 직원에게 생성형 AI 사용을 사실상 의무화하고, 이를 따르지 않으면 불이익이 있을 수 있다는 입장까지 내비쳐 반발이 일고 있다.",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
+    {
+      "id": "ruli_ai_572cd386422c",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션'...",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361450",
+      "author": "",
+      "time": "2026.12.18",
+      "likes": "",
+      "comments": "",
+      "content": "",
+      "images": [],
+      "collected_at": "2026-12-19T04:21:47+09:00"
+    },
     {
       "id": "thesingularity_dedc3cd7e604",
       "source": "디시 특이점이온다",
@@ -25,7 +428,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219aa526a3aba08f4f2aeaba615c2785644a56126aadbfa31685fdb475a0b222dabac281302938d0df25db1",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219aa526a3aba08f4f2aeaaa642cf7ce6ba5dbba0ca524caab8bf4af2d991f0f8684310867499b11aa7f61a"
       ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_5b30c8c99ad8",
@@ -46,7 +450,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219c73d6b6ae902f5fdfabfba44ce7c9c145d6c7a673e0d4793b5339ad23085f879bdea38edfcae2f57ae",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219c73d6b6ae902f5fdfabfb919977f7a93c246396be00b9f15752f3ace0870f7da11c7584297484e9b65"
       ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_65cf00d907ea",
@@ -60,7 +465,8 @@
       "comments": "23",
       "content": "낙서무쌍 만들었던 특붕인데 이젠 현실에서 즐기고 있다 ㅇㅇ",
       "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_e6f739394cb5",
@@ -76,7 +482,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219c73d6b6ae902f5f8f8bfb344c27b6133c064d2011e6fe6b416282f6e6393c96e22ffe37491700833c8"
       ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_fae5d753cbe8",
@@ -92,7 +499,8 @@
       "images": [
         "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658ea2670533b35490cc266f07671eb7dca04e4624a93b7f06bc7b34168bbf9b40de0b17530cb98356490c3f59aa0"
       ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_56c47a8862e3",
@@ -115,7 +523,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219aa526a3aba08f4f2a8f6a612c67f3aea7350cdbb7a468265f5a46e7a5da93dfe89390f5bab09fd2ec6a4",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219aa526a3aba08f4f2a8f6a617c220bc1a29513e9be490891e6b9cb7a9e547df9ef3d2d6b6fa2e1d12e2cb"
       ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_07a8080104ad",
@@ -138,7 +547,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219aa526a3aba08f4f2a9f0a645c27b93ef417ab3b5d2a63cce70680b22a49c68ee91cdd311dd4f472ecbc2",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46f99a5015078d834798a90a1a2646878a5912f23219aa526a3aba08f4f2a9f1a611957adc0eba745af477d3884668ee99f4c4b6dd30dfda951c5577288834f6"
       ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_a65aae0cbc46",
@@ -152,266 +562,8 @@
       "comments": "24",
       "content": "https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf\n스탠퍼드대 찰스 존스 교수 등 세계적인 경제학자들과 앤트로픽 연구진이 논문을 하나 발표했음.\n제목은 '재귀적 자기개선과 ai 발전속도'\n3줄요약\n1. 주요변수값을 다르게 설정해 총 216가지 시나리오를 설정함\n2. 참고로 해당 모형에서는 현재 ai의 재귀적 자기개선 효과를 약하게 잡았고, 발전된 ai자원의 재투자효과도 제외함.\n3. 이처럼 상당히 보수적인 가정에도 불구하고, 시나리오 절반 이상에서 2028년 말까지 전 분야에 있어 인간전문가를 능가하는 초인적인 ai가 등장하는 결과가 도출\n한줄요약\n발전속도를 인위적으로 조절하지 않을 경우, 2028년 말까지 ai가 코딩 수학뿐 아니라 의학 생물학 물리학 등 대다수 지적 영역에서 최고 수준의 인간을 훨씬 뛰어넘을 가능성이 절반을 넘게 됨.\n간단요약-길어봤자 이제 2년남음",
       "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "cm_ai_9c46443c33b8",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클, 뮤즈 초대코드 입니다.",
-      "url": "https://www.clien.net/service/board/cm_ai/19310672?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 21:25",
-      "likes": "0",
-      "comments": "",
-      "content": "피클 초대코드\nhttps://pickle.com/i/4DXLYVLZLMXB\n뮤즈 초대코드\n나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: JB1Y8K\nhttps://muse.ai/join",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "cm_ai_d9a5f752d530",
-      "source": "클리앙 AI당",
-      "category": "활용법·팁",
-      "title": "피클 및 뮤즈 Muse 추천 코드 공유합니다",
-      "url": "https://www.clien.net/service/board/cm_ai/19310616?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 19:26",
-      "likes": "0",
-      "comments": "",
-      "content": "안녕하세요, 피클과 뮤즈 추천 코드 공유합니다.\n1. 피클 (Pickle) 초대 링크\n나만의 AI 에이전트, 피클에 초대해요. 피클에 가입하면 서로의 피클끼리 이야기할 수 있어요.\nhttps://pickle.com/i/BWHSPB4CZ752\n2. 뮤즈 (Muse) 추천 코드\n나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: K4C0D9\nhttps://muse.ai/join\n감사합니다!",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "cm_ai_18bcb070378b",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클, 뮤즈, 네이버 버드, 구글플로우 초대코드와 링크 공유합니다. 필요하신 분 편하",
-      "url": "https://www.clien.net/service/board/cm_ai/19310485?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 14:58",
-      "likes": "0",
-      "comments": "",
-      "content": "피클, 뮤즈, 네이버 버드, 구글플로우 초대코드와 링크 공유합니다. 필요하신 분 편하게 사용하세요!\n1. 피클(Pickle)\n- 초대링크:\nhttps://pickle.com/i/9KLPVXWFPGZF\n2. 뮤즈(Muse)\n- 초대코드: V87Q1W\n- 링크:\nhttps://muse.ai/join\n- 혜택: 가입 후 48시간 이내 설정에서 입력 시 10억 뮤즈 토큰 지급\n3. 네이버 버드 (AI 얼리버드)\n- 초대코드: BIRD-MLTG45RF\n- 링크:\nhttps://bird.naver.com/invite/BIRD-MLTG45RF\n- 혜택: 대기 명단 없이 즉시 시작(우선 입장) / 무료 이용(매일 새벽 4시 한도 초기화)\n- 소개: 쇼핑·예약·업무까지 먼저 챙기고 대신 처리하는 AI 에이전트\n4. 구글플로우 뮤직\n- 초대코드: C4Z7V7\n- 링크:\nhttps://www.flowmusic.app/invite/C4Z7V7\n- 혜택: 초대 링크 가입 시 무료 500 크레딧 지급(곡 생성·뮤직비디오 제작 가능)\n- 소개: 곡 생성·뮤직비디오 제작 가능",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "cm_ai_91c71693458e",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "미스트랄 5, 작은 쪽은 출력 100만 토큰에 0.3달러네요",
-      "url": "https://www.clien.net/service/board/cm_ai/19310474?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 14:32",
-      "likes": "0",
-      "comments": "",
-      "content": "API로 작업을 여러 번 돌리다 보면 답변 길어지는 것도 은근히 비용인데, 미스트랄 5 나노는 출력 100만 토큰에 0.30달러로 나왔네요. 입력은 같은 기준으로 0.105달러입니다. 정액 구독료가 아니라 사용량에 따라 붙는 API 요금이고요.\n17일 공개된 프리뷰로, 엔비디아와 함께 만든 나노와 플래시 두 가지입니다. 플래시는 입력 0.21달러, 출력 0.60달러라 나노의 두 배고, 둘 다 한 번에 다룰 수 있는 문맥 길이를 100만 토큰까지 지원한다고 합니다. 긴 문서를 넣을 수 있는 것과 그 안에서 필요한 내용을 잘 찾아내는 건 별개라 이 부분은 실제 평가가 더 나와야겠네요.\n가중치도 공개해서 직접 설치할 수 있습니다. 다만 나노가 GPU 한 장에서 돌아간다는 설명의 기준은 서버용 호퍼 GPU입니다. 이름에 나노가 붙어도 전체 크기는 약 950억 매개변수라 집에 있는 그래픽카드 한 장을 떠올리면 곤란하겠네요 ㅎㅎ.\n라이선스도 확인할 부분이 있습니다. 공개 모델이긴 하지만 수정된 MIT 계열이고, 모델 호스팅 업체나 일정 규모 이상 기업에는 별도 조건이 붙습니다. 업무 서비스에 넣을 분들은 다운로드가 된다는 것만 보고 바로 쓰기보다는 사용 조건부터 봐야겠습니다.\n문서 분류나 초안 작성처럼 반복해서 돌리는 일은 이 가격에 결과가 얼마나 안정적으로 나오는지가 관건일 듯합니다. 아직 프리뷰라 한국어 답변이나 도구 호출에서 어느 정도인지가 궁금하네요.",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "cm_ai_23d383b8b522",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "뮤즈 초대를 멈춰주세요!!",
-      "url": "https://www.clien.net/service/board/cm_ai/19310406?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 12:49",
-      "likes": "2",
-      "comments": "1",
-      "content": "뮤즈 초대장 공급자만 넘쳐나고 수요자는 거의 없습니다.\n아무도사용하지 않는 초대장은 이제 그만해주세요.\n그리고 초대는 초대 게시판으로",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "cm_ai_eac5f0cb7bc3",
-      "source": "클리앙 AI당",
-      "category": "자작·프로젝트",
-      "title": "muse 앱 실행시 나도 모르는 땅굴....",
-      "url": "https://www.clien.net/service/board/cm_ai/19310395?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 12:34",
-      "likes": "0",
-      "comments": "",
-      "content": "이런저런 테스트 중에 내 맥의 공개 도메인이 필요해서 Tailscale 을 설치하고 실행 했는데 난데없이 muse 가 보이더군요\nmacbook-air-m3 는 제가 필요해서 터널링 1개만 추가한건데 생각지도 못한 muse 가 왜 여기서 나와...\n누가 내 맥에 나도모르게 땅굴을 뚤어놓은 이 쌔한 느낌... 메타 털리면 뮤즈앱 설치한 모든 사람들의 PC도 다 털리는거 아닌가 하는 생각이 드네요...\n나만 특정 작업 중에 muse 가 생성 한걸까요? 확인들 해보세요",
-      "images": [
-        "https://edgio.clien.net/F01/2026/12/15887641/92e3cd30bca10.png?scale=width:740"
-      ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "news_ed85473dc27c",
-      "source": "클리앙 새소식",
-      "category": "자작·프로젝트",
-      "title": "OpenAI가 Dots를 지원하는 첫 Apple Watch용 ChatGPT 앱을 출시했습니다",
-      "url": "https://www.clien.net/service/board/news/19310446?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 14:00",
-      "likes": "0",
-      "comments": "3",
-      "content": "OpenAI가 Dots를 지원하는 첫 Apple Watch용 ChatGPT 앱을 출시했습니다\nOpenAI가 애플 워치용 첫 ChatGPT 앱을 출시했습니다.\n이제 시계 화면이나 맥 메뉴 바에서 Dot에 접근할 수 있습니다.\nhttps://twitter.com/ChatGPT/status/2133750211990425714\nhttps://twitter.com/ChatGPT/status/2133750213110321174\nhttps://twitter.com/ChatGPT/status/2133750214498587071\nhttps://twitter.com/ChatGPT/status/2133750215706571160",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "news_1bee8fee53ad",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "KAI, 장거리 저가 소모성 무인기(KAI-LUCAS) 기술검증 시작",
-      "url": "https://www.clien.net/service/board/news/19310344?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 11:31",
-      "likes": "0",
-      "comments": "",
-      "content": "KAI, 장거리 저가 소모성 무인기(KAI-LUCAS) 기술검증 시작\n- 기술검증 위한 시험비행 진행... 내년 초 엔진 탑재 시제기 초도비행 목표\n- 유·무인기 개발 경험으로 제작 단가 절감 및 대량 생산 기반 확보 추진\n□ 한국항공우주산업(주)(이하 KAI)가 장거리 저가 소모성 무인기(이하 KAI-LUCAS) 개발을 위해 제어검증기를 활용한 기술검증에 착수했다.\n□ KAI가 자체 개발 중인 KAI-LUCAS는 개전 초기 적 방공망에 대응하기 위한 장거리 타격 플랫폼이다. 회수를 전제로 하지 않는 소모성 무인기로 제작 단가를 낮추고 대량 생산이 가능하도록 개발하고 있다.\n‣ KAI-LUCAS는 장거리 비행과 표적 타격에 필요한 항법·유도 기능을 갖춘다. 또한, 모듈형으로 구성해 고객의 운용 요구에 따라 다양한 임무 장비를 선택적으로 적용할 수 있도록 개발할 계획이다.\n‣ 올해 7월 개발에 착수했으며, 2027년 1월 시제기 초도비행을 목표로 개발을 진행하고 있다.\n□ KAI는 제어검증기의 시험비행을 통해 기본 비행제어 성능과 비행 중 임무 수행 기능을 확인했다.\n‣ 제어검증기는 시제기와 같은 전장 3m, 전폭 2.6m 크기로 제작됐으며, 모터를 동력원으로 사용하고 지상 이착륙을 위한 랜딩기어를 장착했다.\n‣ KAI는 이번 시험 결과를 바탕으로 검증 범위를 넓혀 후속 임무 수행에 필요한 기능도 순차적으로 확인할 계획으로, 내년 초 엔진을 탑재한 시제기의 초도비행이 예정되어 있다.\n□ KAI는 군단급 정찰무인기 ‘송골매’를 시작으로 차기군단급무인기, 다목적 무인기(AAP), 공중발사무인기(ALE), 소형 다기능 모듈화 비행체(CMMAV)를 개발하며 무인기 체계종합 역량을 축적해 왔다.\n‣ 정찰무인기에서 유·무인 협업에 활용되는 다목적 무인기로 개발 영역을 넓혀 왔으며, 이번 장거리 저가 소모성 무인기 개발을 통해 다양한 운용 수요에 대응할 수 있는 무인기 제품군을 확대하고 있다.\n□ KAI 관계자는 “무인기는 임무에 필요한 성능을 갖추면서도 도입과 운용에 드는 비용을 낮추는 것이 중요하다“며 “그동안 유·무인기 개발 과정에서 쌓은 설계와 시험평가 경험을 바탕으로 성능과 가격 경쟁력을 함께 갖춘 플랫폼을 성공적으로 개발하겠다”고 말했다.",
-      "images": [
-        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/9e6BdNQgEyoekXzszhpldTmf.jpg"
-      ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "news_18e25f49f2be",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "​KAI, KF-21 체계개발사업 원가정산 완료",
-      "url": "https://www.clien.net/service/board/news/19310343?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 11:29",
-      "likes": "1",
-      "comments": "1",
-      "content": "KAI, KF-21 개발 사업 최종 금액 정산 - 디일렉(THE ELEC)\n최종으로 확정된 계약금은 6조6785억원이다. 기존 7조9210억원보다 15.7% 줄어든 수치다.\nKAI, KF-21 체계개발사업 원가정산 완료\n- 10년 6개월간 투입된 개발 비용 검증 및 최종 금액 확정\n- 17일 방사청 주관 정산원가 간담회 개최...정산 완료 기념 및 발전 방향 논의\n□ KAI(한국항공우주산업㈜)가 지난 7월 29일 종결 기념식을 통해 공식적으로 개발 성공을 알린 KF-21 체계개발사업의 원가정산을 완료했다고 밝혔다.\n‣ 원가정산 완료는 KF-21 체계개발사업의 약 10년 6개월간 실제 투입된 비용을 면밀히 검증해 최종 금액을 확정했다는 의미다.\n‣ KF-21 체계개발 주관업체인 KAI는 2015년 12월부터 10년 이상 사업을 수행하면서 비용 및 원가자료를 체계적으로 관리해 왔다.\n‣ 특히 최종 정산을 앞둔 최근 1년간 방위사업청, 참여업체, 회계법인 등과 긴밀히 협의하며 정산 자료 정리·분류부터 주요 쟁점 검토 및 합의까지 전 과정을 차질 없이 매듭지었다.\n□ 이와 관련해 17일 대전에서 방위사업청 주관으로 ‘KF-21 체계개발사업 정산원가 종료 간담회’가 열렸다.\n‣ 간담회에는 방위사업청 미래전력사업원가팀과 KAI를 비롯해 LIG D&A, 한화에어로스페이스, M&C솔루션, 퍼스텍 등 개발 참여업체 원가부서, 정산원가 산정을 담당한 태성회계법인 관계자가 참석해 원가정산 완료를 기념하고 향후 발전 방향을 논의했다.\n‣ 참석자들은 KF-21 원가정산 추진 경험과 노하우를 공유하고, ▲원가자료 관리 ▲원가산정 기준 ▲정산업무 수행절차 등 실무 과정에서 식별된 제도적 보완사항과 업체 건의사항을 폭넓게 논의했다. 아울러 향후 대형 무기체계 연구개발 사업의 원활한 정산을 뒷받침할 방산원가 제도개선 방향에 대해서도 의견을 모았다.\n‣ 방위사업청 미래전력사업원가팀 박경숙 팀장은 “이번 KF-21 체계개발사업 정산과정에서 축적된 경험과 지식은 방산원가분야의 소중한 자산으로 향후 제도개선에 적극 활용하겠다”고 밝혔다.\n‣ KAI 원가관리실 전영명 실장은 “장기간 진행된 체계개발사업의 원가정산이 마무리된 것을 뜻깊게 생각하며, 정산 과정에서 보여준 방위사업청과 유관기관 모두의 협조에 감사드린다. 앞으로도 정부와 업체 간 지속적인 소통과 협력을 통해 방산원가분야가 상생발전 하도록 함께 노력하겠다”고 화답하였다.\n한국항공우주/단일판매ㆍ공급계약체결/2026.12.17\n정정신고(보고)\n정정일자\n2026-12-17\n1. 정정관련 공시서류\n단일판매ㆍ공급계약체결\n2. 정정관련 공시서류제출일\n2015-12-28\n3. 정정사유\n수정계약 체결(원가정산 결과 반영)\n4. 정정사항\n정정항목\n정정전\n정정후\n2. 계약내역\n- 계약금액(원)\n7,921,000,000,000\n6,678,521,121,920\n2. 계약내역\n- 매출액대비(%)\n342.2\n288.5\n5. 계약기간\n- 종료일\n-\n2026-06-30\n9. 기타 투자판단과 관련한 중요사항\n마. 상기의 내용은 향후 진행상황에 따라 변경될 수 있으며, 변경이 생길 경우 재공시 하겠음.\n(삭제)\n9. 기타 투자판단과 관련한 중요사항\n바. 본 사업은 일반개산계약으로 계약기간 종료일(2026-06-30) 이후 방사청 원가정산 등을 통해 계약금액이 확정됨.\n마. 본 사업은 일반개산계약으로 계약기간 종료일(2026-06-30) 이후 방사청 원가정산 등을 통해 계약금액이 확정됨.(수정계약 체결일: 2026-12-15)\n-\n단일판매ㆍ공급계약 체결\n1. 판매ㆍ공급계약 구분\n상품공급\n- 체결계약명\n한국형전투기(KF-X) 체계개발사업 계약\n2. 계약내역\n계약금액(원)\n6,678,521,121,920\n최근매출액(원)\n2,314,883,595,002\n매출액대비(%)\n288.5\n대규모법인여부\n해당\n3. 계약상대\n대한민국 방위사업청\n- 회사와의 관계\n-\n4. 판매ㆍ공급지역\n대한민국\n5. 계약기간\n시작일\n2015-12-28\n종료일\n2026-06-30\n6. 주요 계약조건\n계약금ㆍ선급금 유무\n유\n대금지급 조건 등\n-\n7. 계약(수주)일자\n2015-12-28\n8. 공시유보 관련내용\n유보사유\n-\n유보기한\n-\n9. 기타 투자판단과 관련한 중요사항\n가. 본 사업은 한국 공군의 노후 전투기(F-4, F-5)를 대체하고, 미래 전장 환경에 적합한 성능을 갖춘 한국형전투기를 개발하여 납품하는 사업임.\n나. 전체 개발비용(계약금액) 중 인도네시아 정부 분담금이 6,000억원으로 조정되고 부족재원은 한국정부와 당사를 포함한 국내업체가 분담함.\n다. 상기 2항의 계약금액은 관급전환(FMS무장, AESA레이더)을 제외한 금액이며, 부가가치세 포함 금액임.\n라. 상기 2항의 최근 매출액은 2014년 연결기준 금액임.\n마. 본 사업은 일반개산계약으로 계약기간 종료일(2026-06-30) 이후 방사청 원가정산 등을 통해 계약금액이 확정됨.(수정계약 체결일: 2026-12-15)\n※ 관련공시\n2011-07-26 기타 경영사항(자율공시)\n2015-03-30 기타 경영사항(자율공시)\n2015-12-28 단일판매ㆍ공급계약체결\n2026-06-09 단일판매ㆍ공급계약체결\n2026-06-30 단일판매ㆍ공급계약체결",
-      "images": [
-        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/4zFp638joc3E8M2zjHhd4cbC.jpg",
-        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/iDjdgg9O4gprfGDt5p99.jpg"
-      ],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "news_2bcb0411f89f",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독] 전기차 가상 엔진음, 재미 넘어 안전으로…현대모비스, AI로 소리 바꾼다",
-      "url": "https://www.clien.net/service/board/news/19310339?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 11:25",
-      "likes": "0",
-      "comments": "6",
-      "content": "[단독] 전기차 가상 엔진음, 재미 넘어 안전으로…현대모비스, AI로 소리 바꾼다\n심박수·표정·혈색까지 읽어 운전자 파악\n소리 무뎌지면 높낮이·크기 바꿔 사고 예방\n전기차 안전 경고, 보행자에서 운전자로 진화",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "news_938e8f249f81",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독] 쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았다",
-      "url": "https://www.clien.net/service/board/news/19310337?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 11:25",
-      "likes": "0",
-      "comments": "1",
-      "content": "[단독] 쿠팡·네이버 이어 캐치테이블도…외부 AI 비서 무단 접속 막았다\n부정 예약 의심 사례 속출\n위반 땐 경고 없이 이용 정지\n“공정한 예약 기회 보호”",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "news_6aeaa9e0f39e",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "현대차그룹, 새만금 AI 데이터센터· 태양광 발전 투자협약 체결",
-      "url": "https://www.clien.net/service/board/news/19310309?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-18 10:49",
-      "likes": "0",
-      "comments": "",
-      "content": "글로벌 투자 유치로 AI 데이터센터 사업비 10조 원으로 확대\n현대차그룹, 새만금 AI 데이터센터· 태양광 발전 투자협약 체결\n- 18일 정부세종청사서 새만금 AI 데이터센터 및 태양광 발전 1단계 투자협약식\n… 올 2월 포괄적 투자 MOU의 후속 협약… 투자 규모, 입지, 일정, 기관별 역할 등 구체화\n- 정부 및 글로벌 테크 기업 등 파트너십 바탕으로 새만금 AI 밸리 프로젝트 가속도\n- ▲ AI 데이터센터 : 새만금 AI 밸리 첫 사업으로 내년 3월 착공해 ’29년 서비스 개시\n… 로봇 · 자율주행 · 제조 AI 등 피지컬 AI 및 연구개발 분야 역량 고도화의 핵심 거점\n- ▲ 태양광 발전 : 200MW 규모 1단계 사업에 3,442억 원 투자… ’27년 4분기 착공\n… 향후 기가와트(GW)급으로 개발해 새만금 AI 밸리 내 주요 시설에 청정에너지 공급\n- 로봇 제조 공장·수전해 플랜트·AI 수소 시티 등 연계 프로젝트도 단계별 일정 따라 추진\n현대자동차그룹이 새만금개발청, 전북특별자치도, 군산시, 한국농어촌공사 등 관계 기관과 새만금 AI 밸리 핵심 프로젝트인 AI 데이터센터 및 태양광 발전 세부 투자협약을 체결하며 사업을 본격화했다.\n이번 협약은 지난 2월 현대차그룹이 정부 및 지자체와 체결했던 ‘새만금 로봇·수소 첨단산업 육성 및 AI 수소시티 조성을 위한 투자양해각서(MOU)’의 후속 조치다. AI 데이터센터 건립, GPU 인프라 서비스(GPUaaS) 사업, 200MW 규모 1단계 태양광 발전 사업 등의 구체적 투자 규모와 입지, 추진 일정을 비롯해 부지 공급과 인허가 등 관계 기관별 지원 역할을 구체화했다.\n18일 정부세종청사에서 열린 협약식에는 한성숙 국무총리, 이원택 전북특별자치 도지사, 김이탁 국토교통부1차관, 강감찬 산업통상부 산업정책실장, 문성요 새만금 개발청장, 김재준 군산시장, 김인중 한국농어촌공사 사장, 나경균 새만금개발공사 사장 등 주요 인사들이 참석했다.\n현대차그룹에서는 장재훈 부회장과 최서호 RH 사업기획담당 전무, HMG AI 데이터센터 박상준 대표이사, HMG AI 팩토리 권혁민 대표이사, RH1단계새만금태양광 박민수 대표이사 등 사업별 특수목적법인 대표들이 협약식에 자리했다. 협약에 앞서 한성숙 국무총리와 장재훈 부회장은 사전 환담을 가졌다.\n■ AI 데이터센터 건립 · GPUaaS 서비스 투자… 약 10조 원 규모로 내년 3월 착공\n현대차그룹은 새만금 AI 데이터센터와 관련해 데이터센터 건립과 GPU 인프라 기반 연산 서비스(GPUaaS) 사업에 대한 투자협약을 각각 체결했다.\n협약에 따라 그룹의 특수목적법인 ‘HMG AI 데이터센터’는 새만금 국가산업단지 내 하이퍼 스케일 데이터센터를 건립 및 운영하고, ‘HMG AI 팩토리’는 AI 학습에 필요한 고성능 연산 자원 및 이를 활용한 서비스를 제공한다.\n새만금개발청은 부지 공급과 인허가를 지원하고, 전북특별자치도와 군산시는 관계 법령과 조례에 따라 행정, 재정적 지원에 협력한다. 한국농어촌공사는 부지 공급과 기반시설 마련에 필요한 업무를 지원한다.\n이번 협약을 바탕으로 현대차그룹은 관계 기관 인허가 및 기반시설 협의를 거쳐 2027년 3월 AI 데이터센터를 착공할 계획이며 2029년 완공 및 정식 서비스 개시에 나선다는 목표다.\nAI 데이터센터는 현대차그룹의 자율주행·로봇·제조 AI 등 피지컬 AI 핵심 기술 내재화 및 연구개발 역량 고도화의 거점이다. 레벨 4 이상 자율주행 구현을 위해 방대한 주행 데이터와 가상 시뮬레이터 합성 데이터를 끊임없이 학습하고, 디지털 트윈 환경 속에서 피지컬 AI 구현을 위한 고난도 로봇 행동 모델을 집중 훈련한다.\n차량 연구개발 과정 역시 초기 디자인 구상부터 가상 충돌 시험, 공기역학 해석, 배터리 열관리 등 각 엔지니어링 단계마다 고성능 AI를 활용함으로써 연구원들의 단순 반복 업무를 줄이고, 개발 효율과 품질도 크게 향상시킬 수 있다.\n현대차그룹은 AI 데이터센터의 안정적인 인프라 구축과 경쟁력 극대화를 위해 정책금융기관 및 글로벌 빅테크 기업 등과의 협력도 논의하고 있다.\n특히 지난달 AI 데이터센터에 대한 국민성장펀드 지원 결정에 이어 최근 글로벌 투자 유치가 최종 결정되며 AI 데이터센터의 총 투자 규모는 5조 8천억 원에서 10조 원으로 확대됐다.\n10조 원은 데이터센터 건립과 전기·냉각 등 기반시설 조성, 대규모 연산 인프라 구축 등을 모두 더한 종합 사업비로, 이에 따른 현대차그룹 새만금 AI 밸리 프로젝트의 전체 투자 규모 역시 확대가 예상된다.\n■ 200MW 규모 1단계 태양광 발전 시설 투자… 장기적으로 기가와트 급으로 확대\n현대차그룹은 새만금 AI 밸리 주요 시설에 필요 전력을 공급하기 위한 태양광 발전 건립에도 속도를 낸다.\n그룹의 태양광 특수목적법인 ‘RH1단계새만금태양광’은 3,442억 원을 투자해 2027년 12월 착공, 2029년 말 완공을 목표로 새만금 지역에 200MW 규모의 태양광 발전 시설을 구축한다.\n새만금개발청과 새만금개발공사는 부지 확보와 이용 및 전력계통 확보 등을 위해 필요한 절차를 지원하고, 전북특별자치도와 군산시는 관련 법령과 조례에 따른 행정적 지원 등을 제공한다.\n태양광 발전 시설에서 생산된 전력은 AI 데이터센터 등 새만금 AI 밸리 주요 시설에 공급된다. 이를 통해 주요 시설의 안정적 에너지 공급 기반을 마련하고, 사용 전력의 100%를 재생에너지로 전환하는 RE100 이행 가속화에도 기여할 수 있을 것으로 기대된다.\n현대차그룹은 이번 협약 대상인 1단계 200MW를 시작으로, 향후 기가와트(GW) 급 태양광 발전 개발을 단계적으로 추진한다. 이를 위한 사업 규모와 부지 면적, 구체적 사업 일정 등은 관계 기관과 협의할 예정이다.\n■ 차질 없는 프로젝트 추진으로 미래 첨단 생태계 구축… 맞춤형 인재 양성도 지원\n현대차그룹은 AI 데이터센터와 태양광 발전을 시작으로 수전해 플랜트, 로봇 제조 클러스터, AI 수소 시티 등 미래 첨단 생태계 구축을 위한 새만금 AI 밸리 프로젝트의 연계 사업도 차질 없이 추진한다.\n새만금 지역 풍부한 재생에너지를 활용해 대규모 청정 수소를 생산하는 ‘수전해 플랜트’는 사업성 고도화와 전략적 파트너십 구축을 거쳐 2027년 이후 착공할 예정이다. 세계 최고 수준의 제조 역량을 고객 맞춤형 로보틱스 기술로 확대 구현할 로봇 제조 클러스터와 친환경 수요응답형 교통(DRT) 등 AI 수소 시티 사업도 단계별 일정에 맞춰 구체화되고 있다.\n현대차그룹은 새만금 AI 밸리 투자의 실행력과 지속가능성을 높이기 위해 미래 핵심 산업을 이끌어갈 맞춤형 인재 양성에도 힘을 쏟고 있다. 이를 위해 지난 7월 전북특별자치도, 전북대와 체결한 업무협약을 바탕으로 AI·로봇·수소 에너지 분야 계약학과 신설을 추진하고, 산업 현장 수요를 반영한 공동연구 과제를 발굴 중이다.\n또한 지역 내 첨단산업 생태계 대전환과 신규 일자리 창출을 통해 혁신 역량을 보유한 우수 인재들의 지역 정착을 적극 지원함으로써, 새만금을 첨단 산업과 지역이 함께 호흡하며 성장하는 미래 산업 거점으로 조성하고, 전북 지역 및 국가 경제에 기여할 방침이다.\n현대차그룹 관계자는 “이번 투자협약은 지난 2월 발표한 새만금 투자 구상이 AI 데이터센터와 태양광 발전을 시작으로 본궤도에 올랐음을 알리는 신호탄”이라며 “관계 기관과의 긴밀한 협력을 바탕으로 새만금 AI 밸리 프로젝트를 속도감 있게 추진해 대한민국의 미래 산업 혁신성장거점으로 육성하겠다”고 말했다.",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "ruli_ai_a8e00cdae14a",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "AI 에이전트 3개가 동시에 코딩…오픈소스 '오르카' 주목",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361468",
-      "author": "",
-      "time": "2026-12-18 23:14",
-      "likes": "",
-      "comments": "",
-      "content": "오픈소스 개발환경 오르카는 여러 AI 에이전트를 병렬 실행하고 PC·원격 서버·스마트폰에서 작업을 이어가도록 설계됐다. 개발자가 구독한 AI 도구를 묶어 쓰는 구조로, 채팅·터미널 전환과 모바일 연동도 지원한다.",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "ruli_ai_52fd85bb8442",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "유럽 AI 자존심 미스트랄, 中 모델에 도전장…저비용·고성능 모델 2종 ...",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361465",
-      "author": "",
-      "time": "2026-12-18 22:42",
-      "likes": "",
-      "comments": "",
-      "content": "미스트랄이 오픈웨이트 AI 모델 '미스트랄 나노'와 '미스트랄 플래시 5'를 공개했다. 저비용·고속 구동을 앞세워 중국 오픈 모델과의 경쟁에 나섰다.",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "ruli_ai_4c81385bce34",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "패러독스, 전 직원 AI 강제 \"안 쓰면 이유 설명하라\"",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361451",
-      "author": "",
-      "time": "2026-12-18 19:42",
-      "likes": "",
-      "comments": "",
-      "content": "전략게임 명가 패러독스 인터랙티브가 전 직원에게 생성형 AI 사용을 사실상 의무화하고, 이를 따르지 않으면 불이익이 있을 수 있다는 입장까지 내비쳐 반발이 일고 있다.",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "ruli_ai_572cd386422c",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션'...",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361450",
-      "author": "",
-      "time": "2026-12-18 19:11",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "ruli_ai_afcbdad768e8",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수...",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361449",
-      "author": "",
-      "time": "2026-12-18 19:09",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
-    },
-    {
-      "id": "ruli_ai_b59fd56f6f35",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361448",
-      "author": "",
-      "time": "2026-12-18 19:08",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": [],
-      "collected_at": "2026-12-18T23:29:27+09:00"
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_16a33e02c509",
@@ -1461,6 +1613,36 @@
       "is_cross_hot": false
     },
     {
+      "id": "ruli_ai_afcbdad768e8",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수...",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361449",
+      "author": "",
+      "time": "2026-12-18 19:09",
+      "likes": "",
+      "comments": "",
+      "content": "",
+      "images": [],
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "ruli_ai_b59fd56f6f35",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361448",
+      "author": "",
+      "time": "2026-12-18 19:08",
+      "likes": "",
+      "comments": "",
+      "content": "",
+      "images": [],
+      "collected_at": "2026-12-18T23:29:27+09:00",
+      "is_cross_hot": false
+    },
+    {
       "id": "ruli_ai_c1edff555d15",
       "source": "루리웹 IT·AI",
       "category": "화제·뉴스",
@@ -1483,21 +1665,6 @@
       "url": "https://bbs.ruliweb.com/news/board/1003/read/2361417",
       "author": "",
       "time": "2026-12-18 13:47",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": [],
-      "collected_at": "2026-12-18T16:25:54+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_cbabb41bf0f7",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361411",
-      "author": "",
-      "time": "2026-12-18 12:13",
       "likes": "",
       "comments": "",
       "content": "",
