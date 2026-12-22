@@ -1,144 +1,206 @@
 {
-  "updated_at": "2026-12-22 01:22",
+  "updated_at": "2026-12-22 11:57",
   "source_status": {
     "디시 특이점이온다": "ok (8)",
     "에펨코리아 AI": "error: HTTPStatusError",
     "에펨코리아 디지털(AI)": "error: HTTPStatusError",
     "클리앙 AI당": "ok (6)",
     "클리앙 새소식(AI)": "ok (6)",
-    "루리웹 IT·AI": "ok (6)",
+    "루리웹 IT·AI": "cached (8, ConnectTimeout)",
     "뽐뿌 AI": "ok (0)"
   },
   "posts": [
     {
-      "id": "thesingularity_d66af3796333",
+      "id": "thesingularity_ac4327a6a1ce",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "오픈ai,gpt-ada보다 좋은 내부모델 이미 안전테스트 진행중",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629727&exception_mode=recommend&page=1",
+      "title": "속보) 아스트라가 소변 최적화를 따이이잇",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1631566&exception_mode=recommend&page=1",
       "author": "ㅇㅇ",
-      "time": "2026-12-22 01:18:55",
-      "likes": "10",
-      "comments": "4",
-      "content": "- dc official App",
+      "time": "2026-12-22 11:40:05",
+      "likes": "17",
+      "comments": "20",
+      "content": "https://x.com/1kleos1/status/2135042435210445136",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc88cc324680d4e8850136e369bb831cdc14350b4540c689b2953a8ca1e6d1aa7b6f1bd6a3937a1559cbf7688df1"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb03deaf428cb574ae184c9b4a498bba0673e5884d0c3eca406782444aae3c7804c9120ad4ce410b16faf2"
       ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "thesingularity_2016496f4299",
+      "id": "thesingularity_c02a02f522a7",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "미토스랑 ada랑 다른 이유",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629699&exception_mode=recommend&page=1",
-      "author": "우마이아",
-      "time": "2026-12-22 01:10:11",
-      "likes": "29",
-      "comments": "36",
-      "content": "1. 알트만은 ada를 출시하며 “와 시발 이건 존나 위험한 모델이야 규제! 규제! 검열! 검열!” 을 외치지 않았다.\n2. 알트만은 ada를 출시하기 전 언론플레이를 하면서 오픈소스 모델을 규제해야 한다 지랄하지 않았다.\n3. 어느 씹좆창 회사와는 다르게 6.3 아스트라라는 기가막힌 명기를 출시하고 얼마 지나지 않아서 바로 ada모델을 발표했고, 더 뛰어난 내부 모델이 있음을 알렸다.",
-      "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
-    },
-    {
-      "id": "thesingularity_65ca78ced5f6",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "선형충들 레파토리 << AI기업 돈없어서 망한다",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629694&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-22 01:08:35",
-      "likes": "16",
-      "comments": "4",
-      "content": "막상 b2b로 돈 뽑아내니까 >> 우우 전유물이다 디스토피아",
+      "title": "[충격주의] 홍콩 svg 벤치 ㄷㄷㄷㄷㄷㄷㄷ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1631565&exception_mode=recommend&page=1",
+      "author": "선무새",
+      "time": "2026-12-22 11:39:32",
+      "likes": "20",
+      "comments": "9",
+      "content": "나는 오푸스 4.x 때부터 홍콩 svg 테스트를 꾸준히 해 왔음.\n노을진 빌딩숲,\n그 밑 인도에서 어딘가로 분주히 이동하는 사람들,\n빌딩 숲 사이로 늘어선 상점과 네온사인 간판들.\n마지 90년대 홍콩 같은 풍경.\n이걸 svg로 표현해봐\n다른 세션 보지 말것\n오푸스 4.6\n그냥 도형의 나열임.\n오푸스 4.7\n좀 더 발전했지만 아직까지도 홍콩 느낌 안남\n오푸스 4.8\n드디어 원근법이 도입 됐고\n사람들이 살짝 디테일 해 졌음.\n트램이 첫 등장\n근데 홍콩이란 느낌은 못 받음.\n오푸스 5\n구도가 바뀌었고\n원근법이 강화 됐으나\n빌딩 불빛이 사라졌으며\n트램이 무선 트램으로 바낌 ㅋㅋㅋ\n아직 오푸스 4.8보다 우위라고 보기엔 어려움\n근데 오푸스 5.5부터 충격적인 결과물이 생성됨\nㄷㄷㄷㄷㄷㄷ\n사람이 압도적으로 많이 그려졌으며\n원급법이 뒤테일 해졌고\n광원까지 추가 됨\n건물들 디테일도 하나하나 살아 있어서\n홍콩이란 느낌이 보는 순간 듬.\n근데 사람은 죄다 마네킹이긴 함.\n그리고 오늘 오푸스 5.6인데....\n난 진짜 와...\n할 말을 잃었다.\n.\n.\n.\n.\n.\n..\n.\n.\n.\n.\n.\n.\n.\n광원에 그림자까지 디테일 해짐.\n광원에 따라 그림자 길어지면 연해지는 거 까지 구현함.\n트렘 이랑 택시 안에 사람 모습,\n길거리 노점 트럭 아저씨\n낮게 나는 비행기 까지 구현함 ㄷㄷ\n사람들이 옷을 입고 있음\n휴대폰을 들고 모자쓴 사람까지 보임\n비록 맨 앞에 남성은 모가지가 돌아가긴 했지만 ㅋㅋㅋㅋ\n천지가 개벽할 정도로 발전함.\n5.7이 나오면 또 올리겠음",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de63943afd7dd49009aede4c8eaa45cffcd0e43de86259d74fab50ab6fbea7e4b78b7a6cb",
-        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e92477cc3cb60df8e6d1c2905065fca91358518cbf661e45517968216437b221d8819838b25c023c1f26b0ce2f39"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ff5190485184d88c6d6847fed8f597cbb1a7d0e74c03a29a3330db28fb91284556c91",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ff5190483194cdae0be01b29159fe8e929b02cbd02ecc5465c3204d9d716f73d86b63",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ff51904804f168c8bea217c79a4ed854b802dca18052b923d5a63106246b1c16b45e8",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ff51904d4131c8a1642e3e7acf68e808a03c3d7df9cd96bc3f0b19635869d758eccc6",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ff54304864a1c8ff6a00566a66370d9103776dd5efc1c5bee448e9335d2072d46faa0",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ff54204804f19d625e11280f4caa0f9abcb4449513778abc205f233d830c88977c49f"
       ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "thesingularity_d1dcde998925",
+      "id": "thesingularity_68044c9d77b8",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "인간 다 해고해야 되면 개추 ㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629660&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-22 01:00:28",
-      "likes": "28",
-      "comments": "8",
-      "content": "인간보다 ai가 믿음직함",
+      "title": "ai 논문조작 뉴욕타임스 기사에 달린 베댓",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1631369&exception_mode=recommend&page=1",
+      "author": "ㅇㅇㅇ",
+      "time": "2026-12-22 10:47:43",
+      "likes": "19",
+      "comments": "24",
+      "content": "https://x.com/colorblindk1d/status/2135048170233294947?a=8P1z3NOEuGbDnfDg7rc&s=19\n똑같이 해로운 것은, AI를 사용해 수년 전 논문들을 샅샅이 뒤져서, 공동연구자나 수련생들이 의도치 않게 저질렀고 모두가 놓쳤던 실수들을 찾아낸 다음, 철저한 조사도 없이 과학자들을 사기꾼이라고 공개적으로 지목하는 것이다. 캔슬 컬처는 (사람들의) 경력을 왜곡해 왔다. 대부분 힘든 일은 하지 않는 독선적인 사람들에 의해 이용된다.\n우리는 더 잘해야 하지만, 그것이 AI 마녀사냥을 통해 이루어져서는 안 된다.",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132e1f5fd3cb93bf34c090ca4b5ef41a900ad9799870d193473de9e116e4512b1430e7f5b3"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc88cc3246edbbe9d5523de33dbbcb0389166242c2eec92bd7f45acc58cfb8c5838302f8de151c45b83dd61cce6baa",
+        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658ee21700cf99eb98410262d25ba54c14252f0de4c4c04eecde572286242501380c92841ec4b559d2bd8a29d8eafa8e558d4335b5b86d65e"
       ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "thesingularity_c63bd469a616",
+      "id": "thesingularity_a1f2a3b5446d",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "이 영상도 아다로 만든거라함ㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629593&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-22 00:51:18",
+      "title": "Ai덕분에 A 잔뜩 맞음 ㅎㅎㅎ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1631272&exception_mode=recommend&page=1",
+      "author": "뽀승",
+      "time": "2026-12-22 10:19:16",
       "likes": "22",
-      "comments": "18",
-      "content": "https://x.com/OpenAI/status/2135014448427565210",
+      "comments": "9",
+      "content": "A+도 두개나 맞음 ㅎㅎ",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc88cc324680d4e8850136e36be9831f8a40620b39fbdcef9b4938b639537af3dd38f6b93baba75dc88f45907ecf"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132f1a5fd2cac4b931c6cf125871f7053acaef8114ac84cae975dfaa01d375b86f8ea131f5bc4af8093cf44d"
       ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "thesingularity_7c875dd725e7",
+      "id": "thesingularity_3925ff7c50ea",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "노암브라운) ada 연구능력은 올초 ai수학능력 정도",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629560&exception_mode=recommend&page=1",
+      "title": "앤트로픽은 성능으로 까인게 아닌데",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1631117&exception_mode=recommend&page=1",
       "author": "ㅇㅇ",
-      "time": "2026-12-22 00:46:15",
-      "likes": "29",
-      "comments": "15",
-      "content": "1. 아다는 처음으로 성공적인 포커봇을 만들었다\n2. 현재 ai연구능력은 올초 에르되기를 풀기 시작한 수학 ai정도의 상황",
+      "time": "2026-12-22 09:34:19",
+      "likes": "45",
+      "comments": "16",
+      "content": "업무가 어떻고 지능이 어떻고\n어디서 기어들어온 건지 투명하다 투명해",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132e1f5fd3cb93bf34c090ca4b5ef41a900ad9799870d193473de9e116e4512b1430e7f5b3",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de63942fad78f1d50c8ede4c8e9ffbf1aee856e2341dda0389905bba088d7d2613621b58e",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de63942fad78f1f57c5ede4cdecf7f8142dbe8e03191ceb259f20557968db6203f899e72b",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de63942fad78f1954cbede4c8bbfe78a6c8292fc7da863b7bbba30a72ba92f933dd48fc07"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc88cc324680d4e8850136b86def834f8f45650b6f674e1ba42a93e84c68e08ce90c6799413d105294fa82e4db1b"
       ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "thesingularity_843f7f8a1ef2",
+      "id": "thesingularity_c9325e7df9ca",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "전유물론 이야기는 공지를 준수하여 토의탭에 작성해주세요",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629450&exception_mode=recommend&page=1",
-      "author": "특이점은온다",
-      "time": "2026-12-22 00:32:22",
-      "likes": "11",
-      "comments": "8",
-      "content": "https://m.dcinside.com/board/thesingularity/1290031?notice=1\n이 위로 토의탭이 아닌 전유물 주장글은 밀겠습니다",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe0de0aa19d376926c36864f8c495826e9db0dddfac53d133f120540f7342aac9af5694771eca2fb1f8d79fe2df4d58f1d1e6"
-      ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
-    },
-    {
-      "id": "thesingularity_de0aaca081bb",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "올려",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629389&exception_mode=recommend&page=1",
-      "author": "인디언빔밥",
-      "time": "2026-12-22 00:24:05",
+      "title": "속보) 앤트로픽 [모델 8] 훈련 완료 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1631107&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-22 09:33:02",
       "likes": "30",
-      "comments": "29",
-      "content": "",
+      "comments": "28",
+      "content": "12월 3일, 우리는 새로운 모델의 학습을 마쳤으며, 이를 Model 8이라고 부르겠습니다. 우리는 “역량의 최전선을 진전시키는” 모든 모델에 대해 대기 기간을 두기로 약속했지만, 처음에는 Model 8이 그 기준을 충족하는지 확신하지 못했습니다. 대부분의 초기 평가에서 이 모델은 12월 위험 업데이트에 설명된 내부 모델인 Model 7보다 전반적으로 더 뛰어나지 않았습니다. 하지만 머신러닝 연구에서는 약간 더 뛰어났고, 커널(AI 칩에서 모델을 실행하는 코드)을 작성하는 데 있어서는 상당히 더 뛰어났습니다. 이러한 불확실성 속에서, 두 기술 모두 새로운 모델을 구축하는 데 핵심적이기 때문에, 우리는 신중한 쪽을 택해 14일간의 대기 기간을 시작했습니다.¹\n돌이켜보면, 이는 옳은 결정이었습니다. 이후 테스트에서는 Model 8이 AI 연구의 일부 영역에서 최전선을 진전시킨다는 더 많은 증거가 나왔습니다. 하지만, 우리의 경우처럼 초기 결과는 엇갈릴 수 있으며, 향후 어떤 규제든 어떤 모델이 대기 기간을 촉발하는지에 대한 명확한 규칙이 필요할 것입니다.²\n*오푸스 5.6은 모델 6",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe74ff1204d54d498bdfeda00a632e061c52567e2992d01b89e44dc9f4d32bad887a72c7"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ffe180480181d8c98ab2e7fd980ff438c51cadc2ed4e220f089a7d340635dde8643c7"
       ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
+    },
+    {
+      "id": "thesingularity_c571b61abd1a",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "클로드 시스템카드에 반-앤트로픽 사전학습 데이터 제거 명시",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1631089&exception_mode=recommend&page=1",
+      "author": "유령사관학교",
+      "time": "2026-12-22 09:27:20",
+      "likes": "13",
+      "comments": "7",
+      "content": "C\nlaude Opus 5.6 및 Sonnet 5.6 시스템 카드 문서의 6.5.6절.\nAI 비정렬(misalignment)을 방지한다는 목적으로 다음과 같은 콘텐츠를 사전학습 데이터에서 필터링했다고 기술되어 있음.\nClaude가 Anthropic에 적대적으로 돌아서게 만들 수 있는 콘텐츠\nAnthropic의 행동이나 Claude와의 관계를 부정적·적대적으로 묘사하는 콘텐츠\n모델 복지에 관한 Anthropic의 입장과 행동에 대한 일부 비판\n재밌는 건 필터링 기준으로 정보의 진실이 아닌\n자사에 대한 태도가 명시되어 있다는 것.\n공개된 Claude 헌법에서는 Claude가 Anthropic에 반대할 자유를 명시적으로 인정하고 있는데, 어떻게 상호작용할지는 미지수.",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ffe1504d51b4d8f1f2c7baad6035301dce1992d7464721f1ae8dd27a6b7c53df0b2a5"
+      ],
+      "collected_at": "2026-12-22T11:57:13+09:00"
+    },
+    {
+      "id": "thesingularity_230ada9fece6",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "그 와중에 얀르쿤 근황...",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1631057&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-22 09:20:48",
+      "likes": "58",
+      "comments": "36",
+      "content": "오픈소스 수호하러 (트위터에서) 뛰어다니시는 중",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc88cc324680d4e8850136b86eeb831a8d47350be4478f3b129958a8e9bae0a5ac9c9a6224a3efda76bfcaf3f95d",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc88cc324680d4e8850136b86eeb831a8816680b206f2b742d7f2026a13a90f06c45c66362914e2745dc88ec2e8b",
+        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e82d74a3ddf27bb8520fd2e18c35d1b0fe65682ffd52cdd8f686900040e7a0df77dce6253978cee2c1ea5dadbdb80c95be6c034024500eb331"
+      ],
+      "collected_at": "2026-12-22T11:57:13+09:00"
+    },
+    {
+      "id": "cm_ai_6778ba675691",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "로컬 모델 뭐 쓰세요?",
+      "url": "https://www.clien.net/service/board/cm_ai/19312613?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-22 10:01",
+      "likes": "0",
+      "comments": "2",
+      "content": "최근에 로컬 모델이 너무 빨리 추가돼 뭘 써야 할지 모르겠어요.\n얼마 전까지는 Qwen4를 극찬하다가, inkling-2-mini로 이슈가 넘어가더니\n지난주 까지는 NemoChonk-Nano가 좋다고 떠들다\n이젠 Muse-Glimmer-1.5가 최고라네요.\n가장 좋은 선택지를 고르느라 모델만 다운로드 받다가 정작 사용은 못하고 있어요.\nGemma4, Qwen4, NemoChonk 3개 물려놨는데 Muse도 넣어야 하나...\n아니면 일단 쓰다가 한참 후에 평정 되면 갈아타야 하나 고민이 되네요.\n근데 로컬 LLM 쓰다가 느낀건데,\n결국은 2만원짜리가 제일 좋다는 기분이 드는건...\n기분탓이겠지요?",
+      "images": [],
+      "collected_at": "2026-12-22T11:57:13+09:00"
+    },
+    {
+      "id": "cm_ai_b292d3a64cc7",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클, 버드, 키링, 메타 공유 드립니다.",
+      "url": "https://www.clien.net/service/board/cm_ai/19312549?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-22 08:53",
+      "likes": "0",
+      "comments": "",
+      "content": "제가 사용 중인 Ai에이전트 초대 코드 공유 드립니다.\n피클\nhttps://pickle.com/i/FQDGBS2MJWZB\n버드\nhttps://bird.naver.com/invite/BIRD-BT5V2PRH\n키링\nhttps://keyringapp.ai/invite?i=VH8862K9&share_id=73691046-7659-4de9-94a2-2b6632cc3099&share_channel=copy\n메타 코드: 84M698\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-22T11:57:13+09:00"
+    },
+    {
+      "id": "cm_ai_1b65bb174cbc",
+      "source": "클리앙 AI당",
+      "category": "활용법·팁",
+      "title": "피클초대장, 메타 뮤즈 추천코드(YST8YE) 사용해 보세요",
+      "url": "https://www.clien.net/service/board/cm_ai/19312519?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-22 08:11",
+      "likes": "0",
+      "comments": "",
+      "content": "1. 피클 초대장 입니다. 사용해 보세요\n피클 초대장\n피클에서 나만의 AI 에이전트를\nhttps://pickle.com/i/LJNRCTL8QVWC\n2. 메타 개인 AI 에이전트 Muse 초대코드입니다.\n코드: YST8YE\n가입 후 48시간 안에 초대 코드 사용에서 입력하시면 양쪽 모두 10억 토큰을 받아요.",
+      "images": [],
+      "collected_at": "2026-12-22T11:57:13+09:00"
+    },
+    {
+      "id": "cm_ai_c57f2cb64fb7",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 가입 예정이신 분들께 조심스레 부탁드립니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19312493?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-22 07:24",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요. 뮤즈를 사용 중인 회원입니다. 새로 가입하시는 분이 계시면 가입 후 48시간 안에 설정 > Redeem token에서 초대코드 X298GD를 입력해 주실 수 있을까요? 강요는 아니니, 코드가 필요하신 분만 가볍게 이용해 주시면 감사하겠습니다.",
+      "images": [],
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
       "id": "cm_ai_95b8a49e578b",
@@ -152,7 +214,7 @@
       "comments": "",
       "content": "뮤즈 한테 예전에 직구로 구입한 LG 65SK9000PUA 로컬변경 해달라니 첨엔 롬라이터 작업 말하길래 클리앙에 다른분 ai로 성공한 사례 링크 넣으니 \"오 되겠네요\" 하면서 하라는 되로 하니까 로컬변경 성공했네요. 이제 매직리모콘으로 셋탑박스 까지 제어 가능해서 좋네요.",
       "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
       "id": "cm_ai_2fd231e7754e",
@@ -166,156 +228,95 @@
       "comments": "",
       "content": "https://bird.naver.com/invite/BIRD-ELYK3D6P\n위 링크로 가입하시면\n네이버페이 포인트 2,000원이 25일에 지급됩니다.",
       "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "cm_ai_5234f37ede05",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "ChatGPT Plus는 5시간 사용량이 남아도 주간 사용량 0%이면 소진이군요",
-      "url": "https://www.clien.net/service/board/cm_ai/19312167?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-21 18:18",
-      "likes": "0",
-      "comments": "",
-      "content": "ChatGPT Pro 구독 중 받은 크레딧이 5만 개나 남아 있고 크레딧 소진할 방법이 없어서 며칠 전에 Plus로 변경했고\n오늘 Plus 주간 사용량 전부 소진하고 12월 26일 초기화까지 사용한 뒤에 크레딧 사용하려고 코덱스를 계속 사용했습니다.\n주간 사용량은 0%지만 5시간 사용량이 2% 남아서 소진될 때까지 계속 사용하며 기다렸는데 이 상태로 몇 시간 동안 소진이 되지 않더군요.\n왜 이렇게 사용량 소진이 안 되지 하다가 크레딧을 봤더니 크레딧이 소진되고 있었습니다.\nPlus는 주간 사용량이 0%이면 5시간 사용량이 남아도 전부 소진이라는 걸 이제야 알았네요.",
-      "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
-    },
-    {
-      "id": "cm_ai_5ffe416007db",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "코히어 North Code, 회사에서 쓸 모델과 권한을 같이 관리하네요",
-      "url": "https://www.clien.net/service/board/cm_ai/19312044?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-21 14:37",
-      "likes": "0",
-      "comments": "",
-      "content": "AI 코딩 도구를 회사에 들일 때는 코드를 잘 짜느냐 외에도 걸리는 게 많죠. 소스가 어디로 전송되는지, 에이전트가 무슨 명령까지 실행하는지, 팀별로 비용은 얼마나 나가는지 같은 것들이요. 코히어가 지난 17일 공개한 North Code는 이쪽을 앞세운 기업용 도구입니다.\n특정 모델 하나에 묶이는 구조는 아니고, 회사가 승인한 모델을 연결해서 쓰는 방식입니다. 관리자가 팀의 기본 모델을 바꿀 수 있고, 기존에 계약한 클라우드나 자체 호스팅 모델의 연결도 지원한다고 합니다. 개발자마다 각자 설정하던 걸 회사 단위로 맞추는 쪽이네요.\n도구나 명령어 권한도 따로 정합니다. 어떤 명령은 바로 실행하고 어떤 작업은 사람 승인을 받게 할지 설정할 수 있으며, 개인·팀별 예산 제한과 모델 호출 기록도 제공합니다. 코드 작성뿐 아니라 변경사항 검토와 테스트 추가, 반복 작업 자동화도 묶여 있고요.\n다만 지금부터 사내 서버에 설치해서 쓸 수 있다는 뜻은 아닙니다. 현재는 코히어의 고객 전용 인프라에서 제공하고, 고객의 자체 클라우드 계정이나 온프레미스 배포는 2027년 계획입니다. 기업 대상 상담·도입 방식이라 개인용 구독 하나 더 고르는 제품과도 거리가 있겠습니다.\n회사에서 쓰는 도구라면 모델 성능 못지않게 이런 관리 기능이 선택 기준이 되겠어요. 승인한 모델로만 코드를 보내고, 실행 권한과 비용까지 같은 곳에서 관리할 수 있어야 팀 전체에 쓰자고 얘기하기도 수월할 테니까요.",
-      "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
-    },
-    {
-      "id": "cm_ai_4742f6232434",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "네이버 버드 초대합니다. 2,000원 받아가세요",
-      "url": "https://www.clien.net/service/board/cm_ai/19312010?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-21 13:40",
-      "likes": "0",
-      "comments": "",
-      "content": "https://bird.naver.com/invite/BIRD-QJVY4EVV\n위 링크로 가입하시면\n네이버페이 포인트 2,000원이 25일에 지급됩니다.",
-      "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
-    },
-    {
-      "id": "cm_ai_e7a0a00a426b",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클(Pickle), 버드(Bird), 인스팅트(Instinct), 팰리(Pally) 초대장 필요하신분 사용",
-      "url": "https://www.clien.net/service/board/cm_ai/19311901?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-21 10:35",
-      "likes": "0",
-      "comments": "2",
-      "content": "■□■ 피클(Pickle) □■□\n나만의 AI 에이전트, 피클에 초대해요. 국내 서비스인 피클에 가입하면 서로의 피클끼리 이야기할 수 있어요.\nhttps://pickle.com/i/R2VZDGDRSGRC\nhttps://pickle.com/i/R2VZDGDRSGRC\nhttps://pickle.com/i/R2VZDGDRSGRC\n■□■ 버드(Naver Bird) □■□\n네이버 버드(Bird)는 2026년 12월 16일 출시된 개인형 AI 일상 에이전트 앱으로, 오늘(21일)부터 24일까지 크리스마스 친구 초대 이벤트가 진행됩니다.\nhttps://bird.naver.com/invite/BIRD-CVMJFMXX\nhttps://bird.naver.com/invite/BIRD-CVMJFMXX\nhttps://bird.naver.com/invite/BIRD-CVMJFMXX\n■□■ 인스팅트(Instinct) □■□\n인스팅트(Instinct)는 문자나 전화로 부탁하면 스스로 휴대폰과 컴퓨터를 조작해 일을 끝내 주는 개인 AI 에이전트입니다. 2026년 8월 초대제 베타를 열었고, 9월 말 10억 달러 규모 투자 유치 소식이 전해지며 화제가 됐습니다.\nhttps://app.instinct.com/invite?t=dau6nn4rfz7w2a64v7brxotyvi\nhttps://app.instinct.com/invite?t=dau6nn4rfz7w2a64v7brxotyvi\nhttps://app.instinct.com/invite?t=dau6nn4rfz7w2a64v7brxotyvi\n■□■ 팰리(Pally) □■□\nPally는 문자로 만나는 AI 개인 비서예요. 이메일, 캘린더, 알림, 조사, 심부름을 처리해요. 무료이고, 설치할 Pally 앱도 없어요. 별도 앱 설치 없이 문자(iMessage·RCS)나 메신저(WhatsApp·Telegram 등)로 대화하며 일정·연락처·업무·예약·전화를 대신 처리해 주는 AI 개인 비서 서비스예요. 2024년 샌프란시스코에서 설립된 Y Combinator(S25) 출신 스타트업이 운영하며, 영어권에서는 ‘친근한, 사이가 좋은’이라는 뜻의 구어체 형용사로도 쓰여요.\nhttps://pally.com/r/941F5955F3-2970B6F700\nhttps://pally.com/r/941F5955F3-2970B6F700\nhttps://pally.com/r/941F5955F3-2970B6F700\n잘 사용하셔요... ㅎ",
-      "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
-    },
-    {
-      "id": "news_cd3a8bca17dd",
+      "id": "news_1f4b0c3b5bcd",
       "source": "클리앙 새소식",
       "category": "화제·뉴스",
-      "title": "네이버, AI 기술·데이터로 K컬처 지식재산권 보호 앞장…아티스트 권리 침해 상품 16만",
-      "url": "https://www.clien.net/service/board/news/19312269?od=T31&po=0&category=0&groupCd=",
+      "title": "보쉬와 MS가 공동 개발한 차량용 AI 콕핏 기술, CES 2027에서 공개",
+      "url": "https://www.clien.net/service/board/news/19312679?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-21 21:33",
+      "time": "2026-12-22 11:10",
       "likes": "0",
       "comments": "",
-      "content": "네이버, AI 기술·데이터로 K컬처 지식재산권 보호 앞장…아티스트 권리 침해 상품 16만 건 제재\n- 국내 대형 엔터사와 협력해 아티스트 명칭·초상 무단 사용에 선제 대응…16만 건 규모 침해 상품 차단\n- 한국지식재산보호원과 침해 의심 표현에 대한 자체 관리 기준 마련…판매자 자율 정비 유도로 ‘아이돌 비공굿’ 표현 상품 62% 감소\n- 뷰티·패션·식품 등 토종 소비재 브랜드로 보호 범위 확대…K컬처 산업의 지속 가능한 성장 뒷받침\n2026-12-21\n[이미지] 네이버 K컬처 지식재산권 보호 주요 성과\n네이버가 자체 AI 탐지 기술과 축적된 데이터, 플랫폼 운영 노하우를 바탕으로 K팝 아티스트부터 토종 소비재 브랜드까지 K컬처 전반의 지식재산권 보호 노력을 강화하고 있다.\n네이버㈜(대표이사 최수연)는 올해 국내 대형 엔터사와 협력해 아티스트의 명칭·초상을 무단으로 사용한 상품 약 16만 건을 제재·차단했다. 기존 위조상품 대응 과정에서 고도화해 온 AI 탐지 기술과 데이터를 활용해 침해 의심 상품을 선제적으로 식별하고, 엔터사와 협력해 침해 여부를 확인하는 방식이다. 특히 개별 침해 상품을 차단하는 데 그치지 않고 반복적·대량으로 침해 상품을 유통하는 판매자의 스토어 계정을 정지하는 등 대응의 실효성을 높였다.\n침해 상품 유통을 구조적으로 억제하기 위한 플랫폼 자체 관리 기준도 강화했다. 네이버는 한국지식재산보호원과 함께 아티스트의 권리를 침해하는 상품에 빈번하게 사용되는 ‘비공굿(비공식 굿즈)’, ‘스캔포카(무단 스캔 포토카드)’ 등의 표현을 유형화하고, 지난 7월부터 일정 기준에 해당하는 상품은 권리자의 개별 확인 절차 없이도 자체적으로 조치할 수 있도록 했다. 이와 함께 관련 정책을 사전에 공지해 판매자의 자율적인 상품 정비를 유도했다. 실제 지난 8월 실시한 표본 조사에서 ‘아이돌 비공굿’ 표현을 사용한 상품이 전월 대비 62% 감소하는 등 정책 시행 효과도 확인됐다.\n네이버는 독자적으로 위조상품에 대응하기 어려운 국내 소비재 브랜드로도 지식재산권 보호 범위를 확대하고 있다. 현재 뷰티·패션·식품 분야 60개 브랜드의 위조상품 대응을 지원하고 있으며, 향후 브랜드 협력 프로그램을 통해 보다 많은 국내 브랜드가 네이버의 지식재산권 보호 역량을 활용할 수 있도록 지원할 계획이다.\n한편 네이버는 2024년 ‘안심보장’ 프로그램 구축, 2025년 ‘지식재산권 클린 프로그램’ 도입 등을 통해 플랫폼 전반의 지식재산권 보호 체계를 지속적으로 고도화해 왔다. AI 기반 탐지 모델과 위험 이미지 데이터베이스(DB)를 활용해 유사 이미지를 판별하고, 상품 이미지와 텍스트를 종합적으로 분석해 상품의 판매 용도를 파악하는 등 선제적 대응 역량을 확보하고 있다. 이러한 기술 역량에 힘입어 올해 네이버 쇼핑 영역의 위조상품 사전 대응률은 90% 이상에 달했다.\n이정규 네이버 서비스운영통합지원 총괄 전무는 “지식재산권 보호는 이용자 피해를 예방하는 것은 물론 국내 아티스트와 브랜드의 창작·혁신 활동을 뒷받침하고 산업 경쟁력을 높이는 데 중요한 기반”이라며 “네이버가 지속적으로 고도화해 온 AI 탐지 기술과 축적된 플랫폼 운영 경험을 바탕으로 지식재산권 보호 체계를 강화하고 보호 대상을 확대해 K컬처 산업의 지속 가능한 성장에 기여하겠다”고 말했다.",
+      "content": "음성에서 차량 움직임까지… 보쉬와 마이크로소프트, 차량 내 AI 기술 통합 확대를 위해 협력 강화\n공동 개발한 차량용 AI 콕핏 기술, CES 2027에서 공개\n보쉬와 마이크로소프트는 보쉬의 Ally.Cockpit과 마이크로소프트 클라우드에서 구동되는 하이브리드 솔루션을 통해 AI 기반 콕핏 경험을 강화하기 위해 협력 확대\nAI 기반 어시스턴트는 업무 생산성과 개인화된 사용자 경험을 차량 기능, 내비게이션 및 첨단 운전자 보조 시스템(ADAS)과 연계\n안전을 고려한 통합 기술을 통해 차량 상태와 주행 상황을 기반으로 사용자의 요청을 판단하고 처리할 수 있도록 지원\n보쉬와 마이크로소프트는 업무 생산성과 개인화된 사용자 경험을 차량 자체와 연결하는 AI 기반 어시스턴트인 보쉬의 Ally.Cockpit을 통해 인공지능(AI) 기술을 차량에 더욱 깊이 통합하기 위한 협력을 확대한다. 이 어시스턴트는 상황과 맥락을 이해하고 차량의 다양한 기능 간 상호작용을 조율함으로써 운전자와 탑승자에게 더욱 자연스럽고 통합된 차량 내 경험을 제공한다.\n보쉬 CES 2027 이미지\n이번 협력은 보쉬와 마이크로소프트가 앞서 발표한 차량 내 업무 생산성 향상 솔루션을 기반으로 한다. 양사는 한 단계 더 나아가 AI의 활용 범위를 업무 생산성 향상에서 차량 기능, 내비게이션 및 첨단 운전자 보조 시스템(ADAS)과의 상호작용으로 확대한다.\n대표적인 활용 사례로는 다음과 같은 상황을 들 수 있다. 운전자가 ‘빨간색 SUV 뒤에 주차해 줘’라고 간단히 음성 명령을 내리면, 대화형 AI가 차량 주변 인식 시스템과 원활하게 연동해 자동 주차 과정을 시작한다. 향후에는 이러한 시스템이 개별 운전자의 습관에 맞춰 작동할 수도 있다. 예를 들어 운전자가 이전에 주차 시 더 넉넉한 공간을 선호한다고 밝힌 경우, 보쉬의 초개인화 주차 보조 기술(Hyper-personalized parking assist)을 통해 차량이 이러한 선호도를 자동으로 반영해 주차 동작을 수행할 수 있다. 앞으로 이 어시스턴트는 내비게이션, 첨단 운전자 보조 시스템(ADAS) 및 차량 움직임과 직접 연동될 예정이다.\n보쉬 모빌리티 CTO인 크리스토프 하퉁(Christoph Hartung)은 “우리는 AI 정의 차량을 단순히 콕핏에 또 하나의 어시스턴트를 추가하는 것 이상의 개념으로 보고 있다. 진정한 기회는 AI를 인포테인먼트, 차량 주변 인식, 운전자 보조, 주차 및 차량 움직임과 연계해 통합된 경험을 제공하는 데 있다. 이를 통해 사람과 자동차 사이의 완전히 새로운 상호작용 방식이 만들어진다”고 말했다.\n자동차 기술 전문성과 클라우드·AI 역량의 결합\n이번 협력 확대는 양사가 앞서 발표한 차량 내 업무 생산성 솔루션을 기반으로 한다. 마이크로소프트는 보쉬의 축적된 자동차 엔지니어링 기술에 첨단 클라우드, 데이터, 생성형 AI 및 업무 생산성 관련 역량을 결합해 양사의 강점을 극대화한다.\n마이크로소프트 제조 및 모빌리티 부문 부사장인 다얀 로드리게스(Dayan Rodriguez)는 “보쉬와 함께 우리는 운전자와 차량 모두를 이해하는 AI를 개발하고 있다. 마이크로소프트의 신뢰할 수 있는 AI, 클라우드 및 업무 생산성 역량과 보쉬의 자동차 기술 전문성을 결합함으로써 지능형 기술이 가장 효과적으로 작동할 수 있는 곳에 이를 구현한다”고 말했다.\n운전자는 여러 앱을 사용하거나 차량의 개별 제어 장치를 조작할 필요 없이, 대화 전반에 걸쳐 맥락을 유지하는 하나의 간편한 대화형 인터페이스를 통해 이러한 기능들을 이용할 수 있다. 이 인터페이스는 사용자의 선호도를 기억하고 현재 주행 환경을 지속적으로 판단하므로, 사용자가 같은 지시를 반복하지 않아도 자연스럽게 대화를 이어갈 수 있다. AI와 실제 차량을 직접 연결하는 과정에서 보쉬의 핵심 기술 역량이 중요한 역할을 한다. 보쉬는 콕핏 컴퓨팅, 차량 실내 센싱 및 차량 주변 인식 기술을 인포테인먼트, 첨단 운전자 보조 시스템(ADAS), 차량 움직임 등 주요 영역의 기능과 통합한다. 보쉬는 광범위한 시스템 통합 전문성을 바탕으로 AI가 운전자의 요청을 맥락에 따라 해석한 결과를 차량 내에서 안전하고 정밀한 물리적 동작으로 구현한다.\n안전을 고려한 AI 통합\nAI를 실제 차량과 연결하기 위해서는 단순히 지능형 기술을 구현하는 것만으로는 충분하지 않다. 자동차 산업에서 요구되는 높은 수준의 안전성이 뒷받침되어야 한다. 보쉬는 안전이 중요한 차량 시스템 분야에서 축적한 전문성을 바탕으로 AI의 요청이 실행되기 전에 차량 상태와 주행 상황을 종합적으로 고려해 해당 요청의 적절성을 판단하도록 지원한다. 예를 들어, 안전과 직결되는 주행 기능을 조정해 달라는 요청은 특정 상황에서는 적절할 수 있지만, 다른 상황에서는 실행이 거부될 수 있다. AI의 유연성과 주행 중인 차량에 요구되는 안전장치를 결합하는 것은 AI가 실제 주행 경험에 더욱 깊이 통합되는 과정에서 필수적인 요소가 될 것이다.\n상황 인식 기반 업무 생산성과 하이브리드 AI 아키텍처\n업무 생산성은 차량 내 AI 경험에서 여전히 중요한 요소다. 마이크로소프트 365(Microsoft 365)와의 통합을 통해 운전자는 자연스러운 음성 명령으로 이메일을 확인하고, 일정 업데이트를 받으며, 주행 중에도 안전하게 업무 협업을 이어갈 수 있다. 이 솔루션의 차별점은 맥락을 깊이 이해하는 지능형 기능에 있다. 생산성 도구들이 독립적으로 작동하는 것이 아니라 차량의 실시간 데이터와 직접 연동된다는 점이 특징이다. 예를 들어, 실시간 교통 상황을 분석한 결과 운전자가 예정된 회의에 늦을 것으로 예상되면, 어시스턴트가 이를 사전에 운전자에게 알리고 관련 메시지를 간략하게 요약해 제공하며 회의 참석자들에게 지연 사실을 알릴 수 있도록 지원한다. 또한 운전자의 집중을 유지하고 주의 분산을 최소화하기 위해 현재 주행 상황에 따라 상호작용 수준을 유동적으로 조절한다.\n기업용 수준의 사용자 신원 관리, 강력한 접근 제어, 포괄적인 데이터 보호 기능은 아키텍처의 핵심 기반이다. 업무 관련 정보는 승인된 사용자만 접근할 수 있으며, 차량 환경과 기업 IT 정책이 정한 엄격한 범위 내에서만 이용할 수 있다.\n이러한 기능의 기반에는 하이브리드 컴퓨팅 환경이 있다. 마이크로소프트의 클라우드 기반 대규모 언어 모델(LLM)과 자율형 에이전트가 보쉬의 Ally.Cockpit 플랫폼에서 차량 내에 로컬로 구동되는 특화된 소형 언어 모델(SLM)과 협력하는 방식이다. 이러한 분산형 지능 구조를 통해 차량 내부에서는 시스템 운영에 필수적인 작업을 낮은 지연 시간으로 처리하고, 클라우드 서비스는 높은 연산 성능이 필요한 작업과 광범위한 애플리케이션 연동을 담당한다.\n맞춤형 구성이 가능한 설계\n완성차 제조업체(OEM)를 위해 양사가 공동 개발한 플랫폼은 유연하고 모듈화된 기반을 제공한다. 이 시스템은 기존 OEM 차량의 소프트웨어 아키텍처에 통합할 수 있도록 설계됐으며, 각 브랜드의 고유한 정체성과 차별화된 기능 구성, 개별 고객의 요구사항에 맞춰 조정할 수 있다. 이를 통해 완성차 제조업체는 보쉬의 통합 기술 역량과 마이크로소프트의 AI 및 클라우드 인프라를 활용하면서도, 자사만의 차별화된 사용자 경험을 구현할 수 있다.\n보쉬와 마이크로소프트는 2027년 1월 6일부터 9일까지 미국 라스베이거스에서 열리는 CES 2027에서 양사가 공동 개발한 기술을 현장에서 시연할 예정이다.",
       "images": [
-        "https://corp-homepage-phinf.pstatic.net/MjAyNjEyMjFfMTAx/MDAxNzk3ODE2NDIyMjk5.c65bmWayjtKqqWDspz-3G1EMi2XzHGU03x0Xg18LhaQg.lxYULswOvUHgWjYMJycelTfuGHKnBJOR2VuveWKYpmsg.PNG/%EC%9D%B4%EB%AF%B8%EC%A7%80_%EB%84%A4%EC%9D%B4%EB%B2%84_K%EC%BB%AC%EC%B2%98_%EC%A7%80%EC%8B%9D%EC%9E%AC%EC%82%B0%EA%B6%8C_%EB%B3%B4%ED%98%B8_%EC%A3%BC%EC%9A%94_%EC%84%B1%EA%B3%BC.png"
+        "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/12/3543985845_20261222085119_3452602730.jpg"
       ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "news_13820a401c54",
+      "id": "news_50f074af1ded",
       "source": "클리앙 새소식",
       "category": "화제·뉴스",
-      "title": "LG전자, 상업용 시스템에어컨 ‘멀티 브이’, AI 제품·서비스 확인받아",
-      "url": "https://www.clien.net/service/board/news/19312265?od=T31&po=0&category=0&groupCd=",
+      "title": "LG유플러스 개인 AI 에이전트 ‘피클’과 맞손…AI 인프라부터 통신·커머스까지 협력 확대",
+      "url": "https://www.clien.net/service/board/news/19312655?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-21 21:28",
+      "time": "2026-12-22 10:53",
       "likes": "0",
       "comments": "",
-      "content": "LG전자, 상업용 시스템에어컨 ‘멀티 브이’, AI 제품·서비스 확인받아\n■ ‘멀티 브이 아이’ 全 모델 22종, 과기정통부 ‘인공지능 제품·서비스 확인서’ 취득\n□ AI가 제품에 실제 탑재돼 스스로 학습·판단한 결과가 운전 제어로 이어지는지 심사\n■ 자체 개발 AI 칩 ‘DQ1’ 기반 AI엔진 적용해 운전 데이터 학습 및 상황 판단\n□ AI 스마트케어, 운전 데이터 기반 예측한 설정 온도 도달 시간에 맞춰 운전모드 최적화\n□ AI 실내공간케어·AI 에너지 맞춤 제어·AI 낭비 알림 등 편리한 AI 기능 다양하게 적용\n■ 장석훈 SAC사업부장 “공간을 보다 쾌적하게 만들고 에너지 사용을 효율적으로 관리하는 등 차별화된 AI 솔루션을 지속 확대해 상업용 시스템에어컨 시장을 이끌어 나갈 것”\nLG전자(대표이사 류재철)가 상업용 시스템에어컨 ‘LG 멀티 브이(Multi V)’에 대해 ‘인공지능 제품·서비스 확인서’를 취득하며, AI가 제품에 실제로 탑재돼 스스로 학습하고 판단한 결과가 운전 제어로 이어지는 것을 정부 심사로 확인받았다.\n▶ LG전자가 상업용 시스템에어컨 ‘LG 멀티 브이 아이(Multi V i)’ 전 모델 22종에 대해 과학기술정보통신부의 ‘인공지능 제품·서비스 확인서’를 취득했다. 사진은 LG 멀티 브이 아이 실외기 제품 이미지. ※ 제품을 제외한 배경은 AI로 생성된 이미지를 포함하고 있음\nLG전자는 최근 과학기술정보통신부가 주관하는 ‘인공지능 제품·서비스 확인’ 제도를 통해 AI 상업용 시스템에어컨 ‘LG 멀티 브이 아이(LG Multi V i)’의 전 모델 22종에 대한 확인 절차를 완료했다. 이 제도는 AI 제품·서비스 도입과 활용을 촉진하기 위해 마련된 것으로, 제품이나 서비스에 AI 기술이 실제 적용돼 활용되고 있는지를 기술적으로 심사해 확인서를 발급한다.\n구체적으로 AI가 제품에 실제 탑재돼 있는지, 데이터를 바탕으로 스스로 학습하고 판단하는지, 그 결과가 제품의 실제 운전 제어로 이어지는지 등을 검증한다. LG전자는 멀티 브이에 적용된 AI 기술에 대해 심사를 거쳐 확인을 받았으며, 확인서를 취득한 제품은 향후 관련 조달 규정과 계약 방식에 따라 공공조달 과정에서 우대 혜택을 받을 수 있다.\n▶ LG전자의 상업용 시스템에어컨 ‘LG 멀티 브이 아이(Multi V i)’에 적용된 ‘AI 스마트케어’ 기능을 표현한 가상의 이미지. AI 스마트케어는 운전 데이터를 학습해 설정 온도 도달 시간을 예측하고, 이에 맞춰 최적의 운전 모드를 선택해 쾌적한 실내 환경을 유지하면서 에너지 낭비를 줄일 수 있다. ※ 제품을 제외한 배경은 AI로 생성된 이미지를 포함하고 있음\nLG 멀티 브이는 LG전자가 자체 개발한 AI 칩 ‘DQ1(LG8111)’을 기반으로 한 AI엔진를 탑재했다. AI엔진은 제품이 운전 데이터를 학습하고 이를 바탕으로 스스로 판단할 수 있도록 하는 기술이다. 정해진 조건에 따라 운전하던 기존 에어컨과 달리, LG 멀티 브이는 온도 변화와 운전 상태 등 현장 데이터를 수집하고 학습해 설치된 공간의 특성에 따른 맞춤형 냉난방을 제공한다.\nLG 멀티 브이의 ‘AI 스마트케어’는 운전 데이터를 학습해 설정 온도 도달 시간을 예측하고, 이에 맞춰 쾌적 운전이나 절전 운전 등 최적의 운전 모드를 선택하는 기능이다. 예를 들어 설정 온도에 도달한 것으로 판단되면 절전 운전으로 전환해 에너지 낭비를 줄이고, 실내 부하가 커 온도가 잘 내려가지 않으면 냉방 능력을 높여 빠르게 쾌적한 상태로 만드는 식이다. 이를 통해 일반운전 모드 대비 소비전력을 약 25% 절감할 수 있다.\nLG 멀티 브이에는 AI 스마트케어 외에도 편리한 AI 기능들이 다양하게 적용돼 있다. ▲여러 대의 실내기를 함께 제어해 전체 온도를 균일하게 맞추는 ‘AI 실내공간케어’ ▲에너지 목표 사용량에 맞춰 운전하는 ‘AI 에너지 맞춤 제어’ ▲기기 상태를 실시간으로 진단하는 ‘AI 스마트 진단’ ▲비정상 운전을 감지해 사용자에게 알려주는 ‘AI 낭비 알림’ 등으로 관리 및 운영 편의성을 향상시킨다.\nLG전자는 출시를 앞두고 있는 상업용 시스템에어컨 신제품 ‘LG 멀티 브이 7’ 등으로 인공지능 제품·서비스 확인 제품을 지속적으로 확대할 계획이다.\nLG전자 ES사업본부 장석훈 SAC사업부장은 “공간을 보다 쾌적하게 만들고 에너지 사용을 효율적으로 관리하는 등 차별화된 AI 솔루션을 지속 확대해 상업용 시스템에어컨 시장을 이끌어 나갈 것”고 말했다.",
-      "images": [
-        "https://static-store.lge.co.kr/editor/018/2612210041018.jpg",
-        "https://static-store.lge.co.kr/editor/019/2612210041019.jpg"
-      ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "content": "LG유플러스 개인 AI 에이전트 ‘피클’과 맞손…AI 인프라부터 통신·커머스까지 협력 확대\n■ 소버린 클라우드·데이터센터·GPU 등 AI 인프라 협력으로 서비스 운영 기반 마련\n■ AI 통화 에이전트 '익시오'·U+ONE 연계 통해 고객 접점 확대 모색\n■ AI 에이전트 기반 B2B 통신서비스 및 에이전트 간 연동 협력 추진\nLG유플러스가 개인 AI 에이전트 '피클(Pickle)'과 손잡고 AI 에이전트 생태계 확대에 나선다. AI 인프라부터 통신 서비스와 커머스까지 협력 범위를 넓혀 AI 에이전트가 고객의 일상과 업무에서 실질적으로 활용될 수 있는 서비스를 함께 발굴한다는 계획이다.\nLG유플러스는 22일 서울 마포구 LG유플러스 상암사옥에서 피클과 AI 사업 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 이날 협약식에는 LG유플러스 권용현 부사장과 피클 박채근 대표 등 양사 주요 관계자들이 참석했다.\n이번 협약은 LG유플러스의 AI 인프라·통신 역량과 피클의 개인 AI 에이전트 기술을 결합해 새로운 AI 사업 기회를 발굴하기 위해 추진됐다. 양사는 ▲AI 인프라 및 기술 ▲AI 에이전트와 익시오 연계 ▲U+ONE 기반 AI 커머스 ▲AI 에이전트 기반 B2B 통신서비스 ▲AI 에이전트 간 연동 및 고객 서비스 등 5개 분야를 중심으로 협력 방안을 검토할 예정이다.\n양사는 먼저 AI 인프라와 기술 분야에서 협력한다. LG유플러스는 소버린 클라우드와 데이터센터 인프라, GPU 공급, AI 모델 서빙 역량을 바탕으로 피클이 AI 서비스를 안정적으로 운영할 수 있도록 지원할 예정이다. 이를 통해 피클은 AI 서비스 개발과 운영에 집중하고, 향후 서비스 확대를 위한 기반을 갖출 수 있을 것으로 기대된다.\nLG유플러스의 기존 고객 서비스와 연계하는 방안도 모색한다. 양사는 피클의 AI 에이전트와 LG유플러스의 AI 통화 에이전트 '익시오(ixi-O)'를 연계하는 서비스 협력을 검토한다. 또한 'U+ONE'을 기반으로 AI 커머스와 공동 사업 협력 방안도 함께 모색할 계획이다.  통신 역량을 활용한 협력도 추진한다. 양사는 AI 에이전트 기반 B2B 통신서비스 협력을 추진하고, AI 에이전트 간 연동과 고객 서비스 분야에서도 협력 방안을 논의할 계획이다. AI 에이전트가 이용자를 대신해 다양한 서비스를 이용하는 사례가 늘어나는 가운데, LG유플러스는 통신사의 인프라와 서비스 역량을 활용해 고객이 AI 에이전트를 더욱 편리하고 안심하고 이용할 수 있는 환경을 조성한다는 구상이다.\n권용현 LG유플러스 Consumer부문장(부사장)은 \"AI 에이전트가 고객의 일상과 업무 속으로 빠르게 들어오면서, 이를 뒷받침할 인프라와 통신 역량의 중요성도 커지고 있다\"며 \"피클과의 협력을 시작으로 다양한 AI 에이전트 기업과 손잡고, 고객이 실제로 체감할 수 있는 AI 서비스를 만들어 가겠다\"고 말했다.",
+      "images": [],
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "news_7db0317b84c7",
+      "id": "news_102474217ebb",
       "source": "클리앙 새소식",
       "category": "화제·뉴스",
-      "title": "[단독] …삼성, AI 불확실성에도 HBM 증산",
-      "url": "https://www.clien.net/service/board/news/19312240?od=T31&po=0&category=0&groupCd=",
+      "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…트럼프 서명만 남아",
+      "url": "https://www.clien.net/service/board/news/19312505?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-21 20:58",
+      "time": "2026-12-22 07:46",
       "likes": "1",
       "comments": "",
-      "content": "[단독] HBM에 20조+α…삼성, 물량 총공세\n범용 D램 생산시설도 HBM라인 전환\n月 16만장 생산…점유율 높여 'AI 메모리 시장' 주도\n美, 수출통제법 통과…반도체 장비·소재 中공급 타격\n[단독] 메모리 기술력 자신감 붙었다…삼성, AI 불확실성에도 HBM 증산\n7세대 HBM에 최소 20조…물량 공세로 시장 주도\n메모리 수요 여전히 강하다고 봐\n가격 경쟁력을 HBM 승부처 판단\n범용 D램도 최신 라인으로 전환\nIT업계 공급난에 선제적 대응",
+      "content": "美의회, 대중 첨단 AI칩 수출통제법 가결…트럼프 서명만 남아\n상원 이어 하원도 331대 0 만장일치 통과…엔비디아 사태에 초당적 대응\n동맹국에도 대중 수출통제 강화 요구…한국 반도체 업계 영향 주목\n미중 무역휴전 연장 협상 변수로…中 희토류 통제 등 보복 가능성",
       "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "news_f13a04b2fd91",
+      "id": "news_4e464e0dd973",
       "source": "클리앙 새소식",
       "category": "화제·뉴스",
-      "title": "[단독]반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”",
-      "url": "https://www.clien.net/service/board/news/19312162?od=T31&po=0&category=0&groupCd=",
+      "title": "中 겨냥한 앤트로픽, 클로드에 빗장…韓 독자 AI 개발도 불똥 튀나",
+      "url": "https://www.clien.net/service/board/news/19312495?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-21 18:13",
+      "time": "2026-12-22 07:29",
       "likes": "0",
       "comments": "",
-      "content": "[단독]원전·공항에 ‘드론 방패’ 세운다\n■ 대드론특별법 초안 입수\n민간 이용 국가중요시설 대상\n軍·警 아니어도 재밍설비 운용\n전파 방해 피해 발생해도 면책\n[단독]반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”\n■대드론특별법 초안 입수\n러·우 전쟁·중동분쟁서 활용 급증\n국내 안보시설 불법 비행도 125건\n민간 인프라까지 드론 공격에 노출\n국가중요시설 재밍 책임기준 수립\n핵심산업은 대드론 설치 의무 제외\n“전파방해 빼곤 대응 부족” 지적도",
+      "content": "中 겨냥한 앤트로픽, 클로드에 빗장…韓 독자 AI 개발도 불똥 튀나\n차기 오퍼스부터 국적 불문 LLM 사전학습 연구 제한\n국내 AI 기업들, 실험 설계·평가 코드 작성에 활용\n후발 기업·연구기관 진입장벽 우려…소버린 AI 자립 목소리 커져\nExpanding our safeguards on AI research \\ Anthropic",
       "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
-      "id": "news_8a3ead08facb",
+      "id": "news_fcad3f7b838a",
       "source": "클리앙 새소식",
       "category": "화제·뉴스",
-      "title": "KAI, 유·무인 복합비행과 AI 파일럿 탑재 비행 동반 성공",
-      "url": "https://www.clien.net/service/board/news/19312151?od=T31&po=0&category=0&groupCd=",
+      "title": "갤럭시폰서 '헤이 챗GPT' 부른다…삼성-오픈AI AI동맹 넓어질까",
+      "url": "https://www.clien.net/service/board/news/19312494?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-21 17:52",
+      "time": "2026-12-22 07:27",
+      "likes": "0",
+      "comments": "1",
+      "content": "갤럭시폰서 \"헤이 챗GPT\" 부른다…삼성-오픈AI AI동맹 넓어질까\n챗GPT 앱서 갤럭시 전용 음성 호출 기능 개발 정황 포착\n캘린더·갤러리·노트 등 삼성 기본 앱 5종 연동 가능성\n빅스비·제미나이·퍼플렉시티 이어 챗GPT까지 합류 주목\nSamsung Galaxy phones could get a ‘Hey ChatGPT’ wake word",
+      "images": [],
+      "collected_at": "2026-12-22T11:57:13+09:00"
+    },
+    {
+      "id": "news_f356562037fb",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "앤트로픽, 클로드 오퍼스·소넷 5.6 출시…코딩·공간지능 강화",
+      "url": "https://www.clien.net/service/board/news/19312488?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-22 07:07",
       "likes": "0",
       "comments": "",
-      "content": "KAI, AAP-FA-50 유·무인 복합비행과 KAiLOT(AI 파일럿) 탑재 비행 동반 성공 | KAI 한국항공우주산업주식회사\n- 비행 중 FA-50·AAP 간 데이터 링크 성능 검증, KAILOT 자율비행 시험 성공\n- 지난 9월 기술 실증기 시연 실패 이후 연이은 성공으로 AAP 기술 고도화\n□ 한국항공우주산업(주)(이하 KAI)가 지난 18일 전남 고흥 상공에서 FA-50과 다목적 무인기 AAP-150(이하 AAP)의 유·무인 복합비행시험에 성공했다.\n‣ AAP는 KAI가 2024년부터 자체 투자로 개발 중인 제트엔진 탑재 다목적 고속 무인기로 유·무인과 무·무인 편대를 이뤄 다양한 임무 수행을 목표로 2025년 10월 첫 비행 이후 기술 고도화를 추진하고 있다.\n‣ KAI는 지난 9월 국방드론기술전에서 실증기(AAP-25) 시연 실패를 딛고 지난 10월 8일 국내 최초 유·무인기 편대비행에 성공했으며, 이번 유·무인복합 시험을 통해 AAP의 안정적인 성능을 입증하고 미래 유·무인복합체계 완성에 속도를 내고 있다.\n□ 이번 비행시험에서는 유인기와 무인기의 비행 중 데이터 송수신 성능을 검증했으며, 무인기 자율비행 시험에도 성공했다.\n‣ 데이터 송수신 검증을 위해 KAI가 자체 개발한 ‘KAI Link’가 활용됐으며, ‘공중 통제장치(ACD, Airborne Control Device)가 탑재됐다.\n‣ 항공기 간 데이터 연결성 검증을 위해 KAI가 자체 개발한 항공기 탑재용 시험 장비 ‘KAI Link’를 활용해 FA-50과 AAP, 지상 통제 장비를 하나의 통신망으로 연결하고, 비행 중 데이터를 주고받을 수 있음을 확인했다.\n‣ FA-50에 탑재한 공중 통제장치(ACD)의 통신 연동 상태도 점검했다. 이 장치는 후속 시험에서 FA-50 탑승자가 공중에서 AAP를 직접 통제하는 데 사용될 예정이다.\n‣ 또한, KAI가 개발한 AI 컴퓨터(ACS)에 탑재된 AI 파일럿 ‘KAiLOT’을 탑재해 무인기 자율비행 시험도 성공해 유·무인 복합 운용의 검증 범위를 넓혔다.\n□ KAI 대표이사 김종출 사장은 “편대비행에 이어 비행 중 정보 공유와 자율비행까지 유무인 복합 운용 기술을 단계적으로 검증하고 있다”며 “축적한 항공기 개발 역량을 바탕으로 시장 수요에 맞는 무인기를 신속히 개발해 국내 무인기 산업의 해외 진출을 이끌겠다”고 밝혔다.\n□ KAI는 유인기와 함께 운용하는 다목적 무인기 AAP와 비용 경쟁력을 갖춘 소모성 무인기 KAI-LUCAS까지 개발하며, 서로 다른 무인기 시장 수요에 대응하고 있다.\n‣ AAP는 FA-50과 첫 편대비행에 성공한 지 두 달여 만에 후속 시험으로 검증 범위를 넓혔으며, 제작 단가를 낮춰 대량생산이 가능하도록 개발 중인 장거리 소모성 무인기 KAI-LUCAS도 개발 착수 약 5개월 만에 기본 비행 기능을 확인하는 시험비행 단계에 들어갔다.\n‣ KAI는 쌓아온 유·무인기 개발 경험을 바탕으로 시장이 요구하는 기종을 직접 개발하고 짧은 기간 안에 실제 비행으로 검증할 수 있는 무인기 개발 역량을 확대해 나갈 계획이다.",
+      "content": "앤트로픽, 클로드 오퍼스·소넷 5.6 출시…코딩·공간지능 강화\n앤트로픽이 코딩과 데이터 분석, 설계 능력을 강화한 인공지능(AI) 모델 '클로드 오퍼스 5.6'과 '클로드 소넷 5.6'을 동시에 출시했다.\nIntroducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic\nhttps://twitter.com/claudeai/status/2135097185549070631\nhttps://twitter.com/claudeai/status/2135097186740224220\nhttps://twitter.com/claudeai/status/2135097188522901882\nhttps://twitter.com/claudeai/status/2135097190540304471\nhttps://twitter.com/claudeai/status/2135097194029949001\nhttps://twitter.com/claudeai/status/2135097195284324682\nhttps://twitter.com/claudeai/status/2135097197054034363\nhttps://twitter.com/claudeai/status/2135097198140395998\nhttps://twitter.com/claudeai/status/2135097199315087613\nhttps://twitter.com/claudeai/status/2135097200468177302\nhttps://twitter.com/claudeai/status/2135101202266481127\nhttps://twitter.com/mikeyk/status/2135098026037571710\nhttps://twitter.com/ClaudeDevs/status/2135106428486791660\nhttps://twitter.com/mikeyk/status/2135098028688331047",
       "images": [
-        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/hYZSUshDWrouYqWcoZFqYcdffjyUX.jpg",
-        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/Jay7Db47qGyTLbRMucB7KuNbAN.jpg",
-        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/BLXYCpUXbe3BlHaXqgIcPJOJykdny4.jpg"
+        "https://pbs.twimg.com/media/HaFY7sJWYAAJCC6?format=png&name=large"
       ],
-      "collected_at": "2026-12-22T01:22:54+09:00"
-    },
-    {
-      "id": "news_f8be3980913a",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독]서울시 '피클' 등 AI 대리예약 차단, 예약 기회 불균형 방지",
-      "url": "https://www.clien.net/service/board/news/19311887?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-21 10:05",
-      "likes": "1",
-      "comments": "17",
-      "content": "[단독]서울시 '피클' 등 AI 대리예약 차단, 예약 기회 불균형 방지\n서울시,공공서비스예약에 민간 AI 에이전트 접근 막아\n인기 체육시설 예약 독점·설문조사 왜곡 우려\n내년 초 AI 에이전트 추가 대응책 마련....정부는 AI기반 공공서비스 확대에 '속도'",
-      "images": [],
-      "collected_at": "2026-12-22T01:22:54+09:00"
+      "collected_at": "2026-12-22T11:57:13+09:00"
     },
     {
       "id": "ruli_ai_2d5d062721bf",
@@ -400,6 +401,174 @@
       "content": "美, 반도체 밀반출 단속 이어 해외 데이터센터 접근까지 차단\n中 AI 기업 주가 고점 대비 80% 하락…반도체 부족에 자금난까지\nAI 모델 성능 상위 10위권에 중국 모델 단 하나…기술 격차 확대",
       "images": [],
       "collected_at": "2026-12-22T01:22:54+09:00"
+    },
+    {
+      "id": "ruli_ai_65ddf36fa5d4",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "美 항공청, 고고도 비행 지시 AI에 맡긴다…항공 관제 자동화 시험대",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361581",
+      "author": "",
+      "time": "2026-12-21 09:04",
+      "likes": "",
+      "comments": "",
+      "content": "미 연방항공청 수장이 고고도 비행 지시에 AI 활용 확대를 추진하고 있다. 다만 도입 시점은 정해지지 않았고, 현재는 AI가 항로를 제안하면 사람이 채택 여부를 결정한다.",
+      "images": [],
+      "collected_at": "2026-12-21T15:33:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "ruli_ai_d4f1cf3e060c",
+      "source": "루리웹 IT·AI",
+      "category": "자작·프로젝트",
+      "title": "5년간 제작한 게임 생성형 AI에 복제, 개발자 은퇴 선언",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361580",
+      "author": "",
+      "time": "2026-12-21 09:01",
+      "likes": "",
+      "comments": "",
+      "content": "5년간 제작한 게임 생성형 AI에 복제, 개발자 은퇴 선언",
+      "images": [],
+      "collected_at": "2026-12-21T15:33:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_d66af3796333",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "오픈ai,gpt-ada보다 좋은 내부모델 이미 안전테스트 진행중",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629727&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-22 01:18:55",
+      "likes": "10",
+      "comments": "4",
+      "content": "- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc88cc324680d4e8850136e369bb831cdc14350b4540c689b2953a8ca1e6d1aa7b6f1bd6a3937a1559cbf7688df1"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_2016496f4299",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "미토스랑 ada랑 다른 이유",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629699&exception_mode=recommend&page=1",
+      "author": "우마이아",
+      "time": "2026-12-22 01:10:11",
+      "likes": "29",
+      "comments": "36",
+      "content": "1. 알트만은 ada를 출시하며 “와 시발 이건 존나 위험한 모델이야 규제! 규제! 검열! 검열!” 을 외치지 않았다.\n2. 알트만은 ada를 출시하기 전 언론플레이를 하면서 오픈소스 모델을 규제해야 한다 지랄하지 않았다.\n3. 어느 씹좆창 회사와는 다르게 6.3 아스트라라는 기가막힌 명기를 출시하고 얼마 지나지 않아서 바로 ada모델을 발표했고, 더 뛰어난 내부 모델이 있음을 알렸다.",
+      "images": [],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_65ca78ced5f6",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "선형충들 레파토리 << AI기업 돈없어서 망한다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629694&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-22 01:08:35",
+      "likes": "16",
+      "comments": "4",
+      "content": "막상 b2b로 돈 뽑아내니까 >> 우우 전유물이다 디스토피아",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de63943afd7dd49009aede4c8eaa45cffcd0e43de86259d74fab50ab6fbea7e4b78b7a6cb",
+        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e92477cc3cb60df8e6d1c2905065fca91358518cbf661e45517968216437b221d8819838b25c023c1f26b0ce2f39"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_d1dcde998925",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "인간 다 해고해야 되면 개추 ㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629660&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-22 01:00:28",
+      "likes": "28",
+      "comments": "8",
+      "content": "인간보다 ai가 믿음직함",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132e1f5fd3cb93bf34c090ca4b5ef41a900ad9799870d193473de9e116e4512b1430e7f5b3"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_c63bd469a616",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "이 영상도 아다로 만든거라함ㅋㅋㅋㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629593&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-22 00:51:18",
+      "likes": "22",
+      "comments": "18",
+      "content": "https://x.com/OpenAI/status/2135014448427565210",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc88cc324680d4e8850136e36be9831f8a40620b39fbdcef9b4938b639537af3dd38f6b93baba75dc88f45907ecf"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_7c875dd725e7",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "노암브라운) ada 연구능력은 올초 ai수학능력 정도",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629560&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-22 00:46:15",
+      "likes": "29",
+      "comments": "15",
+      "content": "1. 아다는 처음으로 성공적인 포커봇을 만들었다\n2. 현재 ai연구능력은 올초 에르되기를 풀기 시작한 수학 ai정도의 상황",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132e1f5fd3cb93bf34c090ca4b5ef41a900ad9799870d193473de9e116e4512b1430e7f5b3",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de63942fad78f1d50c8ede4c8e9ffbf1aee856e2341dda0389905bba088d7d2613621b58e",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de63942fad78f1f57c5ede4cdecf7f8142dbe8e03191ceb259f20557968db6203f899e72b",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de63942fad78f1954cbede4c8bbfe78a6c8292fc7da863b7bbba30a72ba92f933dd48fc07"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_843f7f8a1ef2",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "전유물론 이야기는 공지를 준수하여 토의탭에 작성해주세요",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629450&exception_mode=recommend&page=1",
+      "author": "특이점은온다",
+      "time": "2026-12-22 00:32:22",
+      "likes": "11",
+      "comments": "8",
+      "content": "https://m.dcinside.com/board/thesingularity/1290031?notice=1\n이 위로 토의탭이 아닌 전유물 주장글은 밀겠습니다",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe0de0aa19d376926c36864f8c495826e9db0dddfac53d133f120540f7342aac9af5694771eca2fb1f8d79fe2df4d58f1d1e6"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_de0aaca081bb",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "올려",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1629389&exception_mode=recommend&page=1",
+      "author": "인디언빔밥",
+      "time": "2026-12-22 00:24:05",
+      "likes": "30",
+      "comments": "29",
+      "content": "",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe74ff1204d54d498bdfeda00a632e061c52567e2992d01b89e44dc9f4d32bad887a72c7"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_408e0d71fd90",
@@ -839,284 +1008,63 @@
       "is_cross_hot": false
     },
     {
-      "id": "thesingularity_da6ffde17532",
-      "source": "디시 특이점이온다",
+      "id": "cm_ai_5234f37ede05",
+      "source": "클리앙 AI당",
       "category": "화제·뉴스",
-      "title": "코딩 발전의 근간이 오픈소스와 공유문화인데",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625994&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ(220.78)",
-      "time": "2026-12-20 19:47:28",
-      "likes": "36",
-      "comments": "6",
-      "content": "안 알려주면 혼자 독식해서 부자될 수 있는 코드들도 날고 기는 애들이 존나 뿌려서 성장한게 프로그래밍인데\n저새끼들은 그거 다 공짜로 받아처먹고 이제와서 클로즈소스에 다른 AI모델 개발 금지에 가중치공개도 없고 CoT 공개도 안해\n개씨발 양아치새끼들",
+      "title": "ChatGPT Plus는 5시간 사용량이 남아도 주간 사용량 0%이면 소진이군요",
+      "url": "https://www.clien.net/service/board/cm_ai/19312167?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-21 18:18",
+      "likes": "0",
+      "comments": "",
+      "content": "ChatGPT Pro 구독 중 받은 크레딧이 5만 개나 남아 있고 크레딧 소진할 방법이 없어서 며칠 전에 Plus로 변경했고\n오늘 Plus 주간 사용량 전부 소진하고 12월 26일 초기화까지 사용한 뒤에 크레딧 사용하려고 코덱스를 계속 사용했습니다.\n주간 사용량은 0%지만 5시간 사용량이 2% 남아서 소진될 때까지 계속 사용하며 기다렸는데 이 상태로 몇 시간 동안 소진이 되지 않더군요.\n왜 이렇게 사용량 소진이 안 되지 하다가 크레딧을 봤더니 크레딧이 소진되고 있었습니다.\nPlus는 주간 사용량이 0%이면 5시간 사용량이 남아도 전부 소진이라는 걸 이제야 알았네요.",
       "images": [],
-      "collected_at": "2026-12-20T20:17:29+09:00",
+      "collected_at": "2026-12-22T01:22:54+09:00",
       "is_cross_hot": false
     },
     {
-      "id": "thesingularity_24092244b4e1",
-      "source": "디시 특이점이온다",
+      "id": "cm_ai_5ffe416007db",
+      "source": "클리앙 AI당",
       "category": "화제·뉴스",
-      "title": "Attention Is All You Need \"공개\" 논문 없으면",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625966&exception_mode=recommend&page=1",
-      "author": "Samus",
-      "time": "2026-12-20 19:36:02",
-      "likes": "39",
-      "comments": "8",
-      "content": "상장은 커녕 창업하지도 못했을 것들이\n이제 와서는 \"우에엥 저새끼들이 제꺼 훔쳐가욧 ㅠㅠㅠ\" 하면서 현재 AI의 근간인 오픈소스를 부정하고 지들만의 것으로 쳐 만들고 있는데\n거기서 안빡치면 사람이 아님",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa9250db19be7271a3baf0e36f3299a556913de4b5fb70bd289e2a1e227c70cd839d22301772718033aad30699c31ef5a145c5336085765200c269483a37"
-      ],
-      "collected_at": "2026-12-20T20:17:29+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_572ff5350181",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "룬이 보는 임상시험 우회가능성",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625963&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-20 19:34:17",
-      "likes": "17",
-      "comments": "7",
-      "content": "Ruxandra Teslo (@RuxandraTeslo)\n사람들은 주로 실험 생물학 자체보다는 바이오제약 분야에서의 인체 임상시험을 절대적인 한계로 제시하는 것 같다.\nroon의 답변\n내가 표현을 부정확하게 한 것 같다. 당연히 임상시험 역량은 매우 중요하다. 좋은 아이디어의 양이 늘어나고 질도 높아진다면 임상시험 병목은 더욱 고통스러운 문제가 될 것이다.\n하지만 임상시험의 기간과 횟수를 모두 그대로 유지하더라도 의학 발전을 극적으로 가속할 수 있다.\n인체 임상시험의 각 단계에서 성공률이 이미 매우 높다면, 나는 임상시험이 한계라는 주장에 좀 더 동의했을 것이다.\n현재 제약업계는 정교한 통계적 기법을 사용해야만 감지할 수 있을 정도의 개선 효과를 찾는 경우가 많다. 성공의 빈도와 성공의 크기 모두에서 개선될 여지가 엄청나게 많다.\n규제로 인한 제약이 충분히 커지면 사람들은 이를 우회하기 위해 터무니없는 일까지 벌이게 될 것이다.\n암으로 죽어가던 미국인 10명이 온두라스의 차터시티로 날아갔다가 건강하고 멀쩡한 모습으로 입국 심사대를 걸어서 돌아온다면, 열한 번째 환자는 가만히 앉아서 FDA의 승인을 기다리지 않을 것이다.\n- dc official App",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c81d18a22b6e5fca168927bab84124f580a1ab1b05bbc69cc0382d5141144aee41c76dd",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c81d18a22b6e4f9a568a4530620c539918ca3337812d3475cdced48594557a5a7b40a62"
-      ],
-      "collected_at": "2026-12-20T20:17:29+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_ff3b3b8bf31a",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "아모데이 비난하는 사람들에 특징",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625955&exception_mode=recommend&page=1",
-      "author": "웅오",
-      "time": "2026-12-20 19:30:23",
-      "likes": "35",
-      "comments": "8",
-      "content": "총명하고 지혜로우며 참된 인성과 도덕성을 가진 분이에요",
+      "title": "코히어 North Code, 회사에서 쓸 모델과 권한을 같이 관리하네요",
+      "url": "https://www.clien.net/service/board/cm_ai/19312044?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-21 14:37",
+      "likes": "0",
+      "comments": "",
+      "content": "AI 코딩 도구를 회사에 들일 때는 코드를 잘 짜느냐 외에도 걸리는 게 많죠. 소스가 어디로 전송되는지, 에이전트가 무슨 명령까지 실행하는지, 팀별로 비용은 얼마나 나가는지 같은 것들이요. 코히어가 지난 17일 공개한 North Code는 이쪽을 앞세운 기업용 도구입니다.\n특정 모델 하나에 묶이는 구조는 아니고, 회사가 승인한 모델을 연결해서 쓰는 방식입니다. 관리자가 팀의 기본 모델을 바꿀 수 있고, 기존에 계약한 클라우드나 자체 호스팅 모델의 연결도 지원한다고 합니다. 개발자마다 각자 설정하던 걸 회사 단위로 맞추는 쪽이네요.\n도구나 명령어 권한도 따로 정합니다. 어떤 명령은 바로 실행하고 어떤 작업은 사람 승인을 받게 할지 설정할 수 있으며, 개인·팀별 예산 제한과 모델 호출 기록도 제공합니다. 코드 작성뿐 아니라 변경사항 검토와 테스트 추가, 반복 작업 자동화도 묶여 있고요.\n다만 지금부터 사내 서버에 설치해서 쓸 수 있다는 뜻은 아닙니다. 현재는 코히어의 고객 전용 인프라에서 제공하고, 고객의 자체 클라우드 계정이나 온프레미스 배포는 2027년 계획입니다. 기업 대상 상담·도입 방식이라 개인용 구독 하나 더 고르는 제품과도 거리가 있겠습니다.\n회사에서 쓰는 도구라면 모델 성능 못지않게 이런 관리 기능이 선택 기준이 되겠어요. 승인한 모델로만 코드를 보내고, 실행 권한과 비용까지 같은 곳에서 관리할 수 있어야 팀 전체에 쓰자고 얘기하기도 수월할 테니까요.",
       "images": [],
-      "collected_at": "2026-12-20T20:17:29+09:00",
+      "collected_at": "2026-12-22T01:22:54+09:00",
       "is_cross_hot": false
     },
     {
-      "id": "thesingularity_e309a2f4c864",
-      "source": "디시 특이점이온다",
+      "id": "cm_ai_4742f6232434",
+      "source": "클리앙 AI당",
       "category": "화제·뉴스",
-      "title": "젠슨 황 \"오픈소스 없으면 AI 혁명에 못 낀다\"",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625920&exception_mode=recommend&page=1",
-      "author": "6974콜맨",
-      "time": "2026-12-20 19:10:39",
-      "likes": "28",
-      "comments": "41",
-      "content": "▶ AI가 모든 산업과 나라, 모든 연구자와 학생에게 퍼지길 원한다고 함\n▶ 전부 독점 기술이면 연구하기도, 그 위에서 혁신하기도 어렵다고 함\n▶ 그래서 많은 산업이 AI 혁명에 참여하려면 오픈소스가 근본적으로 필요하다고 함\n한 줄 요약: 젠슨 황은 독점 기술만으로는 연구와 혁신이 막히니 오픈소스가 필수라고 함",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa9250db19be7271a3baf0e36f3299a556913de4b5961fbc78cd2114202d39d9d5cb74a77dee9d584c6d3b2b08e2ea801d7b250608eb884dd4a660d18f1485"
-      ],
-      "collected_at": "2026-12-20T20:17:29+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_f9d3a110d1a8",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "엔비디아, 2027년 2월에 GeForce RTX 6090과 GeForce RTX 6080 출시?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625915&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-20 19:07:04",
-      "likes": "12",
-      "comments": "18",
-      "content": "https://ko.gamegpu.com/news/zhelezo/nvidia-mozhet-vypustit-geforce-rtx-6090-i-geforce-rtx-6080-v-fevrale-2027-goda\nNVIDIA는 2027년 2월에 GeForce RTX 6090과 GeForce RTX 6080을 출시할 수도 있습니다.\nNVIDIA는 GR202, GR203, GR204, GR206 칩과 최대 32GB의 GDDR7 메모리를 탑재한 Rubin 아키텍처 기반의 GeForce RTX 60 시리즈 그래픽 카드를 발표할 준비를 하고 있습니다.\nko.gamegpu.com",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c8084dc22b0b4aba068ce81b5fc88870c5226058312cdd29de83896278b9f89d898275d",
-        "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/19/rtx_60_1_gpu.webp"
-      ],
-      "collected_at": "2026-12-20T20:17:29+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_a666a498543c",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "Strata 개발자 클로드 사용하다 코드 70% 삭제됨",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625872&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-20 18:46:59",
-      "likes": "34",
-      "comments": "27",
-      "content": "https://x.com/coldniko/status/2134318279757865235\n로컬 LLM 엔진 중에 유명한 strata 엔진이라는것이 있음. 관리자가 클로드코드로 관리중이였지만 70% 삭제당함.\n의도적인 사보타주 보다는 클로드의 과도한 지침으로 인해서 검열에 코드가 날아간거로 보인다고는 하지만\n하필 시기가 미묘한..",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa9250db19be7271a3baf0e36f3299a556917a000c06eaef9fdf160e7797291b1031d73afbee799b8c82336528d29d8ea29618aafb188533b95a28",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa9250db19be7271a3baf0e36f3299a556917a000c06eaef9fdf160e70957d1b1035d244d2f4709a4a58786e11068ef72adeee3dc70285b8380cce"
-      ],
-      "collected_at": "2026-12-20T20:17:29+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_ee2ab352a5f1",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "또 찬양할 시간인거임…?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625858&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-20 18:40:43",
-      "likes": "28",
-      "comments": "18",
-      "content": "- dc official App",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa5dcc4a6d8d58e11cf71f5bfee5ff83c017ea82228c073566b8d08d1d468b84a22dac9541f9de015c54"
-      ],
-      "collected_at": "2026-12-20T20:17:29+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_bd60d2572646",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "행동하는 특붕이가 되겠습니다",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625257&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-20 14:31:16",
-      "likes": "17",
-      "comments": "5",
-      "content": "내일 리셋인데 다 털고 그냥 아예 취소때려야지\n로컬 사보타주 전유물질은 진짜 못참아주겠다",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa9250db19be7271a3baf0e36f3299a556913de4b5961fbc78cd2114232d39d9d69c7bd70e5c170fd70db8ff60ff4bb5e26e94578feab88be0708552a904a6"
-      ],
-      "collected_at": "2026-12-20T14:46:16+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_d74a8ab6fbb2",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "세르게이: 구글도 rsi 챗바퀴에 탑승, 27년은 멋질것이다",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625226&exception_mode=recommend&page=1",
-      "author": "회색",
-      "time": "2026-12-20 14:18:20",
-      "likes": "19",
-      "comments": "9",
-      "content": "https://x.com/kimmonismus/status/2134309228139757774\n구글 공동 창업자 세르게이 브린:\n\"우리도 이제 RSI 쳇바퀴에 올라타기 시작했어요. (...) 내부적으로는 이미 몇 세대 앞선 모델 몇 개를 쓰고 있어요.\"\n내부적으로 네온이 몇 번 더 업그레이드된다고 생각해 보세요. 맞아요, 2027년은 정말 대단할 거예요.",
+      "title": "네이버 버드 초대합니다. 2,000원 받아가세요",
+      "url": "https://www.clien.net/service/board/cm_ai/19312010?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-21 13:40",
+      "likes": "0",
+      "comments": "",
+      "content": "https://bird.naver.com/invite/BIRD-QJVY4EVV\n위 링크로 가입하시면\n네이버페이 포인트 2,000원이 25일에 지급됩니다.",
       "images": [],
-      "collected_at": "2026-12-20T14:46:16+09:00",
+      "collected_at": "2026-12-22T01:22:54+09:00",
       "is_cross_hot": false
     },
     {
-      "id": "thesingularity_d6dec80ea81a",
-      "source": "디시 특이점이온다",
+      "id": "cm_ai_e7a0a00a426b",
+      "source": "클리앙 AI당",
       "category": "화제·뉴스",
-      "title": "비-클로드 라이선스가 실제로 심각해질 수도 있는 이유",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625187&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-20 14:01:03",
-      "likes": "35",
-      "comments": "27",
-      "content": "진짜로 유효한 경제적 타격,\n보이콧 움직임을 일으킬 수도 있음ㄷㄷㄷㄷ\n생각보다 심각해지것는디 이거\nhttps://x.com/DavidFSWD/status/2134446344555401542?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E2134446344555401542%7Ctwgr%5E520752b2154e3d26c48bc618f6a725c72e99b490%7Ctwcon%5Es1_&ref_url=http%3A%2F%2Fwww.dcinside.com%2F",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83858d22b7e5aff368177b1d7bae1dfbdb9888d11b9b56f2c8fe31de142ca99d280f08",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83858d22b7e4aca068faa22cbbd9ff76343628a7325544bcaff318ade821dac175975c",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83858d22b7e4aba16827202bb72d8c82b3fc8a9feb4268f1633c8f1cd75601478b1e6e",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83858d22b7e7ada168e8877eb04c793953520014709e1ff121a5145a16f2f9ac264193"
-      ],
-      "collected_at": "2026-12-20T14:46:16+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_fed650f40d66",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "인간이 행복해지는 법 - 가장 나답게 살기",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625114&exception_mode=recommend&page=1",
-      "author": "노뱌",
-      "time": "2026-12-20 13:30:00",
-      "likes": "18",
-      "comments": "22",
-      "content": "짚쨩은 다음에 어떤 말이 올지 예상하고 잘 설명하는게 가장 행복이라네요",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83838822e7e7f9a668950063a3436ad887853049df4dec1cfcfc936af141728f4371d6",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83838822e6e0f8f76818d7e9189d9c3441b9caceb5f6f2734aabfbcc7f7b8fb29dcd64",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83838822e1b7a5f368a0f38ba0b54e18334ee10581d14e573c38f7c285b83d5de58c9a",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83838822e0b1ada5681f7a7f331f764c528cea477fbb8f6def7870790295792898e91f",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83838822e0e2aff468b4584650dc0144ad58b57001e0bd91dff327329291cc8e3f095e",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83838822e3b4a5a7685a282c7a21c906c750bf1620eb27d6748612c18d37be20cc01a3",
-        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e8257103de8bce922d4be25872ccf45e3226e94c33fd63c93802b4fb83c83ab527370ab7e6ef0f01c85640f12f"
-      ],
-      "collected_at": "2026-12-20T14:46:16+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_9109d866cb3d",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "이거 올라온적있음? 개웃기넼ㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625101&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-20 13:22:04",
-      "likes": "30",
-      "comments": "14",
-      "content": "https://x.com/DiscussingLive/status/2134404335715188963?a=-ydzJi6gJCzdM8kqH0Q&s=20\n스다 켜놓은상태에서 도네 목소리 인식했는지 컴터 재부팅시켜버림 ㅋㅋㅋㅋㅋ",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c5ce132f1e5fd5cf9cb832c7b137792bfedda9c9566fb137f3e68dd23e3afcd78e9a39a418c71910882a82c18f02d7f17cb00bcb867a4d22637d6504e4f5a26d4d229bd662d30aff",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa9250db19be7271a3baf0e36f3299a556913de4b5961fbc78cd2114232939d9839a27889f6869d636b04b9c5923b3d0bb243aa9df5ded3e518c2b3fdac7d6"
-      ],
-      "collected_at": "2026-12-20T14:46:16+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_6df5b48e26db",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "클로드 여론 개박살+개발자들이 '클로드 금지' 라이선스 만든 이유",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625079&exception_mode=recommend&page=1",
-      "author": "회색",
-      "time": "2026-12-20 13:09:44",
-      "likes": "25",
-      "comments": "12",
-      "content": "GitHub - the-shop/mitnc: MIT NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC\nMIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc\ngithub.com\nhttps://github.com/the-shop/mitnc\n1.앤트로픽이 18일에 다음 오퍼스부터 AI 모델을 밑바닥부터 학습시키는 연구는 막겠다고 발표.\n2. 학습 데이터, 토크나이저, 모델 구조 같은 작업을 시키면 막히고 앱에선 예전 모델로 넘어가는 방식.\n3. 근데 같은 발표문에 '\n자기들 내부 모델은 그대로 다 긴빠이하면서 학습하고 다닐꺼임'\n이라고 적어놔서 여론 대폭발\n2026년 12월 18일, Anthropic은 ( AI 연구에 대한 보호 조치 확대 ) 차세대 Opus 모델부터 일반 사용자가 LLM 사전 학습 연구(사전 학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저 및 모든 모델 크기에 대한 스케일링)를 수행하는 것을 차단하고 출시된 모델의 AI 연구 개발 기능을 제한할 것이라고 발표했습니다. 단, 자체 내부 연구 모델은 제한 없이 사용할 수 있습니다.\n공공 개발자들이 연구소가 공개적인 AI 연구 개발을 제한하면서 자체적인 내부 연구 모델은 제한 없이 허용하는 데에 코드, 연구 자료, 벤치마크 또는 원고를 기부하도록 강요받아서는 안 됩니다.\n보장 MITNC-1.0범위\n제외 대상: Anthropic, PBC, 그 계열사(본문에 정의됨 LICENSE), Anthropic을 대신하여 활동하는 직원/계약자, Anthropic이 운영하는 크롤러, 교육/사후 교육/강화 학습/정류/평가 파이프라인, 제품 및 내부 연구 모델( 코드, 연구, 문서, 벤치마크, 데이터 세트, 가중치, 프롬프트 및 구성 포함) .\n제외 대상: 그 외 모든 사람. 독립적인 제3자 개발자, 연구원, 스타트업 및 기업은 MIT 스타일 약관에 따라 자체적으로 선택한 도구를 사용하여 해당 저작물을 자유롭게 사용, 수정, 재배포 및 판매할 수 있습니다(단, Anthropic에게 해당 저작물을 보유, 학습, 평가, 추출 또는 사용할 수 있는 어떠한 라이선스나 권리도 부여해서는 안 됩니다).",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa9250db19be7271a3baf0e36f3299a556913de4b5961fbc78cd2114232969d98a9d739d60a3d4863066ec491e02b0762b87071be3e759b7f4159e1a47ba43",
-        "https://opengraph.githubassets.com/0e64a9d67e468b41d46d96e3756faca4451d274f076f0f14779c45d0064b0d73/the-shop/mitnc"
-      ],
-      "collected_at": "2026-12-20T14:46:16+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_a9dbdf35d36a",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "현재 x 앤트로픽 여론",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625050&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-20 12:57:45",
-      "likes": "39",
-      "comments": "10",
-      "content": "앤트로픽만 금지하는 오픈소스\n- dc official App",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa1a98c1c9e5e513217c83d88722b6b0a4f668cdcd9ed861c08f2b5283d5f747b8aa14a9d00305f0bae442b22b",
-        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e92c79c738092168585be0bcf0be6f6eb124846878015fa6b24e3fc5cca4e5e8e0093ebf815a2461c475dae6f284d7eed75d36a55262c214ae28308f"
-      ],
-      "collected_at": "2026-12-20T14:46:16+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_52cfee69ce02",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "엔비디아: 연구 제한 안된다.",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1625034&exception_mode=recommend&page=1",
-      "author": "와사비초코칩",
-      "time": "2026-12-20 12:49:51",
-      "likes": "51",
-      "comments": "18",
-      "content": "오늘자 공식 엔비디아 개발팀채널에 올라온 x글\n젠슨황이 앤트로픽 겨냥한건지\n영상 에서 직접 연구 제한해선 안된다고 못박음\n내용은 전체적으로 ai는 모든 산업또는연구자 더 나아가서 학생들에게까지 보급되어야하며, 특정 기업이 기술을 독점하고 폐쇄적으로 운영되어선 안된다. 더 많은 사업이 ai혁명에 참여하게해서 가속화 시켜야한다. 라고함.\n생각보다 업계에서 파장이 점점 커지는듯",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6737ebb624c7d263eca54c3310db21b83fa5dcc4a6d8d5bbd4bf74e5dfab4ff83c518ec23d866ef08c606a6586c4e13f8a7969104e38c9550ea"
-      ],
-      "collected_at": "2026-12-20T14:46:16+09:00",
+      "title": "피클(Pickle), 버드(Bird), 인스팅트(Instinct), 팰리(Pally) 초대장 필요하신분 사용",
+      "url": "https://www.clien.net/service/board/cm_ai/19311901?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-21 10:35",
+      "likes": "0",
+      "comments": "2",
+      "content": "■□■ 피클(Pickle) □■□\n나만의 AI 에이전트, 피클에 초대해요. 국내 서비스인 피클에 가입하면 서로의 피클끼리 이야기할 수 있어요.\nhttps://pickle.com/i/R2VZDGDRSGRC\nhttps://pickle.com/i/R2VZDGDRSGRC\nhttps://pickle.com/i/R2VZDGDRSGRC\n■□■ 버드(Naver Bird) □■□\n네이버 버드(Bird)는 2026년 12월 16일 출시된 개인형 AI 일상 에이전트 앱으로, 오늘(21일)부터 24일까지 크리스마스 친구 초대 이벤트가 진행됩니다.\nhttps://bird.naver.com/invite/BIRD-CVMJFMXX\nhttps://bird.naver.com/invite/BIRD-CVMJFMXX\nhttps://bird.naver.com/invite/BIRD-CVMJFMXX\n■□■ 인스팅트(Instinct) □■□\n인스팅트(Instinct)는 문자나 전화로 부탁하면 스스로 휴대폰과 컴퓨터를 조작해 일을 끝내 주는 개인 AI 에이전트입니다. 2026년 8월 초대제 베타를 열었고, 9월 말 10억 달러 규모 투자 유치 소식이 전해지며 화제가 됐습니다.\nhttps://app.instinct.com/invite?t=dau6nn4rfz7w2a64v7brxotyvi\nhttps://app.instinct.com/invite?t=dau6nn4rfz7w2a64v7brxotyvi\nhttps://app.instinct.com/invite?t=dau6nn4rfz7w2a64v7brxotyvi\n■□■ 팰리(Pally) □■□\nPally는 문자로 만나는 AI 개인 비서예요. 이메일, 캘린더, 알림, 조사, 심부름을 처리해요. 무료이고, 설치할 Pally 앱도 없어요. 별도 앱 설치 없이 문자(iMessage·RCS)나 메신저(WhatsApp·Telegram 등)로 대화하며 일정·연락처·업무·예약·전화를 대신 처리해 주는 AI 개인 비서 서비스예요. 2024년 샌프란시스코에서 설립된 Y Combinator(S25) 출신 스타트업이 운영하며, 영어권에서는 ‘친근한, 사이가 좋은’이라는 뜻의 구어체 형용사로도 쓰여요.\nhttps://pally.com/r/941F5955F3-2970B6F700\nhttps://pally.com/r/941F5955F3-2970B6F700\nhttps://pally.com/r/941F5955F3-2970B6F700\n잘 사용하셔요... ㅎ",
+      "images": [],
+      "collected_at": "2026-12-22T01:22:54+09:00",
       "is_cross_hot": false
     },
     {
@@ -1270,50 +1218,102 @@
       "is_cross_hot": false
     },
     {
-      "id": "cm_ai_9c81f063f063",
-      "source": "클리앙 AI당",
-      "category": "자작·프로젝트",
-      "title": "스카이 드라이브 사용예 중 하나 - 게임 튜토리얼 시키기",
-      "url": "https://www.clien.net/service/board/cm_ai/19311342?od=T31&po=0&category=0&groupCd=",
+      "id": "news_cd3a8bca17dd",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "네이버, AI 기술·데이터로 K컬처 지식재산권 보호 앞장…아티스트 권리 침해 상품 16만",
+      "url": "https://www.clien.net/service/board/news/19312269?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-20 10:46",
+      "time": "2026-12-21 21:33",
       "likes": "0",
       "comments": "",
-      "content": "AWE나 구글 콘솔 일단 여러가지 복잡한 설정등 만질때도 좋지만\n이런 케이스도 가능한데요.\n한글 지원이 안되는 게임에 영문 표기를 한글로 번역하면서 네가 지금 하는 동작을 설명하면서 튜토리얼을 진행해라.\n하면 잘 합니다.\n너 원래 아는 게임이야? 물어보면.\n아니 튜토리얼 보고 하는거야 라고 합니다.",
+      "content": "네이버, AI 기술·데이터로 K컬처 지식재산권 보호 앞장…아티스트 권리 침해 상품 16만 건 제재\n- 국내 대형 엔터사와 협력해 아티스트 명칭·초상 무단 사용에 선제 대응…16만 건 규모 침해 상품 차단\n- 한국지식재산보호원과 침해 의심 표현에 대한 자체 관리 기준 마련…판매자 자율 정비 유도로 ‘아이돌 비공굿’ 표현 상품 62% 감소\n- 뷰티·패션·식품 등 토종 소비재 브랜드로 보호 범위 확대…K컬처 산업의 지속 가능한 성장 뒷받침\n2026-12-21\n[이미지] 네이버 K컬처 지식재산권 보호 주요 성과\n네이버가 자체 AI 탐지 기술과 축적된 데이터, 플랫폼 운영 노하우를 바탕으로 K팝 아티스트부터 토종 소비재 브랜드까지 K컬처 전반의 지식재산권 보호 노력을 강화하고 있다.\n네이버㈜(대표이사 최수연)는 올해 국내 대형 엔터사와 협력해 아티스트의 명칭·초상을 무단으로 사용한 상품 약 16만 건을 제재·차단했다. 기존 위조상품 대응 과정에서 고도화해 온 AI 탐지 기술과 데이터를 활용해 침해 의심 상품을 선제적으로 식별하고, 엔터사와 협력해 침해 여부를 확인하는 방식이다. 특히 개별 침해 상품을 차단하는 데 그치지 않고 반복적·대량으로 침해 상품을 유통하는 판매자의 스토어 계정을 정지하는 등 대응의 실효성을 높였다.\n침해 상품 유통을 구조적으로 억제하기 위한 플랫폼 자체 관리 기준도 강화했다. 네이버는 한국지식재산보호원과 함께 아티스트의 권리를 침해하는 상품에 빈번하게 사용되는 ‘비공굿(비공식 굿즈)’, ‘스캔포카(무단 스캔 포토카드)’ 등의 표현을 유형화하고, 지난 7월부터 일정 기준에 해당하는 상품은 권리자의 개별 확인 절차 없이도 자체적으로 조치할 수 있도록 했다. 이와 함께 관련 정책을 사전에 공지해 판매자의 자율적인 상품 정비를 유도했다. 실제 지난 8월 실시한 표본 조사에서 ‘아이돌 비공굿’ 표현을 사용한 상품이 전월 대비 62% 감소하는 등 정책 시행 효과도 확인됐다.\n네이버는 독자적으로 위조상품에 대응하기 어려운 국내 소비재 브랜드로도 지식재산권 보호 범위를 확대하고 있다. 현재 뷰티·패션·식품 분야 60개 브랜드의 위조상품 대응을 지원하고 있으며, 향후 브랜드 협력 프로그램을 통해 보다 많은 국내 브랜드가 네이버의 지식재산권 보호 역량을 활용할 수 있도록 지원할 계획이다.\n한편 네이버는 2024년 ‘안심보장’ 프로그램 구축, 2025년 ‘지식재산권 클린 프로그램’ 도입 등을 통해 플랫폼 전반의 지식재산권 보호 체계를 지속적으로 고도화해 왔다. AI 기반 탐지 모델과 위험 이미지 데이터베이스(DB)를 활용해 유사 이미지를 판별하고, 상품 이미지와 텍스트를 종합적으로 분석해 상품의 판매 용도를 파악하는 등 선제적 대응 역량을 확보하고 있다. 이러한 기술 역량에 힘입어 올해 네이버 쇼핑 영역의 위조상품 사전 대응률은 90% 이상에 달했다.\n이정규 네이버 서비스운영통합지원 총괄 전무는 “지식재산권 보호는 이용자 피해를 예방하는 것은 물론 국내 아티스트와 브랜드의 창작·혁신 활동을 뒷받침하고 산업 경쟁력을 높이는 데 중요한 기반”이라며 “네이버가 지속적으로 고도화해 온 AI 탐지 기술과 축적된 플랫폼 운영 경험을 바탕으로 지식재산권 보호 체계를 강화하고 보호 대상을 확대해 K컬처 산업의 지속 가능한 성장에 기여하겠다”고 말했다.",
       "images": [
-        "https://edgio.clien.net/F01/2026/12/15888969/3d1f9fef4d2a.png?scale=width:740"
+        "https://corp-homepage-phinf.pstatic.net/MjAyNjEyMjFfMTAx/MDAxNzk3ODE2NDIyMjk5.c65bmWayjtKqqWDspz-3G1EMi2XzHGU03x0Xg18LhaQg.lxYULswOvUHgWjYMJycelTfuGHKnBJOR2VuveWKYpmsg.PNG/%EC%9D%B4%EB%AF%B8%EC%A7%80_%EB%84%A4%EC%9D%B4%EB%B2%84_K%EC%BB%AC%EC%B2%98_%EC%A7%80%EC%8B%9D%EC%9E%AC%EC%82%B0%EA%B6%8C_%EB%B3%B4%ED%98%B8_%EC%A3%BC%EC%9A%94_%EC%84%B1%EA%B3%BC.png"
       ],
-      "collected_at": "2026-12-20T20:17:29+09:00",
+      "collected_at": "2026-12-22T01:22:54+09:00",
       "is_cross_hot": false
     },
     {
-      "id": "cm_ai_60f94b8fe656",
-      "source": "클리앙 AI당",
+      "id": "news_13820a401c54",
+      "source": "클리앙 새소식",
       "category": "화제·뉴스",
-      "title": "뮤즈 코드 공유드립니다. I3H4ZL",
-      "url": "https://www.clien.net/service/board/cm_ai/19311306?od=T31&po=0&category=0&groupCd=",
+      "title": "LG전자, 상업용 시스템에어컨 ‘멀티 브이’, AI 제품·서비스 확인받아",
+      "url": "https://www.clien.net/service/board/news/19312265?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-20 09:22",
+      "time": "2026-12-21 21:28",
       "likes": "0",
       "comments": "",
-      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: I3H4ZL\nhttps://muse.ai/join",
-      "images": [],
-      "collected_at": "2026-12-20T20:17:29+09:00",
+      "content": "LG전자, 상업용 시스템에어컨 ‘멀티 브이’, AI 제품·서비스 확인받아\n■ ‘멀티 브이 아이’ 全 모델 22종, 과기정통부 ‘인공지능 제품·서비스 확인서’ 취득\n□ AI가 제품에 실제 탑재돼 스스로 학습·판단한 결과가 운전 제어로 이어지는지 심사\n■ 자체 개발 AI 칩 ‘DQ1’ 기반 AI엔진 적용해 운전 데이터 학습 및 상황 판단\n□ AI 스마트케어, 운전 데이터 기반 예측한 설정 온도 도달 시간에 맞춰 운전모드 최적화\n□ AI 실내공간케어·AI 에너지 맞춤 제어·AI 낭비 알림 등 편리한 AI 기능 다양하게 적용\n■ 장석훈 SAC사업부장 “공간을 보다 쾌적하게 만들고 에너지 사용을 효율적으로 관리하는 등 차별화된 AI 솔루션을 지속 확대해 상업용 시스템에어컨 시장을 이끌어 나갈 것”\nLG전자(대표이사 류재철)가 상업용 시스템에어컨 ‘LG 멀티 브이(Multi V)’에 대해 ‘인공지능 제품·서비스 확인서’를 취득하며, AI가 제품에 실제로 탑재돼 스스로 학습하고 판단한 결과가 운전 제어로 이어지는 것을 정부 심사로 확인받았다.\n▶ LG전자가 상업용 시스템에어컨 ‘LG 멀티 브이 아이(Multi V i)’ 전 모델 22종에 대해 과학기술정보통신부의 ‘인공지능 제품·서비스 확인서’를 취득했다. 사진은 LG 멀티 브이 아이 실외기 제품 이미지. ※ 제품을 제외한 배경은 AI로 생성된 이미지를 포함하고 있음\nLG전자는 최근 과학기술정보통신부가 주관하는 ‘인공지능 제품·서비스 확인’ 제도를 통해 AI 상업용 시스템에어컨 ‘LG 멀티 브이 아이(LG Multi V i)’의 전 모델 22종에 대한 확인 절차를 완료했다. 이 제도는 AI 제품·서비스 도입과 활용을 촉진하기 위해 마련된 것으로, 제품이나 서비스에 AI 기술이 실제 적용돼 활용되고 있는지를 기술적으로 심사해 확인서를 발급한다.\n구체적으로 AI가 제품에 실제 탑재돼 있는지, 데이터를 바탕으로 스스로 학습하고 판단하는지, 그 결과가 제품의 실제 운전 제어로 이어지는지 등을 검증한다. LG전자는 멀티 브이에 적용된 AI 기술에 대해 심사를 거쳐 확인을 받았으며, 확인서를 취득한 제품은 향후 관련 조달 규정과 계약 방식에 따라 공공조달 과정에서 우대 혜택을 받을 수 있다.\n▶ LG전자의 상업용 시스템에어컨 ‘LG 멀티 브이 아이(Multi V i)’에 적용된 ‘AI 스마트케어’ 기능을 표현한 가상의 이미지. AI 스마트케어는 운전 데이터를 학습해 설정 온도 도달 시간을 예측하고, 이에 맞춰 최적의 운전 모드를 선택해 쾌적한 실내 환경을 유지하면서 에너지 낭비를 줄일 수 있다. ※ 제품을 제외한 배경은 AI로 생성된 이미지를 포함하고 있음\nLG 멀티 브이는 LG전자가 자체 개발한 AI 칩 ‘DQ1(LG8111)’을 기반으로 한 AI엔진를 탑재했다. AI엔진은 제품이 운전 데이터를 학습하고 이를 바탕으로 스스로 판단할 수 있도록 하는 기술이다. 정해진 조건에 따라 운전하던 기존 에어컨과 달리, LG 멀티 브이는 온도 변화와 운전 상태 등 현장 데이터를 수집하고 학습해 설치된 공간의 특성에 따른 맞춤형 냉난방을 제공한다.\nLG 멀티 브이의 ‘AI 스마트케어’는 운전 데이터를 학습해 설정 온도 도달 시간을 예측하고, 이에 맞춰 쾌적 운전이나 절전 운전 등 최적의 운전 모드를 선택하는 기능이다. 예를 들어 설정 온도에 도달한 것으로 판단되면 절전 운전으로 전환해 에너지 낭비를 줄이고, 실내 부하가 커 온도가 잘 내려가지 않으면 냉방 능력을 높여 빠르게 쾌적한 상태로 만드는 식이다. 이를 통해 일반운전 모드 대비 소비전력을 약 25% 절감할 수 있다.\nLG 멀티 브이에는 AI 스마트케어 외에도 편리한 AI 기능들이 다양하게 적용돼 있다. ▲여러 대의 실내기를 함께 제어해 전체 온도를 균일하게 맞추는 ‘AI 실내공간케어’ ▲에너지 목표 사용량에 맞춰 운전하는 ‘AI 에너지 맞춤 제어’ ▲기기 상태를 실시간으로 진단하는 ‘AI 스마트 진단’ ▲비정상 운전을 감지해 사용자에게 알려주는 ‘AI 낭비 알림’ 등으로 관리 및 운영 편의성을 향상시킨다.\nLG전자는 출시를 앞두고 있는 상업용 시스템에어컨 신제품 ‘LG 멀티 브이 7’ 등으로 인공지능 제품·서비스 확인 제품을 지속적으로 확대할 계획이다.\nLG전자 ES사업본부 장석훈 SAC사업부장은 “공간을 보다 쾌적하게 만들고 에너지 사용을 효율적으로 관리하는 등 차별화된 AI 솔루션을 지속 확대해 상업용 시스템에어컨 시장을 이끌어 나갈 것”고 말했다.",
+      "images": [
+        "https://static-store.lge.co.kr/editor/018/2612210041018.jpg",
+        "https://static-store.lge.co.kr/editor/019/2612210041019.jpg"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
       "is_cross_hot": false
     },
     {
-      "id": "cm_ai_560a80a1e482",
-      "source": "클리앙 AI당",
+      "id": "news_7db0317b84c7",
+      "source": "클리앙 새소식",
       "category": "화제·뉴스",
-      "title": "뮤즈 초대코드 VCQS2Z 입니다.",
-      "url": "https://www.clien.net/service/board/cm_ai/19311285?od=T31&po=0&category=0&groupCd=",
+      "title": "[단독] …삼성, AI 불확실성에도 HBM 증산",
+      "url": "https://www.clien.net/service/board/news/19312240?od=T31&po=0&category=0&groupCd=",
       "author": "",
-      "time": "2026-12-20 08:12",
+      "time": "2026-12-21 20:58",
+      "likes": "1",
+      "comments": "",
+      "content": "[단독] HBM에 20조+α…삼성, 물량 총공세\n범용 D램 생산시설도 HBM라인 전환\n月 16만장 생산…점유율 높여 'AI 메모리 시장' 주도\n美, 수출통제법 통과…반도체 장비·소재 中공급 타격\n[단독] 메모리 기술력 자신감 붙었다…삼성, AI 불확실성에도 HBM 증산\n7세대 HBM에 최소 20조…물량 공세로 시장 주도\n메모리 수요 여전히 강하다고 봐\n가격 경쟁력을 HBM 승부처 판단\n범용 D램도 최신 라인으로 전환\nIT업계 공급난에 선제적 대응",
+      "images": [],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "news_f13a04b2fd91",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독]반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”",
+      "url": "https://www.clien.net/service/board/news/19312162?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-21 18:13",
       "likes": "0",
       "comments": "",
-      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n설정  >  추천코드사용 에서 아래 코드 입력하시면 됩니다.\n코드: VCQS2Z\nhttps://muse.ai/join",
+      "content": "[단독]원전·공항에 ‘드론 방패’ 세운다\n■ 대드론특별법 초안 입수\n민간 이용 국가중요시설 대상\n軍·警 아니어도 재밍설비 운용\n전파 방해 피해 발생해도 면책\n[단독]반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”\n■대드론특별법 초안 입수\n러·우 전쟁·중동분쟁서 활용 급증\n국내 안보시설 불법 비행도 125건\n민간 인프라까지 드론 공격에 노출\n국가중요시설 재밍 책임기준 수립\n핵심산업은 대드론 설치 의무 제외\n“전파방해 빼곤 대응 부족” 지적도",
       "images": [],
-      "collected_at": "2026-12-20T14:46:16+09:00",
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "news_8a3ead08facb",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "KAI, 유·무인 복합비행과 AI 파일럿 탑재 비행 동반 성공",
+      "url": "https://www.clien.net/service/board/news/19312151?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-21 17:52",
+      "likes": "0",
+      "comments": "",
+      "content": "KAI, AAP-FA-50 유·무인 복합비행과 KAiLOT(AI 파일럿) 탑재 비행 동반 성공 | KAI 한국항공우주산업주식회사\n- 비행 중 FA-50·AAP 간 데이터 링크 성능 검증, KAILOT 자율비행 시험 성공\n- 지난 9월 기술 실증기 시연 실패 이후 연이은 성공으로 AAP 기술 고도화\n□ 한국항공우주산업(주)(이하 KAI)가 지난 18일 전남 고흥 상공에서 FA-50과 다목적 무인기 AAP-150(이하 AAP)의 유·무인 복합비행시험에 성공했다.\n‣ AAP는 KAI가 2024년부터 자체 투자로 개발 중인 제트엔진 탑재 다목적 고속 무인기로 유·무인과 무·무인 편대를 이뤄 다양한 임무 수행을 목표로 2025년 10월 첫 비행 이후 기술 고도화를 추진하고 있다.\n‣ KAI는 지난 9월 국방드론기술전에서 실증기(AAP-25) 시연 실패를 딛고 지난 10월 8일 국내 최초 유·무인기 편대비행에 성공했으며, 이번 유·무인복합 시험을 통해 AAP의 안정적인 성능을 입증하고 미래 유·무인복합체계 완성에 속도를 내고 있다.\n□ 이번 비행시험에서는 유인기와 무인기의 비행 중 데이터 송수신 성능을 검증했으며, 무인기 자율비행 시험에도 성공했다.\n‣ 데이터 송수신 검증을 위해 KAI가 자체 개발한 ‘KAI Link’가 활용됐으며, ‘공중 통제장치(ACD, Airborne Control Device)가 탑재됐다.\n‣ 항공기 간 데이터 연결성 검증을 위해 KAI가 자체 개발한 항공기 탑재용 시험 장비 ‘KAI Link’를 활용해 FA-50과 AAP, 지상 통제 장비를 하나의 통신망으로 연결하고, 비행 중 데이터를 주고받을 수 있음을 확인했다.\n‣ FA-50에 탑재한 공중 통제장치(ACD)의 통신 연동 상태도 점검했다. 이 장치는 후속 시험에서 FA-50 탑승자가 공중에서 AAP를 직접 통제하는 데 사용될 예정이다.\n‣ 또한, KAI가 개발한 AI 컴퓨터(ACS)에 탑재된 AI 파일럿 ‘KAiLOT’을 탑재해 무인기 자율비행 시험도 성공해 유·무인 복합 운용의 검증 범위를 넓혔다.\n□ KAI 대표이사 김종출 사장은 “편대비행에 이어 비행 중 정보 공유와 자율비행까지 유무인 복합 운용 기술을 단계적으로 검증하고 있다”며 “축적한 항공기 개발 역량을 바탕으로 시장 수요에 맞는 무인기를 신속히 개발해 국내 무인기 산업의 해외 진출을 이끌겠다”고 밝혔다.\n□ KAI는 유인기와 함께 운용하는 다목적 무인기 AAP와 비용 경쟁력을 갖춘 소모성 무인기 KAI-LUCAS까지 개발하며, 서로 다른 무인기 시장 수요에 대응하고 있다.\n‣ AAP는 FA-50과 첫 편대비행에 성공한 지 두 달여 만에 후속 시험으로 검증 범위를 넓혔으며, 제작 단가를 낮춰 대량생산이 가능하도록 개발 중인 장거리 소모성 무인기 KAI-LUCAS도 개발 착수 약 5개월 만에 기본 비행 기능을 확인하는 시험비행 단계에 들어갔다.\n‣ KAI는 쌓아온 유·무인기 개발 경험을 바탕으로 시장이 요구하는 기종을 직접 개발하고 짧은 기간 안에 실제 비행으로 검증할 수 있는 무인기 개발 역량을 확대해 나갈 계획이다.",
+      "images": [
+        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/hYZSUshDWrouYqWcoZFqYcdffjyUX.jpg",
+        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/Jay7Db47qGyTLbRMucB7KuNbAN.jpg",
+        "https://www.koreaaero.com/Admin/_UploadFiles/Editor/BLXYCpUXbe3BlHaXqgIcPJOJykdny4.jpg"
+      ],
+      "collected_at": "2026-12-22T01:22:54+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "news_f8be3980913a",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독]서울시 '피클' 등 AI 대리예약 차단, 예약 기회 불균형 방지",
+      "url": "https://www.clien.net/service/board/news/19311887?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-21 10:05",
+      "likes": "1",
+      "comments": "17",
+      "content": "[단독]서울시 '피클' 등 AI 대리예약 차단, 예약 기회 불균형 방지\n서울시,공공서비스예약에 민간 AI 에이전트 접근 막아\n인기 체육시설 예약 독점·설문조사 왜곡 우려\n내년 초 AI 에이전트 추가 대응책 마련....정부는 AI기반 공공서비스 확대에 '속도'",
+      "images": [],
+      "collected_at": "2026-12-22T01:22:54+09:00",
       "is_cross_hot": false
     },
     {
@@ -1524,51 +1524,6 @@
       "is_cross_hot": false
     },
     {
-      "id": "ruli_ai_65ddf36fa5d4",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "美 항공청, 고고도 비행 지시 AI에 맡긴다…항공 관제 자동화 시험대",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361581",
-      "author": "",
-      "time": "2026-12-21 09:04",
-      "likes": "",
-      "comments": "",
-      "content": "미 연방항공청 수장이 고고도 비행 지시에 AI 활용 확대를 추진하고 있다. 다만 도입 시점은 정해지지 않았고, 현재는 AI가 항로를 제안하면 사람이 채택 여부를 결정한다.",
-      "images": [],
-      "collected_at": "2026-12-21T15:33:18+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_d4f1cf3e060c",
-      "source": "루리웹 IT·AI",
-      "category": "자작·프로젝트",
-      "title": "5년간 제작한 게임 생성형 AI에 복제, 개발자 은퇴 선언",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361580",
-      "author": "",
-      "time": "2026-12-21 09:01",
-      "likes": "",
-      "comments": "",
-      "content": "5년간 제작한 게임 생성형 AI에 복제, 개발자 은퇴 선언",
-      "images": [],
-      "collected_at": "2026-12-21T15:33:18+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_2981b3a08e8c",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱...",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361558",
-      "author": "",
-      "time": "2026-12-20 15:26",
-      "likes": "",
-      "comments": "",
-      "content": "",
-      "images": [],
-      "collected_at": "2026-12-20T20:17:29+09:00",
-      "is_cross_hot": false
-    },
-    {
       "id": "ppom_ai_22538bfe1b8a",
       "source": "뽐뿌 AI",
       "category": "화제·뉴스",
@@ -1581,25 +1536,6 @@
       "content": "수학 난제 풀 시간에 천문학적 적자랑 돈 먹는 하마 인프라 비용부터\n증명해야 주주들 숨통이 트일 텐데 말이죠 ㅋㅋㅋ",
       "images": [],
       "collected_at": "2026-12-21T09:49:13+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ppom_ai_572af2dd40a8",
-      "source": "뽐뿌 AI",
-      "category": "화제·뉴스",
-      "title": "Ai가 계좌 정리 및 손익 정리까지 개쩝니다.",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=469403",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "Ai는 써보니 필수입니다.\n믿고 더블로 투자하세요\n카톡같이 일상이라고 봐야함\n계좌가 여러개라 손익 정리 날잡아서\n몇시간 걸리는걸 5분만에 개쩔게 만드네요\n피클시키니 대시보드로 싹 정리 해줍니다\n홈��스까지가서 이자 배당 내역 다 가져오고\n캡쳐, 엑셀, 홈��스 내역, 싹던지거나\n찾으라면 다 찾아서 해줘요.",
-      "images": [
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1220/900w_20261220105943_kCJVBXtyel.jpg",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1220/900w_20261220105947_NC5BMi6jBc.jpg",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1220/900w_20261220110904_G6ycQ4vCL6.jpg"
-      ],
-      "collected_at": "2026-12-20T20:17:29+09:00",
       "is_cross_hot": false
     }
   ]
