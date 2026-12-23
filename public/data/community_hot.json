@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:50",
+  "updated_at": "2026-12-23 16:58",
   "source_status": {
     "디시인사이드": "ok (10)",
     "에펨코리아": "error: HTTPStatusError",
@@ -11,65 +11,32 @@
   },
   "cross_topics": [
     {
-      "topic": "한국은행 세종 이전 관련 논란",
-      "sources": [
-        "디시인사이드",
-        "보배드림",
-        "MLB파크"
-      ],
-      "posts": [
-        {
-          "id": "dc_5e5a5b1192a6",
-          "source": "디시인사이드",
-          "title": "[더갤]속보) 한국은행 세종 이전"
-        },
-        {
-          "id": "bobae_0cd04ee3ac34",
-          "source": "보배드림",
-          "title": "한은 세종 ㄱㄱ"
-        },
-        {
-          "id": "mp_c416a715bd33",
-          "source": "MLB파크",
-          "title": "산은 잔류인거 보면 한은은 괘씸죄로 끌려가는거 같네요"
-        }
-      ]
-    },
-    {
-      "topic": "테슬라 FSD 관련 이슈",
-      "sources": [
-        "MLB파크",
-        "뽐뿌"
-      ],
-      "posts": [
-        {
-          "id": "mp_8c38c16601b7",
-          "source": "MLB파크",
-          "title": "중국산 FSD 존버하던 사람들 개망했네요"
-        },
-        {
-          "id": "ppomppu_f178fcfd6cd7",
-          "source": "뽐뿌",
-          "title": "테슬라 FSD가 대단한 기술이긴해도"
-        }
-      ]
-    },
-    {
-      "topic": "조희대 대법원장 관련 및 대학생/교수 시국선언 논란",
+      "topic": "조희대 대법원장 탄핵 및 시국선언 관련 이슈",
       "sources": [
         "보배드림",
+        "클리앙",
         "디시인사이드"
       ],
       "posts": [
         {
-          "id": "bobae_22e860ddd154",
+          "id": "bobae_a365ac856777",
           "source": "보배드림",
-          "title": "교수·연구자 453명, 조희대 파면 촉구 서명…\"정년 퇴임 .."
+          "title": "파면이 정답이다"
         },
         {
-          "id": "bobae_dcb1ace9a62b",
-          "source": "보배드림",
-          "title": "조희대측 또 아무말시전"
+          "id": "clien_77710c467b22",
+          "source": "클리앙",
+          "title": "조희대 탄핵 파면이 이루어져야 하는 이유."
+        },
+        {
+          "id": "clien_7614fde2cb04",
+          "source": "클리앙",
+          "title": "소추위 전략은 시간끌기 뿐인가 봅니다"
+        },
+        {
+          "id": "clien_dc641339e89a",
+          "source": "클리앙",
+          "title": "대학 시국선언을 선택적 정의라고 하는건 진짜 꼰대가 따로 없네요.."
         },
         {
           "id": "dc_7407affa3ed9",
@@ -77,14 +44,743 @@
           "title": "[국갤]속보/ 경희대 '조희대 탄핵소추통과 규탄 결의안' 가결"
         },
         {
-          "id": "dc_817041fe728f",
+          "id": "dc_4111bd01fa0f",
           "source": "디시인사이드",
-          "title": "[국갤]속보) 경희대 정족수 미달로 정회"
+          "title": "[해갤]탄핵 선결제 시국선언 '개념 연예인들'..다 어디갔나?"
         }
       ]
     }
   ],
   "posts": [
+    {
+      "id": "dc_f8be068a6683",
+      "source": "디시인사이드",
+      "title": "[미갤]휴머노이드 로봇 400대, 24시간 설거지 연습...png",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493830&_dcbest=1&page=1",
+      "author": "빌애크먼",
+      "time": "2026-12-23 16:56:01",
+      "likes": "1",
+      "comments": "7",
+      "content": "출처: 미국 주식 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3ea9df25eec72b&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc9e08976339ae4203c78597c0a7b6dcbc5463d4b81423a92ea50d26c8cb0539c47ac89a427f784faa46f58dfb994e20"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_0cd7937b5897",
+      "source": "디시인사이드",
+      "title": "[디갤][12] 연말정산간소화버전",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493829&_dcbest=1&page=1",
+      "author": "종말이후의고야옹",
+      "time": "2026-12-23 16:54:11",
+      "likes": "8",
+      "comments": "5",
+      "content": "2026 연말정산 간소 보고.\n사실 여기 12장 고를 떄는, 월별 베스트라기보다는 그 달의 출사 중엔 가장 즐거웠던 순간일까?를 더 염두에 둔 것 같다. 나름 다사다난 우왕좌왕이었지만 나쁘지 않던 한 해를 결산하는 입장에서 지금, 2026년 거의 다 살고 한층 늙은 내가 으으 10개월 전에 나는 오지게 작품성이 없군 이라고 비난하는기는 싫었거든. 그래서 그 때 좋아했던 사진인지? 혹은 지금 보니 또 즐거운 사진인지? 를 위주로 본듯! 물론 현실적으로는 연초에 있을 SWPA 비롯 몇몇 공모에 찌를 거 준비하느라 회심의 몇방은 아껴두느라 그런것도 있지만....\n각설하고 감상 부탁드립니다 :)\n그리고 마지막에 클스마스 카드 보내기(방명록에 새 기능 생겼더라고)도 염치없이 추가해보았으니 심심한 사람들 한 마디씩 남겨주고 가~\n------\n1월 강릉 일?출?\n전날(25/12/31)에 체감온도 -20도 찍던 선자령 등산하고 강릉가서 일출보려고 했는데...전날은 그렇게 맑았는데 1/1일 당일에 바다 위로 이렇게나 구름이!!!ㅠㅠㅠ 사진 하단에 보면 검은 점 같은게 다 사람인데 저렇게 많은 사람들이 칼바람에도 나와서 기다렸지만 해는 한참 후에야 구름을 벗어났다고 한다.... 그래서 나는 숙소에서 오뎅탕 뎁혀 먹으면서 창문으로 사진 몇장 빠르게 찍고 다시 자러 감ㅎㅎ\n2월 DDP 서패위\n첫 서패위 방문이었는데 아마 올초 중에 거의 제일 추운 날 아니었을까. 그렇지만 추위가 느껴지지 않을만큼 재밌는 기회였긴 했다. 내년에도 가야지~\n잡설은 사실 이 모델 분께 진심으로 존경이 들었는데, 찍을 떄도 아닛 저 전통의상에 보온이 얼마나 된다고ㅠㅠㅠ 그런데도 프로페셔널하게 자세 잡아주시는게 존경스러웠는데 나중에 보정하면서 보니까 콧물이 얼어있으셨더라. 라룸과 이보토로 열심히 슥삭슥삭해드렸음ㅎㅎ\n3월 봉은사 흑매화\n새렌즈(탐35150) 들이고 사진 찍으러 갈 구실 찾다가, 봉은사 매화 소식을 듣고 출근 전에 후딱 찍고 왔음. 근데 생각보다 매화가 배경을 기깔나게 살려서 찍기 쉽지 않더라. 아무래도 보통 절, 고택 등 전통적인 건축물과 어우러지게 조경이 되어있으니 그걸 살려보고 싶었는데 뭔가뭔가 뭔가가 뭔가임. 근데 나이 좀 있는 분들 풍경 사진 카페 같은 곳에 올리시는 매화 작례 보면 그냥 내가 실력이 구려서 그런 것으로....\n4월 어린이대공원 벚꽃\n누구나 다 찍는 벚꽃이라지만 그럼 어때~\n이 날이 토욜이었는데 아침에 비 많이 온대서 벚꽃 다 지겠군 하고 늦잠 자려고 했는데 눈떠보니 쾌청하기 말할수가 없는 최고의 날씨길래 모자눌러쓰고 카메라 두대 들고 튀어나감. 다만 욕심을 부려서 메인 바디에 크로스필터 씌우고 나갔는데.. ㅎㅎㅎ 벚꽃에 크로스필터 조합은 생각보다 추천하지 않습니다ㅎㅎㅎ 물론 몽환 좋아하는 사람이면 괜춘! 근데 나는 기본적으로 낭만이 없어서 그런가 선명한게 좋긴 한데.. 하여간 그래서 저 날 찍은 사진들은 다 유기했다가 얼마전에 다시 들여다보니 의외로 예뻐보이길래?? 데려와봄!\n근데 이게 내 3월 최애 사진은 아니고, 이때쯤에 내가 꽃을 미친듯이(그래봤자 출사 두번) 찾아다니면서 찍은 다른 사진들이 있긴 한데, 그것들은 지금 플젝으로 묶어서 이곳저곳 공모에 넣어볼거라 잘 되면 풀어보겠음. 딱히 비밀은 아니고 이전 다른 고닉 시절에 올려서 레전드 멘헤라력을 자랑하고 댓글수집 맥스 찍은적이 있긴 해서 기억하는 사람 있을지도?? (희망사항) 어쨌든 이 떄 찍은 다른 사진들도 또 풀어볼 날이 있기를.\n5월 한강에서 요트 타다가.\n서울 산지 4년?넘었지만 한강에서 카약이나 요트를 생각보다 쉽게(저렴함! 1~2만원?) 탈 수 있다는걸 알게 되고 바로 그 주에 실행했다. 그리고 평소엔 날씨요괴지만 종종 운이 대박 좋은 사람답게 역대급 노을을 만났음ㅎㅎ 그런데 이 날이 반포대교에 무지개분수 개장하는 날이었나 그랬는데 강 건너편 보니까 사람이 정말정말정말정말 징그럽게 많더라. 군집공포있는 사람으로써 굉장히 무섭다고 생각했음. 소신발언하자면 반포대교 무지개 분수(저 날 첨 보긴 했음)보다 노을이 훨씬 아름다웠거든.... 근데 다들 하늘이나, 붉게 물드는 건물들은 안 올려다보길래 내가 다 아쉬웠지만 그들도 그들 나름 즐거운 경험을 한 거겠지.\n6월 서천 갯벌.\n이 때 찍은 사진들이 평소 못 넘던, 습관의 벽?을 한 번 넘게 해준 계기라고 느낌. 다만 당시에 메인 바디는 혹시 모르니 안 들고, 세컨 바디인 후지(애초에 jpg딸깍머신으로 들인 거긴 함)만 썼는데 raw를 하나도 저장 안했음...ㅠㅠㅠ 그래도 여기서 찍은 흑백 사진들을 시리즈로 정리해서 이곳저곳 공모같은 거 찔러볼 준비 중인데.... 성과 안 나면 내년에 다시 갈 핑계로 삼아야지 오히려 좋아.\n참, 갯벌 재밌더라.... 맨발로 탐험하다가 조개에 발가락 베여서(거의 잘리는줄) 피 철철하긴 했지만ㅎㅎ 다들 인생이 무료하면 갯벌을 가보세요 다만 긴 장화나 튼튼하고 질긴 양말(신고 버릴걸로. 세탁 절대 불가임ㅋㅋ) 신고 들어가봐. 한 무릎까지 빠지는 곳 들어가면 발바닥 밑에서 조개들이 와글와글자글자글하고 진짜 뭐라 말로 표현이 안되는데 하여간 맨발로 조약돌길 걷는거랑은 차원이 다른 매력적인 감각을 느낄 수 있음.\n7월 한강 동서울철교. (사실 7월의 유일한 출사)\n이때쯤 계속 역대급 노을로 갤이 불타길래 나도 노을 찍고싶드아ㅏㅏㅏ (근데 더위에 나갈 마음이 안생겼음)하고 시동만 걸다가 오후에 나갈 일이 생겨서 그 김에 노을질 때까지 대기타려고 했는데 내가 간과한 것은, 한여름에 해는 7시가 한참 넘어야?진다는 것이다......++ 저 날 구름이 무거워서 대기탔어도 어차피 노을 못 봤을 것 같긴 함. 그래서 그냥 땀만 1리터 흘리고 철교 산책한 사람 됨. 그래도 평소 보이지 않던 구도로 한 두장 건져서 다행이라고 생각.\n8월 보령\n거친 바다를 좋아하다보니 바다는 무조건 동해지! 서해는 떼잉~해수욕이나 하는거지 했는데, 진짜 까암짝 놀랐다. 서해 일몰이 정말 동해 일출 못지 않게 아름답더라, 어쩌면 저날만큼은 내가 평생 본 일출보다도 더 감동적인 일몰이었음. 보통 날씨요괴긴 한데 종종 운이 좋은 편인건 맞는 듯. 내년에 또 가야지\n9월 DDP의 정기행사, 서울 패션위크\n몇 장의 사진 중에 고민했는데.... 나름 이 사진이 2월 서패위에서 찍은 사진(위에 있음)과 연계되는 것 같아서 이걸로 고름. 나중에 풀 연말정산 한다면 그때는 다 풀어봐야지.\n잡설은 이 즈음에 데일리 복용약 중에 세로토닌 관련 약이 부작용 나서 진짜.... ㄹㅇ진짜 핵힘들었는데 그래도 잼썼다. 사람 만날 일 없는 히키코모리아싸재택인간이다보니 이렇게 인간을 대거 찍을 수 있는 때가 재밌긴 해ㅎㅎㅎ 이때 만난 모델들 둘한테 영감 받아서 구상 중인 인물 추상 프로젝트도 있는데 이건 평생 고민만 하다 유기할까봐 걱정되기는 함. 어케든 되겠지. (참고로 세로토닌 부작용은 지금은 약 줄였기 떔에 갠춘)\n10월 집에서.\n이건 올릴지 말지 고민하긴 했는데.. 10월엔 개인 플젝 벼락치기 하느라 그냥 찍고싶어서 찍는 자유사진?을 거의 못찍었다. 그래서 플젝용으로 찍은 사진 중에 제일 식별 안될만한걸로 골라옴 (플젝이 자화상, 자전적 이야기 기반이었어서 나머지는 넘 특정될까봐). 벼락치기한 플젝은 해외 grant 공모에 낸 거였는데 떨어져서 상심 좀 했지만 그래도, 나를 더 잘 알게 되는 시간이었고 가능성은 봤으니까 앞으로 더 다듬어볼듯.\n11월 낙천정나들목 (잘 안 알려진 거 같은데 한강 감성 노을 스팟으로 핵강추)\n번아웃 씨게 와서 맘먹고 사진찍으러 나가려 한 날, 일이 꼬여서 해질녘에나 나가게 되어 엄청 속상했는데 그래도 무작정 나가보니 정말 좋았다.\n해가 막 넘어가면서 진하지는 않지만 곱게 물든 하늘과 은은하게 빛나는 가을이 유독 아름다웠음.\n12월 시외버스 안에서\n이렇게 뜨듯하고 눈도 안 오는 12월이라니(최애 계절은 무조건 겨울겨울하얀겨울)ㅜㅜㅠㅜ하며 괴로워하다 설악산쪽에 눈이 펑펑 왔다길래 바로 속초로 달려가던 길이었는데, 잠깐 졸다 깨니까 이런 풍경이길래 빛의 속도로 렌즈캡 벗기고 찍었음.\n내 트리에 크리스마스 카드 한 장만 남겨...주던지말던지\nhttps://gallog.dcinside.com/skate8170/guestbook?tree=1#dc-tree\n출처: 디지털 사진 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b4d72ff1d334b667bcc2a004d4&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28528f076ce364b02fecc6ad3215bf5350fcecd8df4f73fbd05553dc3150ec32c7d076ec894a509a23d26ea26fb970b3650b19f4be0cff713",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b4d72ff1d334b667bcc2a004d4&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28528f076ce364b02fecc6ad3215bf5350fcecd8df4f73fbd04053a91150ec67a94b78da20085387a516e82ccea330042ca9858b96119cb6e",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b4d72ff1d334b667bcc2a004d4&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28528f076ce364b02fecc6ad3215bf5350fcecd8df4f73fbd0b066ac6150ec72cef2f4b0944840f269ac58fa7436f7d3c0d3eab7e8f3ccedd",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b4d72ff1d334b667bcc2a004d4&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28528f076ce364b02fecc6ad3215bf5350fcecd8df4f73fbd0b573991150ec57ea7441b4c10545efad8b476d6ab28d1f0f0a53751aebcc33c",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b4d72ff1d334b667bcc2a004d4&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28528f076ce364b02fecc6ad3215bf5350fcecd8df4f73fbd52006a96150ec77e1abac1442d834bd1f46d2ffc01788f9ff7522dbc2580d35c",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b4d72ff1d334b667bcc2a004d4&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28528f076ce364b02fecc6ad3215bf5350fcecd8df4f73fbd52526b93150ec421a5631292ee687c3f217d5c8822e3814542a45ea2c391a6f7",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b4d72ff1d334b667bcc2a004d4&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28528f076ce364b02fecc6ad3215bf5350fcecd8df4f73fbd51053eca150ec77de50a3296ebd66e70384906802e6d54b2a5633de9de49a137",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b4d72ff1d334b667bcc2a004d4&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28528f076ce364b02fecc6ad3215bf5350fcecd8df4f73fbd50063ac1150ec22afb89ded4d1112e2cb53b2d7020870071c459add89f809511"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_950f8ce486c0",
+      "source": "디시인사이드",
+      "title": "[차갤]미친 나 여기 일본가면 가볼려고 했는데",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493827&_dcbest=1&page=1",
+      "author": "rxde",
+      "time": "2026-12-23 16:51:04",
+      "likes": "9",
+      "comments": "44",
+      "content": "출처: 차트 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb5d134f1d336a762a6c5bc05&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28229f66dce364913fbd66dcf2011ad6077a1294b70db8ad1b1cb7f18cf63e6ce850dcd40cc9aefbf001efee8aff7f5903fb35384b90ffc0aaeaf",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb5d134f1d336a762a6c5bc05&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28229f66dce364913fbd66dcf2011ad6077a1294b70db8ad1b1cb7f439a36e3ce00e342ca9c24931892c57f2d75f1535e5b2bbf3979cc8a1d2a5c",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb5d134f1d336a762a6c5bc05&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28229f66dce364913fbd66dcf2011ad6077a1294b70db8ad1b1cc7f11cc31e6ce5bf35ee6d964edd4ef50f1c5cd7e60ddc178620c6a60e7bcaa1a",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb5d134f1d336a762a6c5bc05&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28229f66dce364913fbd66dcf2011ad6077a1294b70db8ad1b1cc7f149862b5ce47b6e025cfe04c2a024a7c18b8d1d7afac12f115bc8fbb3056b0",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb5d134f1d336a762a6c5bc05&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28229f66dce364913fbd66dcf2011ad6077a1294b70db8ad1b1cc7f18cb6cb6ce58925fa15336a6570fe47678e146d9a627ba80872faf1e745447",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb5d134f1d336a762a6c5bc05&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28229f66dce364913fbd66dcf2011ad6077a1294b70db8ad1b1cc7f429530e4cea89629385de79aa9fba4989a93114244225f89e4617b8826c3a1",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb5d134f1d336a762a6c5bc05&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28229f66dce364913fbd66dcf2011ad6077a1294b70db8ad1b1cc7f45956de5ceb269a2764f65987cb40fd20ab1515607d3d31c793681e317228b",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb5d134f1d336a762a6c5bc05&no=24b0d769e1d32ca73fe783fa1bd62531230f05a470410ff5b2c3b20837cc7be28229f66dce364913fbd66dcf2011ad6077a1294b70db8ad1b1cd7f10cc67e2ce79f10f0d801b86edb364c6b4fbdbde4bcfa5c8eeba0d93a4a13d"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_be912074e1db",
+      "source": "디시인사이드",
+      "title": "[중갤]한국인 콘솔 유저 10명 중 7명이 닌텐도 사용",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493826&_dcbest=1&page=1",
+      "author": "woki7688",
+      "time": "2026-12-23 16:46:08",
+      "likes": "31",
+      "comments": "63",
+      "content": "콘텐츠 진흥원 피셜이래.\n- dc official App\n출처: 중세게임 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2cb2d521e4df3d&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8456f159410b51f941fb970f4df8ed467b9eda739d81e61ac63a1d3f55a9533c9f5598d8fb5f2be90e8e04152594ad01025b"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_d8f0f0b1b8cf",
+      "source": "디시인사이드",
+      "title": "[싱갤]싱글벙글 오늘자 씨알도 안먹히는 협박 ㅋㅋ",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493825&_dcbest=1&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-23 16:46:06",
+      "likes": "69",
+      "comments": "81",
+      "content": "이 경기에 퇴사 하겠다노~~~\n컄ㅋㅋㅋㅋ 하라노ㅋㅋㅋ 지방 백수 싱붕이들 취직 가즈아\n출처: 싱글벙글 지구촌 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1f0c6412be915d5c94fd498c6b87cdd26c7c08c480fad82f3cc00729f85241831ebf"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_27c368da0a6b",
+      "source": "디시인사이드",
+      "title": "[백갤]쌈장 올려도 맛있습니다",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493823&_dcbest=1&page=1",
+      "author": "백갤러(118.235)",
+      "time": "2026-12-23 16:41:01",
+      "likes": "27",
+      "comments": "33",
+      "content": "출처: 백종원의 골목식당 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871ee09d652dc6dd0c79ece6c205ccd5a9f34ff4d375762a7a8dc40c6a6897762842803c09fedef70ba584",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a01ed31d8dcc652f8c189df995d70deeaa9893c68db2cdb38c1aa38d3b17235a91f2fe413262a4efd116"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_b100b39d1edd",
+      "source": "디시인사이드",
+      "title": "[아갤]박물관에서 들어가서 내가 잘한점",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493821&_dcbest=1&page=1",
+      "author": "파이리야호",
+      "time": "2026-12-23 16:36:04",
+      "likes": "23",
+      "comments": "22",
+      "content": "휴재공지에 앉기 한명씩 점점 추가 되더니\n따라 앉더라 앉아있던거 쇼츠로 나오고\n22일 새벽엔 나 혼자 앉아있었음\n출처: 아이돌 컨텐츠 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=26addf36e6dd36b26bb1c2&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37254ae03f9de82c879a8e7e1be0cd5f2a1b41785fda11808ea5da34ef1047eafd1c8643c99130a9e1ffa9a2eae9c029967ee3fdb9b5cc2f5c08ba",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=26addf36e6dd36b26bb1c2&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37254ae03f9de82c879a8e7e1be0cd5f2a1b41785fda11808ea68f34ef121debfd1c807eab38e3e090a3dd78bb10d1c1d4db61e6346d8ef45604e6"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_1d9fcb050f3a",
+      "source": "디시인사이드",
+      "title": "[싱갤]싱글벙글 결혼 16년차라는 영국 왕자 부부 ㄷㄷ",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493819&_dcbest=1&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-23 16:31:11",
+      "likes": "14",
+      "comments": "45",
+      "content": "싹다 아빠닮앗다\n왕실유전자 졸라쌔네 ㅋㅋㅋ\n출처: 싱글벙글 지구촌 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1c5d6446bd906927d9d5bfda3667c5920c502766ae022bc28cf1e9ebf3d2a75b9c9e",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1c5d6446bcc597e8bd234aea3b82494caebc667adbfccd515b0bfdb7298896b9c12c",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1c5d6446bbc011c209556c0a0e7151abc0d5b60cd39bed0b6e4398c780e6f9ff72d1",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1c5d6446b996ab91bae7f922665653e87511f52ca377ca777534b987c08b62d1c0d2",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1c5d6449ee91bcd354fbad19cf0f55a6464b938d4193ce0fd9496f8820ef6b664e25",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1c5d6449ed93967f06f5ad6a78c4e79f65dd292683d2a088ea95faa9b52b31c8545c",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1c5d6449ecca3b77855fab98cec07b4cc54c473895f4b32f5d5ba1ea34d3a145a511",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebc8309936429bf185d9188c090a2e28abee6f659db6e8e49000cfb1c5d6449eb941551e1747b3715be101251b2e0f0459a65f1f432575047cb7f15c724"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_802bc26f1cd4",
+      "source": "디시인사이드",
+      "title": "[백갤]대예언 한다 ㅋㅋ",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493817&_dcbest=1&page=1",
+      "author": "ㅇㅇ(175.120)",
+      "time": "2026-12-23 16:26:02",
+      "likes": "70",
+      "comments": "56",
+      "content": "열탄\"불고기\" 라고 해서 피자에 파절이???\n거기다가 토마토 소스가 피자의 핵심인데 쌈장을 올려??\n이걸 만약에 골목식당 피자집 주인이 색다른 시도라고 메뉴에 넣었다면\n바로 음식이 장난이에유? 시전\n출처: 백종원의 골목식당 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871ee09d652dc6dd0c28b8e6c55c9986a9f34af5847520422deaa6dd761c0926d989f4f05d66576320c7d4",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871e8df2647d7a8576d1a0fa8ba6dbfe79421c58e5f8eccf90e9ae1205bac9bb292f73c9288575241fd08552",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871ee09d652dc6dd0c28bae6c709ca82a9f34af0867553373b7e85861c4856dfc61ed24867636b5be87996",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871e8df2647d7a8576d1a1ac8ba88bfe72421c5eb4abeef1a295b9bd56e4b2dc939e9b6d3d59be3782c4738c",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871e8df2647d7a8576d1a1ad8ba88ba82b421c5cb5ac14fa68e9a0b3daeac1fbd6615adfbad4aec0614db926",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871e8df2647d7a8576d1a1ae8baf85af7e421c58beff2ce99c70eb655cd8ba31106ff2e372e34f908f458c1d",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871ee09d652dc6dd0c29eee6c65c9884a9f34ef58475118fe48661176a3f6a4dddb59c99ab3bbac292965d",
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fb7c735f1c03da37a&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8455f1293051630fb572a059871ee09d652dc6dd0c29efe6c008cf83a9f34ba0d675a8a1213b6baa2fd6a6a6f2c3ce2d9806647136f401"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "dc_9df98dcf8dc7",
+      "source": "디시인사이드",
+      "title": "[중갤]스2  틀딱들 근황",
+      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493815&_dcbest=1&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-23 16:21:03",
+      "likes": "80",
+      "comments": "136",
+      "content": "공식이 바이러스유포해서 ㅈ됨\n출처: 중세게임 갤러리\n[원본 보기]",
+      "images": [
+        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2cb2d521e4df3d&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8456f159410b51f941fb970f4df8ec45299ee872e0dfd7e0b1cebb22504b663d3aad3381ca852a9c7b72c473eb4cdc2c9920"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_45d7039e765e",
+      "source": "보배드림",
+      "title": "이삭토스트 논쟁",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057615&vdate=",
+      "author": "한루살이",
+      "time": "2026-12-23 16:42",
+      "likes": "16",
+      "comments": "",
+      "content": "",
+      "images": [
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/16/CgwP1798011743_31715035.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_a365ac856777",
+      "source": "보배드림",
+      "title": "파면이 정답이다",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057614&vdate=",
+      "author": "유해시민",
+      "time": "2026-12-23 16:31",
+      "likes": "51",
+      "comments": "",
+      "content": "",
+      "images": [
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/16/on441798011076_250703905.jpg"
+      ],
+      "is_cross_hot": true,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_554213a5e12f",
+      "source": "보배드림",
+      "title": "지역 비하 좋아요 논란에 대한 꼴데 구단의 해명",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057611&vdate=",
+      "author": "일차로는추..",
+      "time": "2026-12-23 16:11",
+      "likes": "41",
+      "comments": "",
+      "content": "아하.....\n고양이는 아니네???",
+      "images": [
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/16/DhEQ1798009865_897779547.jpg",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/16/DhEQ1798009866_1429666662.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_5671420d07dc",
+      "source": "보배드림",
+      "title": "가슴에서 울려퍼지는 감동의 노래",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057607&vdate=",
+      "author": "진짜싼아이",
+      "time": "2026-12-23 15:57",
+      "likes": "41",
+      "comments": "",
+      "content": "대만 가수라 캅니다\n- 교양글 맛집 -",
+      "images": [
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/psh11798008799_1378249389.gif",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/psh11798008805_1353065824.gif",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/psh11798008812_33241220.gif"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_68472e7f45b9",
+      "source": "보배드림",
+      "title": "이재명이 미친 대통령인 이유",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057606&vdate=",
+      "author": "봄의왈츠네",
+      "time": "2026-12-23 15:48",
+      "likes": "187",
+      "comments": "",
+      "content": "누구도 지지율, 표 떨어질까 두려워서 안하는 거\n이재명이는 그냥 막함\n사람들 참 바보인 게\n이재명은 감옥보다도 더 지옥같은데서 자라고 성장한 사람임\n감옥이 두려웠으면 ㅆㅂ. 오늘날의 이재명은 없지..\n이재명은 감옥이고 지랄이고 신경 1도 안쓰고\n지 대통령 뭘 어떻게 해야 잘하는 건가\n그것만 머리 있는 사람임 고로 난 일만 할끼다 ㅋㅋㅋ\n딱 보면 알지  느그들 사람 볼줄 그래 모르나",
+      "images": [
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/15/AVQS1798008403_971399572.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_29ed35ba8334",
+      "source": "보배드림",
+      "title": "지난번 캐스퍼 같은놈이 또 있네;;,;",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057608&vdate=",
+      "author": "싸가지황",
+      "time": "2026-12-23 15:42",
+      "likes": "33",
+      "comments": "",
+      "content": "이새낀 캐스퍼 보다 더 한놈이여...\n면허 다 뺏었으면 좋겠다 ㅠ.ㅠ",
+      "images": [
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/h1051798008104_231305600.gif"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_ee6b38d8e52a",
+      "source": "보배드림",
+      "title": "일본이 살려면 한국과 병합해야된다.  jpg",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057609&vdate=",
+      "author": "스마일거북..",
+      "time": "2026-12-23 15:39",
+      "likes": "41",
+      "comments": "",
+      "content": "",
+      "images": [
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/bbjs1798007933_838408793.webp",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/bbjs1798007934_1124074118.webp"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_a5a293a38dd5",
+      "source": "보배드림",
+      "title": "태양이 눈부시던 지난 가을 어느날",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057612&vdate=",
+      "author": "진짜싼아이",
+      "time": "2026-12-23 15:38",
+      "likes": "15",
+      "comments": "",
+      "content": "",
+      "images": [
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/psh11798007255_338108365.gif",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/psh11798007810_1927421679.gif"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_26334a5e7507",
+      "source": "보배드림",
+      "title": "눈사람 함부로 발로 차지마라",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057613&vdate=",
+      "author": "이런변이있..",
+      "time": "2026-12-23 15:25",
+      "likes": "18",
+      "comments": "",
+      "content": "차로도 치지마라\n마이 아프다\nAi영상",
+      "images": [
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/upar1798006996_1633742491.gif",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/upar1798007001_130636888.gif",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/15/upar1798007004_231010184.gif"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "bobae_2eadfac9c35c",
+      "source": "보배드림",
+      "title": "아이언어치료센터에서 수업안하고 방치한 사건입니딘",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057602&vdate=",
+      "author": "동지니다",
+      "time": "2026-12-23 15:17",
+      "likes": "39",
+      "comments": "",
+      "content": "남양에 작년 4월부터 언어치료 다니고있는\n부모입니다.6살 남아를 원장이라는 남자 선생님께\n언어치료를 수업받았는데요 올해 7월부터\n이상하게 방에서 아무소리도 안들리는것 같아\n와이프한테 얘기했었고 그냥 문을 닫아서 안들리나\n싶었습니다 그때 당시 카톡도 올립니다\n그런데 올해 11월말 제가 다시 혼자 아이를 데리고\n갔을때 다른방은 수업하는 소리가 들리는데\n유독 저희 아이방만 하나도 안들려서 가까이서\n방에 귀를 대로 들었지만 역시 하나도 안들렸습니다\n그래서 와이프한테 얘기했고 와이프는 그런 선생님\n아니라면서 의심하지 말라고했지만 저는\n제가 갔을때만 저러는거 같다고 판단해서\n12.17일 주차장에 와이프를 놔두고 저만 아이와\n들어가 수업을 진행했습니다 그리고 아이가\n들어간후 와이프는 올라왔고 그때부터 와이프랑\n저랑 문에 귀를 대고 소리를 엿들었습니다\n30분가량 겨우 다섯마디 그것도 아이이름만\n부르는 소리가 났고 아이엄마는 마지막으로\n\"ㅇㅇ아 장난감 정리하고 앉아\" 이 소리를\n듣고 책상에서 다른수업을 하나 했지만 창문을\n가려놔서  약간의 빈틈으로 보이는\n장면은 선생은 손으로 뭘 돌리기만하고 아이는\n의자에 앉아 문만 쳐다보고 있던 모습에 억장이\n무너져 노크를하고 방에 들어갔습니다 그리고\n와이프는 울며서 어떻게 이렇게 하시냐고 그랬고\n저도 도대체 언제부터 방치했냐고 cctv좀\n보자고 했더니 외부 인터넷이 어쩌고 저쩌고\n해서 녹화가 안된다고 했습니다\n저랑 와이프는 거기서 소리지르고 경찰도\n부를수 있었지만 다른선생님들과 아이들에게\n피해가 갈까봐 저희끼리 얘기해본다고하고\n일단 나왔습니다\n그리고 이런저런 상의끝에 선생님께 언어치료\n수업만 전액 환붙 받자고 하고 대화한게\n첨부한 문자이고요\n그 이후론 다른 원장이라는 사람이 아내와\n이런저런 통화한 끝에 이번달 한달치만\n환불해준다는게 결론이었습니다\n문자보시면 아시겠지만 언어치료 선생도\n양심에 찔렀는지 올해 수업까지는 환불해주겠다고\n했는데 자기들끼리 무슨 합의를 봤는지 이번달 한달\n치만 환불해 준다고해서 저는 다 필요없다고\n돈 안받아도 되니 앞으로의 일은 본인들이 책임은\n지시라고 하고 이 글을 올립니다\n저는 조용히 끝내고 싶었지만 저들의 행동에\n분노를 느끼고 저 센터를 다니시는 부모님들께\n조금이라도 도움이 되시라고 글을 올립니다\n부디 열심히 하시는 다른 선생님들께는 피해가\n안갔으면 좋겠습니다",
+      "images": [
+        "https://file1.bobaedream.co.kr/bbs/freeb/2026/12/23/14/eunj1798006661_270877395.jpg",
+        "https://file1.bobaedream.co.kr/bbs/freeb/2026/12/23/14/eunj1798006665_935327837.jpg",
+        "https://file1.bobaedream.co.kr/bbs/freeb/2026/12/23/14/eunj1798006669_1723147444.jpg",
+        "https://file1.bobaedream.co.kr/bbs/freeb/2026/12/23/14/eunj1798006672_858097221.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "mp_a0a0fc96f7bd",
+      "source": "MLB파크",
+      "title": "내년 연봉인상율 얼마나 되세요??",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120775998&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "author": "",
+      "time": "2026-12-23 16:57",
+      "likes": "",
+      "comments": "",
+      "content": "직장인분들\n궁금합니다\n동결 아닌거에 감사해야되는 시기인가요? 아쉽네 기대보다\n추천\n0\n공유",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "mp_c4243032b98b",
+      "source": "MLB파크",
+      "title": "금융자산이10억이 너무 시시한이유",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120775983&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "author": "",
+      "time": "2026-12-23 16:56",
+      "likes": "",
+      "comments": "",
+      "content": "https://mlbpark.donga.com/mp/b.php?m=search&p=31&b=bullpen&id=202612150120659244&select=spf&query=%EC%A3%BC%EC%8B%9D&shop=&subselect=&subquery=&user=&site=donga.com&reply=&source=&pos=&sig=hgjRSYtgihRRKfX2hdaXGg-g4hlq\nㄹㅇ...댓글보면서 현타옴\n추천\n0\n공유",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "mp_540c47e1885d",
+      "source": "MLB파크",
+      "title": "이 중에 역대 TOP3는 누구죠?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120775974&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "author": "",
+      "time": "2026-12-23 16:56",
+      "likes": "",
+      "comments": "",
+      "content": "보아 장나라 엄정화 전지현 이효리 김태희 김희선 아이유 카리나\n추천\n0\n공유",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "mp_f3d01c53c382",
+      "source": "MLB파크",
+      "title": "이대 인원수 몇 명 이길래 9시간이나 걸린거에요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120775968&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "author": "",
+      "time": "2026-12-23 16:55",
+      "likes": "",
+      "comments": "",
+      "content": "ㅈㄱㄴ ㅈㄱㄴ ㅈㄱㄴ\n추천\n0\n공유",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "mp_ba9f06492a9e",
+      "source": "MLB파크",
+      "title": "양희은 - 그리운 친구에게(1991)",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120775965&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "author": "",
+      "time": "2026-12-23 16:55",
+      "likes": "",
+      "comments": "",
+      "content": "도미 후 암을 극복해내고 삶의 안정을. 되찾은 그녀에게 다가온 재기의 욕망. 오스트리아 빈에서 클래식 기타. 과정을 마친 어떤날.출신의 이병우와 미국 자택에서. 숙식을 하며 곡작업과 연습 끝에 나온 1991 앨범\n슈베르트/슈만/볼프 같은 유럽 예술가곡에야 견줄 수 없겠지만 양희은과 이병우 이기에 구현 가능했던,클래시컬한 정취가 담겨있습니다\n불펜의 간헐적/때때로/이따금 여신 아이유가. 커버한 가을아침 오리지널이 이 앨범. 이맘때면 숨길 수 없는 그리움에 관한 곡입니다\n추천\n0\n공유",
+      "images": [
+        "https://simg.donga.com/ugc/MLBPARK/Board/17/98/01/24/17980124380770.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "mp_e211bef21195",
+      "source": "MLB파크",
+      "title": "삼국시대에 왜(일본)의 존재를 어떻게 알았을려나요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120775959&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "author": "",
+      "time": "2026-12-23 16:55",
+      "likes": "",
+      "comments": "",
+      "content": "‌그 당시에 섬나라 일본의 존재를\n안 것도 신기한 것 같읍니다;\n추천\n0\n공유",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "mp_06a29b1117c5",
+      "source": "MLB파크",
+      "title": "이 중에 역대 TOP3는 누군가요?",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120775944&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "author": "",
+      "time": "2026-12-23 16:54",
+      "likes": "",
+      "comments": "",
+      "content": "손예진 송혜교 전지현 이효리 카리나 장원영 소녀시대\n추천\n0\n공유",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "mp_1c17cae90883",
+      "source": "MLB파크",
+      "title": "삼성 칸터, 국대 귀화선수 원한다 \"태극마크 달고 뛸 생각? 무조건 있어\"",
+      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120775941&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
+      "author": "",
+      "time": "2026-12-23 16:54",
+      "likes": "",
+      "comments": "",
+      "content": "\"한국 대표팀에 뛰는 건 영광이다.\"\n라건아(37, 200cm) 이후 공백이 길어지는 남자 농구 대표팀 귀화선수 자리에 서울 삼성의 튀르키예 출신 외국인 선수 케렘 칸터(31, 204cm)가 욕심을 냈다.\n칸터가 합류한다면 마줄스호에게도 큰 힘이 된다. 경기 후 칸터에게 한국 대표팀 귀화선수에 대한 관심을 묻자 \"당연히 생각이 있다. 다른 나라 국가대표로 뛰는 건 영광이다. 우리 팀 사무국과 정부에서 밀어주면 난 무조건 귀화선수로 한국 대표팀에 뛸 생각이 있다\"고 답했다.\n이제 공은 대한농구협회에 달려 있다. 그동안 협회 내부에서도 귀화선수 필요성은 꾸준히 제기됐다. 다만 돈 문제 때문에 대표팀 전력에 도움을 줄 '특급' 외국인 선수 귀화는 추진이 어려웠다.\n까다로운 한국 귀화 행정 체계도 발목을 잡았다. 협회가 칸터의 특별 귀화를 추진한다는 얘기가 나온지 오래지만, 아직도 귀화 여부는 미지수다.\n삼성 칸터, 국대 귀화선수 원한다 \"태극마크 달고 뛸 생각? 무조건 있어\"\nm.sports.naver.com\n추천\n0\n공유",
+      "images": [
+        "https://imgnews.pstatic.net/image/445/2026/12/23/0000500511_001_20261223165309632.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "clien_77710c467b22",
+      "source": "클리앙",
+      "title": "조희대 탄핵 파면이 이루어져야 하는 이유.",
+      "url": "https://www.clien.net/service/board/park/19313664?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:55",
+      "likes": "1",
+      "comments": "1",
+      "content": "조희대는 국회 법사위 국정감사에서\n증인선서 거부 자체만으로도 파면됐어야 했습니다.\n그 때 아닥하던 자들이\n지금 조희대 파면이 부당하다고 말하는건\n선택적 분노일 뿐입니다.\n증인선서 거부하는 대법관 본 적이 있습니까?\n다 봤잖아요~\n철학도, 원칙도 없는 자들이 정의,공정을 말하는건\n헛소리일 뿐입니다",
+      "images": [],
+      "is_cross_hot": true,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "clien_0be9a2febc81",
+      "source": "클리앙",
+      "title": "스타1 컴샛 스캔에 EMP 날리면 생기는 일",
+      "url": "https://www.clien.net/service/board/park/19313663?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:54",
+      "likes": "0",
+      "comments": "",
+      "content": "모공에 컴샛 스테이션에 EMP를 쓰면 에너지가 0이 된다는 글이 올라왔더군요. 댓글에도 스타1에서 되는지 헷갈린다는 반응이 있어서 찾아보니 브루드워에서도 똑같이 먹힙니다.\nEMP 범위(사방 64픽셀, 대략 4×4타일) 안에 걸리는 유닛과 건물은 실드, 에너지가 전부 0이 됩니다. 아군 컴샛도 예외가 없어서 본진 스캔을 켠 채 실수하면 그대로 먹통이 되겠네요.",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "clien_7614fde2cb04",
+      "source": "클리앙",
+      "title": "소추위 전략은 시간끌기 뿐인가 봅니다",
+      "url": "https://www.clien.net/service/board/park/19313662?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:53",
+      "likes": "0",
+      "comments": "1",
+      "content": "재판 좀 가보신 분이면 아실텐데,\n통상 기일 1번당 증인신문 2명, 많아야 3명이므로\n국회측이 요구하는 32명을 증인으로 부르려면,\n'1주에 증인신문기일 1번씩 불러도'\n16주, 즉 약 4~5개월을 증인신문만 하자는 겁니다.\n헌재가 이걸 다 채택해줄리도 만무하고,\n저렇게 증인만 부르겠다고 나서는건\n'사실 입증할 증거가 없으니 뭐라도 불러서 질문하다가 얻어걸리는 진술 나오나 보자'\n로밖에 안보입니다.\n즉, 소추사유를 입증할 증거나 카드가 국회에 없다는 얘기.",
+      "images": [
+        "https://edgio.clien.net/F01/2026/12/15891658/13b66df228140.jpg?scale=width:740"
+      ],
+      "is_cross_hot": true,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "clien_75a0d0ddd6c4",
+      "source": "클리앙",
+      "title": "여자 잠자리",
+      "url": "https://www.clien.net/service/board/park/19313661?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:48",
+      "likes": "0",
+      "comments": "",
+      "content": "어느 잠자리가 암컷인지 구분이 되시나요?\n저는 도저히 모르겠네요.",
+      "images": [
+        "https://edgio.clien.net/F01/2026/12/15891656/13c8316e1bb58.jpeg?scale=width:740",
+        "https://edgio.clien.net/F01/2026/12/15891657/13c8341fd1881.jpeg?scale=width:740"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "clien_dc641339e89a",
+      "source": "클리앙",
+      "title": "대학 시국선언을 선택적 정의라고 하는건 진짜 꼰대가 따로 없네요..",
+      "url": "https://www.clien.net/service/board/park/19313658?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:40",
+      "likes": "6",
+      "comments": "27",
+      "content": "전남대 에타에 전남대 학생들이 이렇게 까지 말하며 시국선언을 하는데\n그걸 선택적 정의니 뭐니 하는 꼰대들을 보며 진짜 2030이 무슨생각을 할까라는 생각을 다시 하게 만드네요\n저런 민주 대학생들에게 부끄러운 줄 아세요 정말로",
+      "images": [
+        "https://image.fmkorea.com/files/attach/new5/20261223/10683734412_486616_64bf5d5de62a5c98108772c03a474c0b.jpg.webp"
+      ],
+      "is_cross_hot": true,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "clien_24008b941560",
+      "source": "클리앙",
+      "title": "클리앙을 떠나신다는 분들을 보며.... 제발 가지 마세요.",
+      "url": "https://www.clien.net/service/board/park/19313657?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:39",
+      "likes": "0",
+      "comments": "13",
+      "content": "요즘 클리앙 내에 이선생에 대한 비난이 난무하기 시작하니\n마음의 상처를 많이 받으셨는지 선배님들 중에 클리앙을 떠나겠다는 분들이 종종 보이네요.\n그분들이 떠나는데 저도 미약하게나마 일조를 한 클리앙 26년생입니다.\n참고로 처음 들어왔더니 빈댓글이 막 달리고\n뭐 저한테 펨코에서 왔냐 어쩌냐 하시던데\n클리앙이 저의 첫 커뮤니티입니다.\n문재인 지지하고 박근혜 탄핵을 소리치며 응원했던 사람입니다.\n(이때까지는 사실 정치에 관심이 없었습니다.)\n저는 떠나겠다는 분들이 안 떠나셨으면 좋겠고,\n요즘 여론이 기울어서 할말이 많지만 참고 계신 조용한 지지자 분들도 적극적으로 의견을 내셨으면\n하는 마음에 글을 씁니다.\n여러분\n본인과 같은 생각을 하는 사람들만 모여서 으쌰으쌰 하는 게 좋은가요?\n맨날 똑같은 소리 하면서 반대 진영을 다 같이 비난하는 것이 좋은가요?\n그럴거면\n민주당 당원 게시판으로 모이는게 낫지 않을까요?\n끼리끼리만 소통을 하면 발전이 없고, 사고의 틀만 굳어질 뿐이잖아요.\n저는 저와 생각이 다른 분들의 의견이 궁금해서 클리앙에 들어왔습니다.\n역시나 클리앙에 저와 생각이 다른 분들이 많아서 클리앙이 즐거웠습니다.\n그래서 저는 그동안 제 글에 댓글을 다시는 분들과 정성껏 이야기를 나눴습니다.\n저의 의견에 반대하는 분들과는 더욱 열심히, 끝까지 댓글로 이야기를 나눴습니다.\n그러다보니\n정말 제 상식에서 완전 벗어나는 분들도 많이 보면서\n'아 좌파들은 이런 생각을 하고 사는구나'\n'아 민주당, 이재명 지지자들은 이런 생각을 하는 구나'\n라는 깨달음도 많이 얻을 수 있었습니다.\n생각이나 개념이 많이 달라도 그런 분들과\n논쟁을 나누는 것이 커뮤니티의 큰 즐거움 중에 하나가 아닌가요?\n국힘지지자는 사람도 아니라는 말씀들을 쉽게 하시던데\n아니 국힘이 무슨 녹색당, 기본소득당 같은 소수 정당도 아니고 대한민국에 적어도 30%가 지지하는 당인데\n그쪽 지지하는 분들도 훌륭한 분들부터 이상한 분들까지 다양하시겠죠.\n막연히 '저짝은 극우고 악마야' 이런 생각에 잠겨 살지 않으셨으면 합니다.\n왜냐면요.\n제가 클리앙 활동을 잠시 해보니\n민주당 지지하시는 분들 중에도, 참으로 합리적이고 논리적인 분들이 많으셨습니다.\n물론 속으로는\n'아니 이런 감성으로 어떻게 좌파 민주당을 지지하시지? 집안에 민주화 운동 유공자라도 계신가?' 하는\n생각도 여러번 했지만 생각보다 훨씬 저와 생각이 비슷하기도 하고 훌륭하신 분들이 많았습니다.\n차이점이라면 국힘을 저보다 싫어한다는 것 정도죠.\n여러분 결국 대한민국이 잘 되자고 하는 거 아닙니까?\n너무 세상을 이분법적으로 보지 마시고,\n생각이 다른 사람을 만날 수록 더 적극적으로 소통하셨으면 좋겠습니다.\n저는 조롱, 비난도 다 좋습니다. 다만 그 안에 의견, 반박, 사실이 담겼으면 합니다.\n빈댓글 이런 거 참 참신하고 별로입니다.\n이재명 덕분에 클리앙에 다양한 목소리가 모인다는 장점이 있지 않습니까?\n너무 싫어하지 마시고\n클리앙이 다양한 성향의 사람들이 모여서 건강한 논쟁이 이루어지는 공론의 장이 되었으면 합니다.\n지금이 그 기회 아닐까요?\n여러분이 다 떠나시면 제 입장에서는 클리앙 재미없어집니다.",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "clien_97d7541413c4",
+      "source": "클리앙",
+      "title": "연말에 돈이 좀 들어와서 시디즈 T50을 질렀는데 이런게 낫네요",
+      "url": "https://www.clien.net/service/board/park/19313656?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:38",
+      "likes": "0",
+      "comments": "3",
+      "content": "과거에는 돈 좀 들어오면 노트북 교체하거나, 전자제품 질렀습니다.\n듀오백 2.0 의자를 과감하게 시디즈 T50으로 업글했습니다.\n역시 이젠 의자 지르는게 더 체감되는 나이가 되었군요.\nT50 2세대 모델도 출시했지만 1세대도 충분히 좋습니다.\n허리를 받춰주는 지지대와 메시 등판 시원합니다.\n컴퓨터로 밥 벌어 먹고, 컴퓨터로 노는 사람들에게\n최우선 업글 순위는 의자, 책상, 키보드, 마우스가 아닐까 합니다.",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "clien_413b42881137",
+      "source": "클리앙",
+      "title": "한국신용카드 결제원 해킹 안내 (일부 병원 시스템 해킹)",
+      "url": "https://www.clien.net/service/board/park/19313655?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:36",
+      "likes": "0",
+      "comments": "3",
+      "content": "여러분 안심하십쇼!\n서울은 안전 합니다!!..\n라는 말이 떠 오르네요\n이제 털릴곳은 1금융권 이나 2~3 금융권\n뱅크런 사태말곤 없겠네요",
+      "images": [
+        "https://edgio.clien.net/F01/2026/12/15891646/13cbf0e822fc8.jpeg?scale=width:740"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "ppomppu_49f38eead384",
+      "source": "뽐뿌",
+      "title": "[G마켓] bhc 뿌링치킨브리또 120gX10팩 (19,260원/무배)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758470",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "https://m.gmarket.co.kr/n/showroom/201\n장바구니 쿠폰 2000원\n장바구니 쿠폰 받고 카드할인 받으면 19,260원 나옵니다.",
+      "images": [
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1223/900w_20261223124329_njyG9jZO1x.jpg",
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1223/900w_20261223124331_NuN6jcHDem.jpg",
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1223/900w_20261223124333_KxOfhIZmgE.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "ppomppu_179ef314a817",
+      "source": "뽐뿌",
+      "title": "[옥션] VISTA 15.6인치 포터블 휴대용 보조모니터 FHD(58,880원/무료)",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758353",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "5천원 중복쿠폰 받고 삼성/NH/롯데/BC 카드할인 받으면 58,880원 나옵니다. 15.6인치에 FHD인데 5만후반이면 싼맛에 서브용으로 메리트있습니다 터치형은 8.4나오네요",
+      "images": [
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/900w_20261222214312_1peXGeuszz.png"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "ppomppu_d39b4854d3c8",
+      "source": "뽐뿌",
+      "title": "노트북 램교체가 쉽다더니 쉬운게 아니네요",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=computer&no=705935",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "손톱이나 플라스틱카드로 커버 쉽게 열린다더니 손톱 안 되고 안 쓰는 카드도 2개 부러지고, 결국 일자드라이버에 휴지끼워서 겨우 열었는데,\n저 작은 나사를 열 수 있는 십자드라이버가 없어서 결국 못 열었습니다.\n안경 나사 조이는 드라이버가 있어서 돌리니 작아서 힘이 안 들어가고 십자 홈만 나갈까봐 포기하고\n내일 더 작은 드라이버를 사서 다시 해봐야겠습니다.\n노트북 3개를 바꿔야 하는데, 찾아보면 램/안 쓰는 카드/작은 드라이버 3개만 있으면 간단히 된다는데, 이게 간단하게 아니네요.\n-> 아래 내용은 2026년 12월 23일 14시 42분 15초에 추가되었습니다.\n이게 뭐라고 댓글이 만선이네요.ㅎ\n나름 30년전엔 업그레이드, 부품교체도 하고, 부품 사서 조립도 했었는데, 지금은 귀찮기도 하고,\n거의 십년만에 노트북 뜯어 드라이버가 없는 것인데요.",
+      "images": [
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/900w_20261222232530_sGHo7Ryift.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "ppomppu_2954678b8f41",
+      "source": "뽐뿌",
+      "title": "AD[마이클] 엔진오일 교체 2.3만원, 타이어 교체 5.3만원 쿠폰",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket&no=304892",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "- 발급쿠폰 :\n엔진오일 교체 2.3만원(첫교체)\n/ 1.5만원(재교체)\n타이어 교체 5.3만원(4본 교체시)\n/ 2.7만원(2~3본 교체시)\n- 적용차종 : 전 차종\n- 쿠폰코드 :\n뽐뿌쿠폰\n(앱 하단 '더보기' - '쿠폰함'에서 쿠폰코드 입력)\n- 쿠폰 적용가 :\n아반떼 엔진오일 교환 66,000원\nK5 엔진오일 교환 70,000원\n쏘렌토 엔진오일 교환 77,000원\n엔진오일+필터+클리너+공임이 모두 포함된 교환 총액입니다.\n* ZIC X7 교체 기준\n차종별 가격 및 이용 방법은 아래서 확인할 수 있습니다.\nhttps://mycle-ppomppu.vercel.app",
+      "images": [
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1201/20261201203226_9EZxVO0Gqy.png",
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1201/20261201203300_uTZ7U0Apjy.png"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "ppomppu_486fe4d4f8d2",
+      "source": "뽐뿌",
+      "title": "[배터리 특가] 벤션 CCC인증 22.5W 1만 ($9) 45W 2만($14) 65W 2만 ($25) /무료",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=109534",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "링크오류 해결방법:\n갤럭시: 1) 링크 꾹 눌러 새 창에서 열기 -> 해당 페이지에서 상단 알리익스프레스 앱으로 열기\n2) 알리앱 꾹 눌러서 설정 -> 기본 -> 기본으로 설정 -> 지원되는링크열기 비활성화\n아이폰: 사파리에서 링크 꾹 누르고  -> 새로운 탭에서 열기 -> 상단에 앱 연결\n바로가기 >> [CCC 인증] 벤션 10000mAh 22.5W 미니 보조 배터리\n기본가 : $16.21\n코인 할인 : $2.43 (장바구니 담기 후 코인딜 -> 최근 본 상품 -> 장바구니에서 확인)\n스토어 할인 $4: 04KR12\n최종가 : $9.78\n바로가기 >> 벤션 CCC 보조배터리 45W 20000mAh\n기본가 : $36.84\n코인 할인 : $1.11 (장바구니 담기 후 코인딜 -> 최근 본 상품 -> 장바구니에서 확인)\n$4 할인코드 : KIPP04, PWNT06\n$7 쿠폰 : 07KR12\n최종가 : $14.73\n바로가기 >> 벤션 보조배터리 65W 20000mAh\n기본가 : $31.50\n코인 할인 : $0.95  (장바구니 담기 후 코인딜 -> 최근 본 상품 -> 장바구니에서 확인)\n$5 쿠폰 : 12KR05\n최종가 : $25.55\n링크오류시\n갤럭시: 1) 링크 꾹 눌러 새 창에서 열기 -> 해당 페이지에서 상단 알리익스프레스 앱으로 열기\n2) 알리앱 꾹 눌러서 설정 -> 기본 -> 기본으로 설정 -> 지원되는링크열기 비활성화\n아이폰: 사파리에서 링크 꾹 누르고  -> 새로운 탭에서 열기 -> 상단에 앱 연결",
+      "images": [
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1221/20261221235844_vdaDQXwwQu.webp"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "ppomppu_4c564a463815",
+      "source": "뽐뿌",
+      "title": "에어프라이어 옛날 통닭 4마리(17,064원), 칼집 돼지 왕구이 2kg(16,441원) /무배",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu8&no=109565",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "[2+2] 추억의 옛날 에어프라이어 통닭 4마리\n앱기본가 19,173원\n코인할인 2,109원\n최종가 17,064원\n바로가기 >>>>>> [2+2] 추억의 옛날 에어프라이어 통닭 4마리\n왕십리 칼집 돼지 왕구이 2kg 5-6인분\n앱기본가 17,679원\n코인할인 1,238원\n최종가 16,441원\n바로가기 >>>>>> 왕십리 칼집 돼지 왕구이 2kg 5-6인분",
+      "images": [
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/20261222235615_M8DEC7FUcR.webp",
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1221/20261221014754_IS6ZyjjcRU.png"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "ppomppu_b5d91b453e27",
+      "source": "뽐뿌",
+      "title": "마블) 로다주 아이언맨 완전 복귀 ㄷㄷ.jpg",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92873",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "Your browser does not support the video tag.\nYour browser does not support the video tag.\nYour browser does not support the video tag.\nYour browser does not support the video tag.\n아이언맨 4 작업 중.",
+      "images": [
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/20261222201306_MDTWnkyIrt.webp",
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/20261222201307_3j9M0KUMX7.webp",
+        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/900w_20261222201308_bDOJS71oJ1.webp"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
+    {
+      "id": "ppomppu_b3cbd90046b5",
+      "source": "뽐뿌",
+      "title": "엘리스 소희 청바지 뒤태 클라스",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=800472",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "Your browser does not support the video tag.\n,\nYour browser does not support the video tag.",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T16:58:11+09:00"
+    },
     {
       "id": "dc_fcdbc767d71d",
       "source": "디시인사이드",
@@ -201,7 +897,7 @@
         "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b8dd29e6c039b267bcc6ba1ad83034897e&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8453b38dd0b625e6a27d00694a0fbbeac6b69e0808657294ec1b169c2ddd593c7a1d0540b84712459882e0a73def937998d6322e48af5f88d276d4d315c36790",
         "https://dcimg6.dcinside.co.kr/viewimage.php?id=29b8dd29e6c039b267bcc6ba1ad83034897e&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767d8453b38dd0b625e6a27d00694a0fbbeac6b69e0808657294ec1b169c2ddd593c7a1d0414b1471241cd86e0ff67ef9c7998dda9bc75b586c06a5ee437333c9403"
       ],
-      "is_cross_hot": true,
+      "is_cross_hot": false,
       "collected_at": "2026-12-23T10:50:37+09:00"
     },
     {
@@ -278,546 +974,6 @@
       "images": [
         "https://dcimg6.dcinside.co.kr/viewimage.php?id=38aec029e9db2caf6dac&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebab7ee059ed6b3e8711bfd1e673b5f76303774fb23e1422fb7dd45bea27dfd95d8e76c28482010ad7aebbfad95a083d70b04a603cead08",
         "https://dcimg6.dcinside.co.kr/viewimage.php?id=38aec029e9db2caf6dac&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebab7ee059ed6b3e8711bfd1e673b3219319415b138746cd084d668438ae63464e11bae3413abbda2cb8cb8e8cf07a9577316da517efcb566"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_ff0ae0c76ab3",
-      "source": "보배드림",
-      "title": "이제는 회식 개근한다는 MZ들",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057495&vdate=",
-      "author": "일차로는추..",
-      "time": "2026-12-23 10:11",
-      "likes": "33",
-      "comments": "",
-      "content": "공짜로 비싼 음식 개이득",
-      "images": [
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/10/DhEQ1797988254_101505909.jpg",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/10/DhEQ1797988254_1213554277.jpg",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/10/DhEQ1797988255_988585586.jpg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_61765048e473",
-      "source": "보배드림",
-      "title": "공희준 “정청래와 조희대는 적대적 공생관계”",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057483&vdate=",
-      "author": "여우타기",
-      "time": "2026-12-23 10:08",
-      "likes": "24",
-      "comments": "",
-      "content": "정청래의 조희대 살리기",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/pkt41797988096_1039520627.jpg",
-        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/pkt41797988174_1232986223.jpg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_22e860ddd154",
-      "source": "보배드림",
-      "title": "교수·연구자 453명, 조희대 파면 촉구 서명…\"정년 퇴임 ..",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057482&vdate=",
-      "author": "블핑지수",
-      "time": "2026-12-23 10:07",
-      "likes": "63",
-      "comments": "",
-      "content": "",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/AAwV1797988051_2126051332.png"
-      ],
-      "is_cross_hot": true,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_dcb1ace9a62b",
-      "source": "보배드림",
-      "title": "조희대측 또 아무말시전",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057484&vdate=",
-      "author": "문솔병신천..",
-      "time": "2026-12-23 10:06",
-      "likes": "49",
-      "comments": "",
-      "content": "왜  안됨?",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/chob1797987962_1026314271.jpg"
-      ],
-      "is_cross_hot": true,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_0cd04ee3ac34",
-      "source": "보배드림",
-      "title": "한은 세종 ㄱㄱ",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057487&vdate=",
-      "author": "문솔병신천..",
-      "time": "2026-12-23 10:03",
-      "likes": "35",
-      "comments": "",
-      "content": "",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/chob1797987822_11944430.jpg"
-      ],
-      "is_cross_hot": true,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_d2ddd3ae2724",
-      "source": "보배드림",
-      "title": "수도권 대학생들이 침묵한 사건",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057486&vdate=",
-      "author": "여우타기",
-      "time": "2026-12-23 10:02",
-      "likes": "28",
-      "comments": "",
-      "content": "유가족들이 책임자 처벌을 외칠때 얌전히 지냄",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/pkt41797987608_848477063.jpg",
-        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/pkt41797987609_366271151.jpg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_f24c2d0c8543",
-      "source": "보배드림",
-      "title": "요즘 애들 진짜 심각하다",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057489&vdate=",
-      "author": "봄의왈츠네",
-      "time": "2026-12-23 09:58",
-      "likes": "29",
-      "comments": "",
-      "content": "아무리 우경화가 젊은층의 대세라지만\n이정도 판단도 못하면서 뭔 시국선언을 하고 자빠졌냐\n그냥 AI랑 놀아라",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/23/09/AVQS1797987504_427935619.png"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_d5bcefb47d45",
-      "source": "보배드림",
-      "title": "보육원에는 기부한게 아니라는 김장훈",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057479&vdate=",
-      "author": "전문대는꿈",
-      "time": "2026-12-23 09:49",
-      "likes": "113",
-      "comments": "",
-      "content": "",
-      "images": [
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986898_886649155.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986899_1270408663.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986900_1817989041.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986900_1287884461.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986901_1273471811.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986901_1082886391.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986902_1539469505.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986903_1094427761.webp"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_ff06d0ca8de2",
-      "source": "보배드림",
-      "title": "최근 전월세 부족, 전월세 가격 상승 문제가 발생했던 이유",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057492&vdate=",
-      "author": "성공할거야",
-      "time": "2026-12-23 09:40",
-      "likes": "26",
-      "comments": "",
-      "content": "12월16일 기준으로,\n팔려고 내놓은 서울아파트 건수가 무려 8만 6천건\n이 넘습니다.\n* 출처 :\nhttps://marketin.edaily.co.kr/News/ReadE?newsId=03532566645679504\n('26년12월17일 뉴스)\n이 매물들의 대부분이 원래 전월세로 나왔어야 했는데 아파트 여러채 투기에 가담한 투기꾼들이 청구된 세금액을 보고, 이건 아니다 싶어 모두 시장에 팔려고 내놓은 거죠.\n생각해 보세요. 서울 아파트 8만 6천건 입니다. 어마어마한 팔자 매물 건수\n입니다. 아무도 인정하지 않는 높은 가격의 거품덩어리 호가로 아파트를 팔려고 하니 전혀 팔리지가 않아서 서울 아파트 팔자매물이 8만 6천건이나 쌓인 겁니다.\n그러니, 현재 전월세 매물이 부족한 거죠. 매물이 부족하니 전월세 금액도 상승\n한 겁니다.\n계속 팔리지 않으면 울며 겨자먹기로 다시 전월세 매물로 돌리게 겁니다. 여기서 추가로 전월세 매물이 늘어나는 시점이 생깁니다.\n그런데 언제까지인지는 모르나 거품 호가로 팔려고 계속 버티는 사람들은 둘 중의 하나가 될 겁니다.\n- 현금여유되는 사람은 계속 버티려고 하고,\n- 현금여유가 없으면 은행이 아파트를 법원경매 (임의경매) 로 넘깁니다. 그럼, 추가로 또 아파트 매물이 시장에 공급되는 거죠. (현재, 주담대 대출상환을 3개월만 연체해도, 은행은 바로 경매로 넘기고 있습니다 - 임의경매)\n현금여유되는 사람들도 언제까지 버틸 수 있을까요? 매년 내야할 세금을 고려하면 이들도 마냥 버틸 수 없습니다. 결국엔 전월세 매물로 돌릴 수 밖에 없습니다. 아니면, 크게 하락한 가격으로 어쩔 수 없이 팔아야 합니다.\n따라서 지금의 전월세 부족은 일시적인 현상 입니다.\n그것도 아파트 여러채 투기에 가담한 투기꾼들 때문에 발생한 문제였던 거죠.\n그래서, 전월세액이 높아지는 것도 투기꾼들 때문에 발생한 문제\n인 겁니다.\n아파트, 부동산 투기를 뿌리뽑지 않으면 한국은 절단날 겁니다.",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "bobae_27ab2bf50b72",
-      "source": "보배드림",
-      "title": "이번 대학들 탄핵 반대를 보며 확신하게 된 부분..",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057488&vdate=",
-      "author": "다크라이터",
-      "time": "2026-12-23 09:28",
-      "likes": "29",
-      "comments": "",
-      "content": "상당수 대학들이 총학을 비롯 학생 조직들이 저들에게 넘어갔구나 하는 것을 느꼈습니다.\n대학에 제대로 된 생각을 하는 학생들이 없을 리 없습니다.\n하지만 조직을 장악하고 조직력으로 스피커를 통해 이야기하면\n개별 학생들의 목소리를 묻힐 수 밖에 없겠지요.\n거슬러 MB 때\n대학들의 운동권 학생들의 총학 장악을 심각하게 보고 대응한다던 믈을 들은 적이 있었는데\n시간이 흘러 그 대응이 잘 안먹히더란 이야기를 들은 적 있엇죠.\n이어서 어느 순간부터\n대학에 종교 동아리들이 암약하며 세력을 키워간다는 소식을 들었습니다.\n그 뒤 그 종교 동아리들을 중심으로 총악도 운동권에서 그들에게로 넘어가더란 소식을 들은 것이\n제가 관련해서 들은 마지막 소식이었습니다.\n그로부터 얼마 뒤,\n급격히 소위 2대남으로 불리는 극우층이 생겨나는게 사회현상으로 보이기 시작했고,\n그들은 이준석을 만들어냈지요.\n그리고 최근에서야 신천치, 똥일교 문제가 불거졌지요.\n저들이 긴 시간 공들여 작업해 온 결실이 이제야,\n아니 어쩌면 십 몇년 전부터 그 결과물이 나타나고 있는 것이 아닐까 하는 생각을 하게 됩니다.\n저들은 정말 참 꼼꼼합니다.\n지독하리 만큼요.",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "mp_52b817580c7c",
-      "source": "MLB파크",
-      "title": "서울 공공기관 이전부지는 주차타워 설치해야죠",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120769332&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com",
-      "author": "",
-      "time": "2026-12-23 10:49",
-      "likes": "",
-      "comments": "",
-      "content": "‌\n기관이 150 곳이 넘는데\n저기다 주차타워만 설치해도 주차난 단숨에 해결되는\n추천\n0\n공유",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "mp_70301cc695c9",
-      "source": "MLB파크",
-      "title": "이번에 공기업 지방이전하는거 직원들 반발 심할까요??",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120769317&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "author": "",
-      "time": "2026-12-23 10:48",
-      "likes": "",
-      "comments": "",
-      "content": "수도권에 있던 공기업들이\n지방으로 뿌려지던데\n기존직원들 어떨까요\n추천\n0\n공유",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "mp_d26d2b2711c1",
-      "source": "MLB파크",
-      "title": "딩크 마인드 였는데 마인드가 바꼈습니다",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120769311&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "author": "",
-      "time": "2026-12-23 10:48",
-      "likes": "",
-      "comments": "",
-      "content": "지금까지 여친과 결혼하더라도 애 낳을 생각 전혀 없었고\n사주 30년 공부하셔서 사주 엄청 잘보시는 어머니가 제가 아이낳으면 건강하지 못한 아이를 낳게 된다고 하셔서\n전혀 생각도 안하고있었는데\n어제 여친과 통화를 하다보니, 여친이 결혼하면 아이를 낳고싶다고 해서 곰곰히 생각해보니\n결혼해서 아이를 안낳으면 둘 사이의 결속점이 없어서 언제든 헤어질수있는 얕은 사이가 될거같다는 느낌이 들었습니다\n그래서 설령 아이가 건강하지 않더라도 두 사람이 힘을 합쳐서 키워나가면 그것만으로도 진정한 부부가 될거같아서 아이를 낳자고 마음먹었습니다\n추천\n0\n공유",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "mp_78571f06dcaa",
-      "source": "MLB파크",
-      "title": "지단이 역대급 개거품인 이유.jpg",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120769308&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "author": "",
-      "time": "2026-12-23 10:48",
-      "likes": "",
-      "comments": "",
-      "content": "‌\n커리어, 월드컵 우승 이런 거 다 빼고 순수 축구 실력만 보면 데브라이너가 지단보다 잘합니다.\n지단이 데브라이너보다 나은 건 볼키핑, 퍼스트터치, 탈압박 정도죠. 킬패스, 슈팅, 주력, 침투, 공격 전개 속도는 데브라이너가 위고요.\n지단이 공미인데도 공격포인트가 적은 이유가 주력이 느리고 박스 침투 능력이 떨어져서 그렇습니다. 순간적으로 상대를 제치고 공간을 만들어서 패스를 넣든 슛을 때리든 해야 하는데 그게 잘 안 되는 선수였죠. 그러니 상대적으로 압박이 덜한 측면이나 하프스페이스, 2~3선에서 볼 받아서 플레이하는 경우가 많았고요.\n지단이라는 선수의 툴 자체가 주력, 드리블, 패스, 슛 다 되고 공격포인트 쌓아줄 크랙에 수미 두 명까지 붙일 여유가 있는 강팀에서 빌드업용으로 쓰기 좋은 겁니다. 일반적인 팀이면 데브라이너가 훨씬 필요한 선수죠.\n옛날 축구선수들이 지단을 데브라이너보다 높게 평가하는데요? 이러시는 분들도 있는데, 축구선수들이라고 경기를 일일이 챙겨보고 분석하는 건 아닙니다. 지단의 명성과 상징성이 워낙 높고, 그에 반하는 평가를 내리면 오히려 축구계에서 이상한 취급을 받을 수 있으니 기존 평가를 따라가는 겁니다.\n지단은 월드컵 임팩트에 볼 차는 폼까지 예뻐서 평가를 굉장히 후하게 받는 선수인데, 축구를 예쁘게 차는 거랑 잘 차는 건 별개입니다.\n추천\n0\n공유",
-      "images": [
-        "https://simg.donga.com/ugc/MLBPARK/Board/17/97/99/03/1797990329108.jpg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "mp_c416a715bd33",
-      "source": "MLB파크",
-      "title": "산은 잔류인거 보면 한은은 괘씸죄로 끌려가는거 같네요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120769302&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "author": "",
-      "time": "2026-12-23 10:47",
-      "likes": "",
-      "comments": "",
-      "content": "일부러 한은 물 멕이려고 그런듯\n추천\n0\n공유",
-      "images": [],
-      "is_cross_hot": true,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "mp_ae68691a5e79",
-      "source": "MLB파크",
-      "title": "공공기관 이전 지역별 결과.jpg",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120769299&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "author": "",
-      "time": "2026-12-23 10:47",
-      "likes": "",
-      "comments": "",
-      "content": "‌\n[AI 의견1]\n득을 가장 많이 본 곳은 세종·전북이고, 기대 대비 \"약간\" 아쉬울 곳은 전남광주라고 봅니다. 아래 순위는 기관의 무게감, 산업 연계, 숫자를 종합한 제 판단이고, 인원·예산을 합산한 수치는 아닙니다.\n순위 지역(곳) 평가\n1 세종(27) 한국은행, 예보 등 금융정책 기관에 숫자도 최다\n2 전북(15) 농협중앙회, 한국투자공사, 각종 공제회로 자산운용 거점 가능성\n3 대전(19) KIST 등 R&D·창업 기관이 기존 강점과 맞음\n4 충북(16) 공항공사, 국민체육진흥공단 등 큰 기관 확보\n5 부산(14) 코트라, 코이카, 서울보증보험. 산은이 빠진 건 흠\n6 경북(12) 마사회라는 대어에 우편·도로 묶음\n7 강원(18) 숫자는 많지만 중소형 보건기관 위주\n8 전남광주(16) 지역난방공사, 수협은 좋으나 기대보다 약함\n9 울산(12) 근로·사회복지 중심으로 무난\n10 대구(8) 산업진흥 기관은 있으나 간판급이 약함 (새마을금고중앙회 정도)\n11 충남(12) 환경 쪽 외에는 소형 기관이 많음\n12 경남(6) 중소기업유통원, 공영홈쇼핑 등으로 규모가 작음\n13 제주(1) 한국문화관광연구원 한 곳\n약간 아쉬울 지역\n전남광주: 유치 희망으로 농협중앙회, 지역난방공사, 환경공단, 산업기술진흥원, 수협, 데이터산업진흥원, 공항공사, 마사회 등을 건의했는데, 표에서 확보한 건 난방공사와 수협 정도입니다. yeongnam\n부산: 받은 기관은 괜찮지만, 지역에서는 산업은행 배치를 필수로 봤습니다. busan\n충남: 12곳이라는 숫자에 비해 지역 경제를 끌 만한 대형 기관이 잘 안 보입니다.\n크게 아쉬울 지역\n경남: 산업기술진흥원, 에너지기술평가원 등을 노렸지만 각각 대구와 전남광주로 갔습니다. busan\n제주: 마사회, 공항공사, 해양환경공단, 코트라 등에 공을 들였으나 모두 놓쳤습니다. seoul\n변수\n한국은행은 한은법에 본점이 서울로 규정돼 있어 법 개정이 필요하고 노조와 총재가 반대합니다. 이게 무산되면 세종의 1위는 흔들릴 수 있습니다. bizhankook\n전북의 농협중앙회도 노조가 강제 이전에 반대해 왔습니다. ajunews\n오늘 발표라 지역별 공식 반응은 더 지켜봐야 합니다. 또 정부 발표는 174곳인데 올려주신 표를 더하면 176곳이라, 집계 기준은 원문에서 확인해 보세요.\n[AI의견2]\n추천\n0\n공유",
-      "images": [
-        "https://simg.donga.com/ugc/MLBPARK/Board/17/97/99/03/17979903435950.png",
-        "https://simg.donga.com/ugc/MLBPARK/Board/17/97/99/03/17979903435951.png"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "mp_8c38c16601b7",
-      "source": "MLB파크",
-      "title": "중국산 FSD 존버하던 사람들 개망했네요",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120769296&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "author": "",
-      "time": "2026-12-23 10:47",
-      "likes": "",
-      "comments": "",
-      "content": "‌박용진이가 실수로 정부방침을 유출했었네요.\n2030년까지 불가 ㅋㅋㅋ\n그때되면 지금 짱슬라 산사람들은 차바꿀때 될듯요\n추천\n0\n공유",
-      "images": [],
-      "is_cross_hot": true,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "mp_7373bcc38293",
-      "source": "MLB파크",
-      "title": "직장인이 가장 희망하는 출퇴근 시간은?",
-      "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120769293&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com",
-      "author": "",
-      "time": "2026-12-23 10:46",
-      "likes": "",
-      "comments": "",
-      "content": "‌\n추천\n0\n공유",
-      "images": [
-        "https://simg.donga.com/ugc/MLBPARK/Board/17/97/99/04/1797990405269.png"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "clien_bb007656e041",
-      "source": "클리앙",
-      "title": "사내 베타도 건너뛴 네이버…AI비서 '버드' 7주 만에 내놨다",
-      "url": "https://www.clien.net/service/board/park/19313402?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 10:48",
-      "likes": "0",
-      "comments": "2",
-      "content": "사내 베타도 건너뛴 네이버…AI비서 '버드' 7주 만에 내놨다\n피클·뮤즈 등 AI 에이전트 이용자 급증…시장 선점 경쟁 가열\n네이버가 개인 인공지능(AI) 에이전트 '버드'를 출시하면서 이례적으로 사내 베타 테스트까지 생략하는 등 속도전에 나섰다. 글로벌 빅테크부터 스타트업까지 AI 에이전트 시장 선점 경쟁이 치열해지는 가운데 네이버도 빠른 서비스 출시에 나선 것이다.",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "clien_c7ababadbc4c",
-      "source": "클리앙",
-      "title": "대학생들 움직임에 신천지의 향기가 물씬",
-      "url": "https://www.clien.net/service/board/park/19313400?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 10:45",
-      "likes": "1",
-      "comments": "5",
-      "content": "윤어게인 + 신천지 + 사법부극우엘리트",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "clien_ebae25a06811",
-      "source": "클리앙",
-      "title": "근데 농협은 어케보내요???",
-      "url": "https://www.clien.net/service/board/park/19313399?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 10:45",
-      "likes": "1",
-      "comments": "9",
-      "content": "여기.... 정부가 이래라저래라 할 수 있는 공공기관 아닌걸로 아는데.....\n협동조합이라 민간기업에 가깝다고 알고 있는데.....\n한국은행은 그렇다 치고\n농협은 까라면 까라고 하면서 보낼 수가 있어요.....?",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "clien_a041568140cd",
-      "source": "클리앙",
-      "title": "[폴리-한길리서치] 李 대통령 국정 지지율 34.1%, 4.3%p 반등",
-      "url": "https://www.clien.net/service/board/park/19313398?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 10:44",
-      "likes": "2",
-      "comments": "",
-      "content": "https://www.polinews.co.kr/news/articleView.html?idxno=751414\nㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "images": [
-        "https://edgio.clien.net/F01/2026/12/15891361/129a7eaa35233.jpg?scale=width:740"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "clien_80b6dffea09b",
-      "source": "클리앙",
-      "title": "반기문과 한덕수의 인간성",
-      "url": "https://www.clien.net/service/board/park/19313397?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 10:43",
-      "likes": "1",
-      "comments": "1",
-      "content": "희안하게 저런인간들만 내란당에 모이더라구요.\n요즘은 민주당에도 많이 침투한것으로 보입니다.\n전부다 필터링해서 잘라내야합니다.",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "clien_8b47fac8bbd4",
-      "source": "클리앙",
-      "title": "산업은행, 기업은행은 왜 이전 안하나요?",
-      "url": "https://www.clien.net/service/board/park/19313396?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 10:41",
-      "likes": "1",
-      "comments": "5",
-      "content": "산업은행, 기업은행, 금감원은 경제수도 서울 육성을 위해 필요하기 때문에\n이전에서 제외했다는데 그럼 한국은행은 왜..?\n저 중 가장 핵심기관이 한국은행인데..",
-      "images": [
-        "https://edgio.clien.net/F01/2026/12/15891360/1c11df2fb864f.webp?scale=width:740"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "clien_912634cf577f",
-      "source": "클리앙",
-      "title": "2026 민주화항쟁",
-      "url": "https://www.clien.net/service/board/park/19313395?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 10:41",
-      "likes": "0",
-      "comments": "",
-      "content": "\"탄핵철회 독재타도\"",
-      "images": [
-        "https://edgio.clien.net/F01/2026/12/15891359/1296d7cea2bb4.jpg?scale=width:740"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "clien_c1a38238e30c",
-      "source": "클리앙",
-      "title": "요즘 같은 시대에 왜 대면해야 하냐는 분들이 좀 있네요.",
-      "url": "https://www.clien.net/service/board/park/19313394?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 10:41",
-      "likes": "1",
-      "comments": "4",
-      "content": "화상회의도 있고 메신저도 있는데 굳이 한곳에 모일 필요 있냐는 말씀들, 듣기엔 참 그럴싸하죠. 그런데 현실은 그렇지 않습니다.\n디지털의 끝판왕이라는 국내외 IT 기업들부터 코로나 때 늘린 재택근무 없애고 다시 '오피스 퍼스트'로 돌아간 지가 언젠데요. 진짜 중요한 일은 결국 얼굴 맞대고 해야 굴러간다는 걸 몸소 깨달았기 때문입니다. 남들은 다 유턴해서 돌아가는 중인데, 혼자 몇 년 전 유행 지난 얘기나 읊고 계신 꼴이죠.\n멀리 갈 것도 없이 지방이전 밀어붙이는 국회만 봐도 답 나오잖아요. 돈 들여가며 번듯하게 만들어 둔 정부랑 국회 화상회의실, 지금 먼지만 날리는 건 다들 아실 테고요. 정작 중요한 현안 터지면 당장 공무원들 국회로 불러다 앉혀놓고 설명하라 하잖아요? 왜요, 국정감사부터 공무원들 부르지 말고 화상회의로 하자고 하시죠?\n본인들도 대면의 효용을 누구보다 잘 알면서, 유독 지방이전 얘기만 나오면 최첨단 비대면 신봉자가 되시니 참 웃깁니다. 논리보다는 그저 진영논리에 갇혀서, 보고 싶은 것만 보시는 건 아닌지 한번쯤 돌아보셨으면 좋겠네요.",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "ppomppu_654c35bddb53",
-      "source": "뽐뿌",
-      "title": "[이벤트] 오픈포럼에 핫딜 공유하고, 2027 뽐뿌달력 받자! (~1/3)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=event_ppomppu&no=1089",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "1. 이벤트 기간 :\n26년 12월 22일(화) ~ 27년 1월 3일(일)\n2. 참여대상 :\n아래 이벤트 대상 오픈포럼에 핫딜 공유 게시글을 작성하시고 이 글에 댓글 링크를 남겨주신 뽐뿌 회원님\n3. 대상 오픈포럼 :\n네이버쇼핑 · 떠리마켓 · 롯데하이마트 · 여행플러스 · 오늘의집 · 쿠팡포럼 · 토스쇼핑 · G마켓포럼\n4. 참여선물 :\n2027 뽐뿌달력 1부 (추첨 100명)\n4. 당첨자 발표 :\n2027년 1월 4일(월) 이후 본 이벤트 페이지 코멘트 공지\n5. 참여방법\n뽐뿌 - _G마켓포럼\nG마켓의 슈퍼딜부터 빅스마일데이까지 다양한 혜택과 쇼핑 정보를 나누는 브랜드포럼입니다.\nhttps://www.ppomppu.co.kr/zboard/zboard.php?id=gmarket\n뽐뿌 - _쿠팡포럼\n쿠팡의 골드박스 특가, 와우 멤버십 활용 팁, 로켓프레시 등 쇼핑 정보를 나누는 브랜드포럼입니다.\nhttps://www.ppomppu.co.kr/zboard/zboard.php?id=coupang_deal\n뽐뿌 - _떠리마켓\n재고 데이터 플랫폼 떠리마켓의 잉여재고, 유통기한 임박, 공동구매 상품정보를 나누는 브랜드포럼입니다.\nhttps://www.ppomppu.co.kr/zboard/zboard.php?id=tterymarket\n뽐뿌 - _롯데하이마트\n롯데하이마트 가전제품 최적의 견적, 카드 청구할인 조합, 전시/리퍼 상품 정보 등을 나누는 브랜드포럼입니다.\nhttps://www.ppomppu.co.kr/zboard/zboard.php?id=ehimart\n뽐뿌 - _여행플러스\n국내외 다양한 여행정보와 혜택을 공유하고, 여행을 준비하는 회원님들간 소통할 수 있는 브랜드포럼입니다.\nhttps://www.ppomppu.co.kr/zboard/zboard.php?id=travel_plus\n뽐뿌 - _오늘의집\n오늘의집 쇼핑정보를 공유하고 랜선 집들이, 집 꾸미기, 살림 노하우 등을 나누는 브랜드포럼입니다.\nhttps://www.ppomppu.co.kr/zboard/zboard.php?id=ohouse\n뽐뿌 - _토스쇼핑\n토스쇼핑의 알짜 핫딜 정보와 포인트 적립 꿀팁 등을 나누는 브랜드포럼입니다.\nhttps://www.ppomppu.co.kr/zboard/zboard.php?id=toss_shop\n뽐뿌 - _네이버쇼핑\n네이버쇼핑의 체감가 최저가 핫딜과 N페이 적립 꿀팁 등을 나누는 브랜드포럼입니다.\nhttps://www.ppomppu.co.kr/zboard/zboard.php?id=naver_shop\n[유의사항]\n- 각 오픈포럼에 게시글을 작성하신 후 댓글로 링크를 첨부해 주세요.\n- 이벤트 기간 동안 중복 참여는 가능하나, 지나친 도배 게시글이나 상품 정보로서 의미 없는 게시글은 당첨 대상에서 제외됩니다.\n- 당첨자 발표 전 게시글을 삭제될 경우 당첨 대상에서 제외됩니다.\n- 본 이벤트는 당사의 사정에 따라 변경 또는 조기 종료될 수 있습니다.",
-      "images": [
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/20261222100620_9jErZaWKSd.webp",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/20261222100636_LVXVyUAZhz.webp",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/20261222101010_Ve98XLRyec.gif"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "ppomppu_f178fcfd6cd7",
-      "source": "뽐뿌",
-      "title": "테슬라 FSD가 대단한 기술이긴해도",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985614",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "그거 풀린다고 현대가 망하지 않아요...\n미국에서도 현기가 테슬라보다 차 훨씬 많이 팔고 있지 않나요?\n빨리 풀려서 현기가 긴장하고 기술 개발을 해줬으면 좋겠지만 여기서 생각하는 것만큼 FSD에 대한 시장의 반응이 클지는 전 모르겠습니다.\n테슬라 차량 판매량이 물론 늘겠지만 전체 판매량에서 차지하는 비중이 막 엄청 유의미하게 증가할까는 모르겠습니다.",
-      "images": [],
-      "is_cross_hot": true,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "ppomppu_632905ca22be",
-      "source": "뽐뿌",
-      "title": "양말 쓰고 잔다는 여자 배우 ㄷ",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=gameforum&no=382469",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "Your browser does not support the video tag.",
-      "images": [
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1223/900w_20261223101108_U95kXLw8WY.webp",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1223/20261223101102_Zx8yFcqxYI.jpg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "ppomppu_931a0d0a9313",
-      "source": "뽐뿌",
-      "title": "군생활이 보이는 36번 훈련병",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28893",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "Your browser does not support the video tag.",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "ppomppu_3f5763fb48c9",
-      "source": "뽐뿌",
-      "title": "[KIMST] 여러분이 생각하는 최고의 콘텐츠를 뽑아주세요! 2026년 KIMST BEST 콘텐츠 이벤트! (~12/27)...",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=event2&no=108679",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "국민의 선택으로 빛나는\n2026년 KIMST BEST 콘텐츠!\n어느덧 한 해를 마무리하는 12월,\n올 한 해 KIMST가 SNS를 통해 전해드린\n다양한 소식과 콘텐츠, 어떠셨나요?😊\n해양수산과학기술의 새로운 소식부터\n쉽고 재미있게 풀어낸 다양한 이야기까지!🌊\n올 한 해 KIMST SNS를 통해 만나본 다양한 콘텐츠 중\n여러분이 생각하는 최고의 콘텐츠를 뽑아주세요! ✨\n이벤트에 참여해 주신 분들 중,\n추첨을 통해 달콤한 선물을 드립니다.🎁\n많은 관심과 참여 부탁드립니다!💙\n✅ 참여 방법\n① 해양수산과학기술진흥원 공식 SNS 채널 팔로우하기!\n(유튜브, 인스타그램, 페이스북, 블로그, 카카오톡 채널 중\n⭐3개 이상 필수⭐)\n② 내가 뽑은 2026년 KIMST 최고의 콘텐츠에\n좋아요와 댓글 남기기!\n③ 팔로우 및 댓글 작성 인증 화면 캡처 후, 온라인 폼 작성하기!\n👉\nhttps://form.bodacompany.co.kr/f/4UxjBGRLp3g\n🗓️ 이벤트 기간\n2026.12.22.(화) ~ 2026.12.27.(일)\n📢 당첨자 발표\n2026.12.28.(월)\n🎁 이벤트 경품\n투썸플레이스 떠먹는 화이트스초생+아메리카노 커피쿠폰 (20명)",
-      "images": [
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/900w_20261222141628_Pr2pOR6yzf.png",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/900w_20261222141630_R5uW2jNYPQ.png"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "ppomppu_fb7823140564",
-      "source": "뽐뿌",
-      "title": "AD[12/23 특가 시작] 하츠 티오람 미니 플러스 복합환풍기 신제품 특가! | 12/31까지",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=pmarket&no=304891",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "하츠 티오람 미니 플러스\n갓 출시한 신제품을, 12월 한 달간 특가로!\n더 작아진 티오람에 바람 방향을 조절하는 스윙 기능을 더했습니다.\n욕실 환풍기 교체를 고민하셨다면, 이번 뽐뿌 특가로 만나보세요!\n뽐뿌 특가 기간 | 12월 23일(수) ~ 12월 31일(목)\n상품명\n하츠 티오람 미니 플러스 HMF-J400\n정상가\n179,000원\n제품을\n단 하루 특가\n비밀가\n판\n매합니다!\n179,000원 →\n159,000원\n특가 판매\n기본 방문 설치비:\n55,000원\n※ 현장 구조에 따라 추가 작업이 필요한 경우 비용이 별도로 발생할 수 있습니다.\n특가 판매 혜택은 준비된 수량에 따라 조기 종료될 수 있습니다.\n제품 특징\n바람 방향을 조절하는 스윙 기능\n바람이 향하는 방향을 조절할 수 있어 욕실에서 편하게 사용할 수 있습니다.\n225x225mm 타공 규격\n기존 천장 타공이 설치 규격에 맞으면 추가 타공 없이 교체할 수 있습니다.\n이중댐퍼 시스템\n두 개의 댐퍼로 외부 공기가 욕실로 역류하는 것을 줄여줍니다.\n컴팩트한 본체 디자인\n모서리가 둥근 화이트 커버로 욕실 천장에 깔끔하게 어우러집니다.\n전용 리모컨 조작\n전용 리모컨으로 원하는 기능을 편하게 선택할 수 있습니다.\n분리형 프리필터\n프리필터는 분리해 물세척할 수 있으며, 완전히 말린 뒤 다시 장착하면 됩니다.\n※ 구매 전 기존 천장의 타공 크기를 확인해 주세요.\nYour browser does not support the video tag.\n이런 분들께 추천드립니다.\n오래된 욕실 환풍기를 교체하려는 분\n기존 천장 타공이 225 X 225mm인 분\n스윙 기능으로 바람 방향을 조절하고 싶은 분\n환풍기를 통해 들어오는 외부 냄새가 신경 쓰이는 분\n필터를 직접 분리해 간편하게 관리하고 싶은 분\n특가 구매 바로가기\n하츠 티오람 미니 플러스 욕실 복합환풍기\n스마트 스토어 특가 페이지에서 구매하실 수 있습니다.\n👉 스마트스토어 바로가기\n욕실 환풍기 교체를 고민하셨다면, 이번 특가로 만나보세요!\n※ 구매 전 기존 천장의 타공 크기를 확인해 주세요.\n※ 특가 판매 혜택은 준비된 수량에 따라 조기 종료될 수 있습니다.",
-      "images": [
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1125/20261125144028_DZ3cmYC1JN.gif",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1125/20261125115128_Q3VJvOcLhq.png",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1125/20261125115936_WAJjUaLYf1.png",
-        "https://gi.esmplus.com/wlsl890303/godomall/%ED%95%98%EC%B8%A0_%EC%88%8F%EC%B8%A01_%EA%B8%B0%EB%8A%A5_10MB.gif",
-        "https://gi.esmplus.com/wlsl890303/godomall/%ED%95%98%EC%B8%A0_%EC%88%8F%EC%B8%A02_%EA%B5%90%EC%B2%B4_10MB.gif",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1130/20261130165844_E7N5lcJHCj.gif",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1130/20261130165912_Uh8VYN2s2b.jpg",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1130/20261130165939_M7LhCXzr6K.gif"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "ppomppu_d5f679812f9e",
-      "source": "뽐뿌",
-      "title": "아파트 충전기 인데 테슬라 충전이 되나요?",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985588",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "테슬라 구매시 충전에 문제가 없을까요?",
-      "images": [
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/900w_20261222223623_PdJ2h6Lrqs.jpeg",
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/900w_20261222223626_U55EtIlYOd.jpeg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-23T10:50:37+09:00"
-    },
-    {
-      "id": "ppomppu_c2b8071565b8",
-      "source": "뽐뿌",
-      "title": "[KIMST] 2026 해양수산과학기술진흥원 하반기 SNS 채널 만족도 조사 이벤트! (~12/27)",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=event2&no=108677",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "❄️ 굿바이 2026!\n해양수산과학기술진흥원 하반기 SNS 채널 만족도 조사 이벤트!\n다가오는 2027년,\n더욱 유익하고 재미있는\n해양수산과학기술 소식을 전해드리기 위해\n‘하반기 SNS 채널 만족도 조사’\n를 진행합니다!\n지금 바로,\nKIMST 공식 SNS를 팔로우하고\n만족도 조사에 참여해\n여러분의 소중한 의견을 들려주세요!✨\n설문에 참여해 주신 분들 중\n추첨을 통해\n달콤한 연말 선물을 드립니다.🎁\n*\n여러분이 보내주신 의견은\n향후 SNS 채널 운영 및 콘텐츠 개선을 위한\n자료로 활용될 예정입니다.\n많은 관심과 참여 부탁드립니다!💙\n✅ 참여 방법\n① 해양수산과학기술진흥원 공식 SNS 채널 팔로우하기!\n(유튜브, 인스타그램, 페이스북, 블로그, 카카오톡 채널 중\n⭐3개 이상 필수⭐)\n② 폼 접속 후, 설문 작성하면 참여 완료!\n👉\nhttps://form.bodacompany.co.kr/f/nokyVxxxZaQ\n🗓️ 이벤트 기간:\n2026.12.18.(금) ~ 2026.12.27.(일)\n📢 당첨자 발표:\n2026.12.30.(수)\n🎁 이벤트 경품:\n투썸플레이스 떠먹는 화이트스초생 + 아메리카노 커피쿠폰 (20명)\n===\n📢KIMST 공식 SNS\n​\n블로그\nhttps://blog.naver.com/kimst3460\n인스타그램\nhttps://www.instagram.com/kimstofficial\n페이스북\nhttps://www.facebook.com/KIMST.RE.KR/\n유튜브\nhttps://www.youtube.com/@kimstofficial\n카카오톡\nhttps://pf.kakao.com/_xbBnxcb#post",
-      "images": [
-        "https://cdn4.ppomppu.co.kr/zboard/data3/2026/1222/900w_20261222114031_ZVPnZoSi8i.jpg"
       ],
       "is_cross_hot": false,
       "collected_at": "2026-12-23T10:50:37+09:00"
@@ -954,7 +1110,7 @@
       "images": [
         "https://dcimg6.dcinside.co.kr/viewimage.php?id=2fbcc323e7d334aa51bed4e7&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767c8455aae7e97ba1dd194d2727d8fb1b1e254e42c124648ba1b8aa7d15d057e2737d9851ed6150d9a42f186fce07e389e07c1aeb526af2"
       ],
-      "is_cross_hot": false,
+      "is_cross_hot": true,
       "collected_at": "2026-12-23T02:18:10+09:00"
     },
     {
@@ -1002,7 +1158,7 @@
       "images": [
         "https://dcimg6.dcinside.co.kr/viewimage.php?id=3fb4d72ef1c237aa67abdfb605&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6707ebda119dcfbdc3f21ddb039a74e63a92595901c6067ec05fd71e4e5881e23204ff37e898fad504bf4480d82f67cb287554c9a6d164f0c66a9f1b1"
       ],
-      "is_cross_hot": true,
+      "is_cross_hot": false,
       "collected_at": "2026-12-23T02:18:10+09:00"
     },
     {
@@ -1365,190 +1521,171 @@
       "collected_at": "2026-12-22T11:56:44+09:00"
     },
     {
-      "id": "dc_fd721f18ebf4",
-      "source": "디시인사이드",
-      "title": "[U갤]핌블렛: 토푸도 좆같은 새끼임 근데 사상구가 더싫음",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492820&_dcbest=1&page=1",
-      "author": "카쿄",
-      "time": "2026-12-22 01:21:04",
-      "likes": "18",
-      "comments": "18",
-      "content": "- dc official App\n출처: UFC 종합격투기 (MMA) 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=38bbd32be8d3&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6727eba927861018d388bb2fc1f0de2cc58e0f549c00d43fc54d54b2fdb9194b9a014fb02885ff7ec12f1b75dfbd94c6ca63f774d8c",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=38bbd32be8d3&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6727eba927861018d388bb2fc1f0de2cc58e0f549c00d15f457d54b2fdecd92b9a342ad6595b606c8189e5dd7e2deb7a886f69cf3be"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_663619a66bfe",
-      "source": "디시인사이드",
-      "title": "[싱갤]싱글벙글 내년 최저임금",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492818&_dcbest=1&page=1",
-      "author": "아싸아랑",
-      "time": "2026-12-22 01:16:25",
-      "likes": "10",
-      "comments": "29",
-      "content": "한달 기준 세전 224만원 (주 40시간, 월 209시간 기준)\n국민연금 보험료율 9.5%-> 10% 상승\n월 300만원 기준, 직장인은 약 15만원, 자영업자는 30만원 납부\n건앙보험은 7.19% 동결\n출처: 싱글벙글 지구촌 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebc590618e823a17f544902022bc5df798afb64839b4dd1f11a54f5c7cad2a1ea5ca082bc803d64c61b90bb0f89ba536ef9d9169d78e8528c3ac742c921",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebc590618e823a17f544902022bc5df798afb64839b4dd1f11a54f5c7cad2a1ef0bb20367a3727231d1c3bd2e565b51660def099f806882928ea259f851",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebc590618e823a17f544902022bc5df798afb64839b4dd1f11a54f5c7cad2a1ee0b40d27dc2f0ffe4ad2e05f14dbeb6f89fc5feee395dda1a776af6cf0f",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebc590618e823a17f544902022bc5df798afb64839b4dd1f11a54f5c7cad2a1ee5dacb4893d1a2e48927721e21261f24786f7948f75cc0350dc4e7ce342",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebc590618e823a17f544902022bc5df798afb64839b4dd1f11a54f5c7cad2a1e05d22d3d670bfd3f83a19b1fa4c1e7ef55c6f6570fe0136bc7f78bfe027",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebc590618e823a17f544902022bc5df798afb64839b4dd1f11a54f5c7cad2a1bb087555dd6376df2e9fca8ff3de4c0a85791f424c602d492f3788c64e1c",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebc590618e823a17f544902022bc5df798afb64839b4dd1f11a54f5c7cad2a1ba09aed6aad2af2f99313dd106eaa7f9d9efdc14963911e50fcd2e819d90",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebc590618e823a17f544902022bc5df798afb64839b4dd1f11a54f5c7cad2a1bd0c0ad9eefac23adba2b6448ef1d48ec167b3fce4709e91d18ecf158cb8"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_5961094854e6",
-      "source": "디시인사이드",
-      "title": "[여갤]예은 베리즈 생일축하 비하인드",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492816&_dcbest=1&page=1",
-      "author": "앨갤러(59.13)",
-      "time": "2026-12-22 01:11:03",
-      "likes": "4",
-      "comments": "11",
-      "content": "출처: 여자아이돌 앨범 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=26addf36e4de3ab363&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a4afb77064957320375adc06e968c8f4705923a7fa923728c50060763c71cb6453a1efcd74ea388c740b91a2da78179f6d01fdb28f1e2",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=26addf36e4de3ab363&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a4afb77064957320375adc06e968c8f4705923a7fa923728d51015763c718b3458acf4b780ec9ba7187322877f8401bceaf754d6d719a",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=26addf36e4de3ab363&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a4afb77064957320375adc06e968c8f4705923a7fa923728d0c535263c71ce21b4e222282ed50d7e4562703f07b8af5052650e9b94d4b",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=26addf36e4de3ab363&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a4afb77064957320375adc06e968c8f4705923a7fa923728e5c0a5563c71fb9412bb9f05212b947691d09e132f413ef9206850af24397",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=26addf36e4de3ab363&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a4afb77064957320375adc06e968c8f4705923a7fa923728e0c540a63c71db51128cd15f005f20fcc02d3e06ee48e59e623c715ed8cc9",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=26addf36e4de3ab363&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a4afb77064957320375adc06e968c8f4705923a7fa92272d95d040063c71fb6400008f8bbbd82c1ec0344b96dd6e468e5884b05df6c33"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_fc6bd3bd83b5",
-      "source": "디시인사이드",
-      "title": "[승갤]아 줴줴이야 한국언론도 인용했어요 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492814&_dcbest=1&page=1",
-      "author": "ㅇㅇ(104.28)",
-      "time": "2026-12-22 01:06:02",
-      "likes": "72",
-      "comments": "52",
-      "content": "출처: 승리의 여신 니케 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3dafdf2ce0d12ca867b4d3&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebfa86ac561439b418a3947ee79f29ad15eb6dcc7b07c8db2b624e709ba2fb45e42d8976d0f9b3b0218a5a61a7c1e3b4cb3cd0e75e1b5ec6f",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3dafdf2ce0d12ca867b4d3&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebfa86ac561439b418a3947ee79f29abc31d3cf6b17bd700c8c536d80186762315d440ae5455833e93c7db60afd6203d27c9624b740bec76900",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3dafdf2ce0d12ca867b4d3&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebfa86ac561439b418a3947ee79f29ad15eb6dcc7b07c8de4b674e70ebd2fb45e4716234036103686f3d60d0f5689c88e3a96c040c8c1f2c4",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3dafdf2ce0d12ca867b4d3&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebfa86ac561439b418a3947ee79f29ad15eb6dcc7b07c8de4b672e509ec2fb45b453be423831bbe1aa6a5ed70af68b0d616957aa826114baf"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_5fb8961d9f58",
-      "source": "디시인사이드",
-      "title": "[어갤]유튜버 단군의 둠스데이 후기,jpg",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492812&_dcbest=1&page=1",
-      "author": "ㅇㅇ(175.119)",
-      "time": "2026-12-22 01:01:17",
-      "likes": "9",
-      "comments": "25",
-      "content": "평점은 5점만점 2.5점\n참고로 단군은 마블영화팬까지는 아니더라도\n나름 많이 챙겨본 상황\n(더마블스도 본 사람)\n출처: 어벤져스 둠스데이 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=25b8c332ecd36af63cef&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a49ee6b02415a62462ab2987c91b1e046293f5953bbde71e4d950865b97f71a3d0554ae1c60fbfb0f58d2a389d36e5b1921ffd2723a1752",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=25b8c332ecd36af63cef&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a49ee6b02415a62462ab2987c91b1e046293f5953bbde71e4d907855a97f71e38d676d5b13bdec8e23212dd870445a60b9b8c7fd139d58d",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=25b8c332ecd36af63cef&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a49ee6b02415a62462ab2987c91b1e046293f5953bbdd27e48f53d45c97f71f3f9cbd731b291b5993eece75fead67970d95acf0e0245b69",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=25b8c332ecd36af63cef&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a49ee6b02415a62462ab2987c91b1e046293f5953bbdd26e4dd50d75e97f7186a3143f7501ead62bae2e8c80321332b5216d498f4315543",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=25b8c332ecd36af63cef&no=24b0d769e1d32ca73ce783fa1bd62531285e0fac3b0e1c3f394f130d9e37274a49ee6b02415a62462ab2987c91b1e046293f5953bbdd26e4dc52820a97f71c3f7d7eb62640fa2a4a55121e5b75ba9abea1c107169088c2"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_704f381f404c",
-      "source": "디시인사이드",
-      "title": "[싱갤]안싱글벙글 사실상 일반중국집에선 단종된 메뉴",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492810&_dcbest=1&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-22 00:56:10",
-      "likes": "36",
-      "comments": "66",
-      "content": "새로 볶는 간짜장\n출처: 싱글벙글 지구촌 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3eb4de21e9d73ab360b8dab04785736f&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6727ebc424da3a7f9ed96e2928c7357077079da40a1913b83f396ccb742d18d45fe86b2665fa98530caf3ad927b4fe40e0f58dd476079d3e58094c9"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_0bca5b6dedb7",
-      "source": "디시인사이드",
-      "title": "[미갤]현재 미주갤 상황..gif",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492808&_dcbest=1&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-22 00:51:02",
-      "likes": "52",
-      "comments": "29",
-      "content": "출처: 미국 주식 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658eb2078908a53e2e6161ff134594b016c60b62ffb03340fe3601e080358723f6a214f6033db18f247b2dc2b40ff2701d4be5e1e723a42e35c"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_ee53fef2a381",
-      "source": "디시인사이드",
-      "title": "[승갤]지금 뜨고있는 매출표 요약)",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492806&_dcbest=1&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-22 00:46:04",
-      "likes": "70",
-      "comments": "184",
-      "content": "이건 모바일 pc 플스 등등 모든플랫폼 다 합친거\n이건 모바일만 한거\n여기선 호요겜이 이김\n출처: 승리의 여신 니케 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3dafdf2ce0d12ca867b4d3&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6727ebfcbd4225d9aa29534dba81285d4a550d365bc5f7b2c327cbc1383d61fa277a99c07450834077fcf95c8e1900b7b52830c7329f12751667f1e",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=3dafdf2ce0d12ca867b4d3&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6727ebfcbd4225d9aa29534dba81285d4a550d365bc5f7b2c327cbc1383d71fae77a99fb39eaa87e5929132cdf5f8937489ae1b42ba0fc15bb4152c"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_95b219e46b72",
-      "source": "디시인사이드",
-      "title": "[중갤][속보] 연세대 2천명 돌파",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492804&_dcbest=1&page=1",
-      "author": "지귀연판사",
-      "time": "2026-12-22 00:41:04",
-      "likes": "94",
-      "comments": "93",
-      "content": "출처: 중도보수 갤러리\n[원본 보기]",
-      "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=2eb8de32f7db2bb26db0d8a613c3323c0fc716&no=24b0d769e1d32ca73fe783fa11d02831d94ba5ea472e98c89921219e767c8454b7537c4235f89a16821a81a0ce374fc2d57d0cce051ae53101984581f29b3a9ff86191bd42ce9867af05b186437462bf4cef62f72257d2f22e6542"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "dc_ba60abaa9c89",
-      "source": "디시인사이드",
-      "title": "[대갤]인니 이번엔 ratecountry 봇써서 한국 테러중 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492802&_dcbest=1&page=1",
-      "author": "대갤러(182.239)",
-      "time": "2026-12-22 00:36:06",
+      "id": "bobae_ff0ae0c76ab3",
+      "source": "보배드림",
+      "title": "이제는 회식 개근한다는 MZ들",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057495&vdate=",
+      "author": "일차로는추..",
+      "time": "2026-12-23 10:11",
       "likes": "33",
-      "comments": "36",
-      "content": "이딴 웹사이트 신경 끄라는데 ㄹㅇ ㅈㄴ 웃겨서 이것만 마지막으로 올린다\n한 시간인가 전만해도 6.7/10에 만명대 평있었던 한국 -> 2.7에 3만5천 평으로 바뀜 ㅋㅋㅋㅋㅋㅋㅋㅋ\n가장 웃긴건 이제 미국 한 나라로 하면 너무 티 나니깐 모든 나라 골고루 봇 돌림. 댓글은 하나같이:\nㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ\n출처: 대만 갤러리\n[원본 보기]",
+      "comments": "",
+      "content": "공짜로 비싼 음식 개이득",
       "images": [
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=39bcd931e4dc&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa935059717b954ef62d0821c45e70a84599e5c3ebe7f4aed40e58b131b7028c5c2240d8b7a5f9a08b7ef41ec8200edb0ddad816443c",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=39bcd931e4dc&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa935059717b954ef62d0821c4331fa915caeec35c9cb3fd3890a9a77d0dd2ddb4ba0e5e0df24fa0c7680960f5d5d7cbc64a8441c88709",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=39bcd931e4dc&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa935059717b954ef62d0821c4331fa915caeec35c9cb3fd3a97a3fe7d0dd48fb0ba553794233fc8760ba97061a80d49dc0d5423b631a4",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=39bcd931e4dc&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa935059717b954ef62d0821c4331fa915caeec35c9cb0fd69c7abf67d0dd1dae4ba55bf6825be470c99434ded15a3e99eaf331e798c0f",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=39bcd931e4dc&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa935059717b954ef62d0821c4331fa915caeec35c9cb0fd3fc4aff27d0dd2d8e2ba5591a0205c6275d471450ad043b120da898c2adee3",
-        "https://dcimg6.dcinside.co.kr/viewimage.php?id=39bcd931e4dc&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa935059717b954ef62d0821c4331fa915caeec35c9cb0fd65c3ffa47d0dd089b3ba0d3b723697a58dcce3cfac0e4fb0d5d30ff8842bb4"
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/10/DhEQ1797988254_101505909.jpg",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/10/DhEQ1797988254_1213554277.jpg",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/10/DhEQ1797988255_988585586.jpg"
       ],
       "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_61765048e473",
+      "source": "보배드림",
+      "title": "공희준 “정청래와 조희대는 적대적 공생관계”",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057483&vdate=",
+      "author": "여우타기",
+      "time": "2026-12-23 10:08",
+      "likes": "24",
+      "comments": "",
+      "content": "정청래의 조희대 살리기",
+      "images": [
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/pkt41797988096_1039520627.jpg",
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/pkt41797988174_1232986223.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_22e860ddd154",
+      "source": "보배드림",
+      "title": "교수·연구자 453명, 조희대 파면 촉구 서명…\"정년 퇴임 ..",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057482&vdate=",
+      "author": "블핑지수",
+      "time": "2026-12-23 10:07",
+      "likes": "63",
+      "comments": "",
+      "content": "",
+      "images": [
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/AAwV1797988051_2126051332.png"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_dcb1ace9a62b",
+      "source": "보배드림",
+      "title": "조희대측 또 아무말시전",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057484&vdate=",
+      "author": "문솔병신천..",
+      "time": "2026-12-23 10:06",
+      "likes": "49",
+      "comments": "",
+      "content": "왜  안됨?",
+      "images": [
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/chob1797987962_1026314271.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_0cd04ee3ac34",
+      "source": "보배드림",
+      "title": "한은 세종 ㄱㄱ",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057487&vdate=",
+      "author": "문솔병신천..",
+      "time": "2026-12-23 10:03",
+      "likes": "35",
+      "comments": "",
+      "content": "",
+      "images": [
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/chob1797987822_11944430.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_d2ddd3ae2724",
+      "source": "보배드림",
+      "title": "수도권 대학생들이 침묵한 사건",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057486&vdate=",
+      "author": "여우타기",
+      "time": "2026-12-23 10:02",
+      "likes": "28",
+      "comments": "",
+      "content": "유가족들이 책임자 처벌을 외칠때 얌전히 지냄",
+      "images": [
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/pkt41797987608_848477063.jpg",
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/10/pkt41797987609_366271151.jpg"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_f24c2d0c8543",
+      "source": "보배드림",
+      "title": "요즘 애들 진짜 심각하다",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057489&vdate=",
+      "author": "봄의왈츠네",
+      "time": "2026-12-23 09:58",
+      "likes": "29",
+      "comments": "",
+      "content": "아무리 우경화가 젊은층의 대세라지만\n이정도 판단도 못하면서 뭔 시국선언을 하고 자빠졌냐\n그냥 AI랑 놀아라",
+      "images": [
+        "https://file1.bobaedream.co.kr/strange/2026/12/23/09/AVQS1797987504_427935619.png"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_d5bcefb47d45",
+      "source": "보배드림",
+      "title": "보육원에는 기부한게 아니라는 김장훈",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057479&vdate=",
+      "author": "전문대는꿈",
+      "time": "2026-12-23 09:49",
+      "likes": "113",
+      "comments": "",
+      "content": "",
+      "images": [
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986898_886649155.webp",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986899_1270408663.webp",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986900_1817989041.webp",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986900_1287884461.webp",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986901_1273471811.webp",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986901_1082886391.webp",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986902_1539469505.webp",
+        "https://file1.bobaedream.co.kr/humor/2026/12/23/09/rlqk1797986903_1094427761.webp"
+      ],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_ff06d0ca8de2",
+      "source": "보배드림",
+      "title": "최근 전월세 부족, 전월세 가격 상승 문제가 발생했던 이유",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057492&vdate=",
+      "author": "성공할거야",
+      "time": "2026-12-23 09:40",
+      "likes": "26",
+      "comments": "",
+      "content": "12월16일 기준으로,\n팔려고 내놓은 서울아파트 건수가 무려 8만 6천건\n이 넘습니다.\n* 출처 :\nhttps://marketin.edaily.co.kr/News/ReadE?newsId=03532566645679504\n('26년12월17일 뉴스)\n이 매물들의 대부분이 원래 전월세로 나왔어야 했는데 아파트 여러채 투기에 가담한 투기꾼들이 청구된 세금액을 보고, 이건 아니다 싶어 모두 시장에 팔려고 내놓은 거죠.\n생각해 보세요. 서울 아파트 8만 6천건 입니다. 어마어마한 팔자 매물 건수\n입니다. 아무도 인정하지 않는 높은 가격의 거품덩어리 호가로 아파트를 팔려고 하니 전혀 팔리지가 않아서 서울 아파트 팔자매물이 8만 6천건이나 쌓인 겁니다.\n그러니, 현재 전월세 매물이 부족한 거죠. 매물이 부족하니 전월세 금액도 상승\n한 겁니다.\n계속 팔리지 않으면 울며 겨자먹기로 다시 전월세 매물로 돌리게 겁니다. 여기서 추가로 전월세 매물이 늘어나는 시점이 생깁니다.\n그런데 언제까지인지는 모르나 거품 호가로 팔려고 계속 버티는 사람들은 둘 중의 하나가 될 겁니다.\n- 현금여유되는 사람은 계속 버티려고 하고,\n- 현금여유가 없으면 은행이 아파트를 법원경매 (임의경매) 로 넘깁니다. 그럼, 추가로 또 아파트 매물이 시장에 공급되는 거죠. (현재, 주담대 대출상환을 3개월만 연체해도, 은행은 바로 경매로 넘기고 있습니다 - 임의경매)\n현금여유되는 사람들도 언제까지 버틸 수 있을까요? 매년 내야할 세금을 고려하면 이들도 마냥 버틸 수 없습니다. 결국엔 전월세 매물로 돌릴 수 밖에 없습니다. 아니면, 크게 하락한 가격으로 어쩔 수 없이 팔아야 합니다.\n따라서 지금의 전월세 부족은 일시적인 현상 입니다.\n그것도 아파트 여러채 투기에 가담한 투기꾼들 때문에 발생한 문제였던 거죠.\n그래서, 전월세액이 높아지는 것도 투기꾼들 때문에 발생한 문제\n인 겁니다.\n아파트, 부동산 투기를 뿌리뽑지 않으면 한국은 절단날 겁니다.",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
+    },
+    {
+      "id": "bobae_27ab2bf50b72",
+      "source": "보배드림",
+      "title": "이번 대학들 탄핵 반대를 보며 확신하게 된 부분..",
+      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057488&vdate=",
+      "author": "다크라이터",
+      "time": "2026-12-23 09:28",
+      "likes": "29",
+      "comments": "",
+      "content": "상당수 대학들이 총학을 비롯 학생 조직들이 저들에게 넘어갔구나 하는 것을 느꼈습니다.\n대학에 제대로 된 생각을 하는 학생들이 없을 리 없습니다.\n하지만 조직을 장악하고 조직력으로 스피커를 통해 이야기하면\n개별 학생들의 목소리를 묻힐 수 밖에 없겠지요.\n거슬러 MB 때\n대학들의 운동권 학생들의 총학 장악을 심각하게 보고 대응한다던 믈을 들은 적이 있었는데\n시간이 흘러 그 대응이 잘 안먹히더란 이야기를 들은 적 있엇죠.\n이어서 어느 순간부터\n대학에 종교 동아리들이 암약하며 세력을 키워간다는 소식을 들었습니다.\n그 뒤 그 종교 동아리들을 중심으로 총악도 운동권에서 그들에게로 넘어가더란 소식을 들은 것이\n제가 관련해서 들은 마지막 소식이었습니다.\n그로부터 얼마 뒤,\n급격히 소위 2대남으로 불리는 극우층이 생겨나는게 사회현상으로 보이기 시작했고,\n그들은 이준석을 만들어냈지요.\n그리고 최근에서야 신천치, 똥일교 문제가 불거졌지요.\n저들이 긴 시간 공들여 작업해 온 결실이 이제야,\n아니 어쩌면 십 몇년 전부터 그 결과물이 나타나고 있는 것이 아닐까 하는 생각을 하게 됩니다.\n저들은 정말 참 꼼꼼합니다.\n지독하리 만큼요.",
+      "images": [],
+      "is_cross_hot": false,
+      "collected_at": "2026-12-23T10:50:37+09:00"
     },
     {
       "id": "bobae_c3517fb9feb7",
@@ -1976,170 +2113,6 @@
       ],
       "is_cross_hot": false,
       "collected_at": "2026-12-22T11:56:44+09:00"
-    },
-    {
-      "id": "bobae_46fb50738375",
-      "source": "보배드림",
-      "title": "사지 멀쩡한데 일반 수급자 되는법",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057212&vdate=",
-      "author": "한루살이",
-      "time": "2026-12-22 10:51",
-      "likes": "17",
-      "comments": "",
-      "content": "뭐같네 진짜~얘네를 왜 수급자 해주냐;;",
-      "images": [
-        "https://file1.bobaedream.co.kr/humor/2026/12/22/10/CgwP1797904288_532082215.webp"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T11:56:44+09:00"
-    },
-    {
-      "id": "bobae_718e8a61c537",
-      "source": "보배드림",
-      "title": "지지율 타령 하는 반멍것들",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057210&vdate=",
-      "author": "유해시민",
-      "time": "2026-12-22 10:48",
-      "likes": "25",
-      "comments": "",
-      "content": "사이비집단 아니겠나?\n사회 암덩어리. 벌레들은 박멸이 우선이다 지지율 따위 신경쓸 시간 없다",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/22/10/on441797904089_962246944.jpg",
-        "https://file1.bobaedream.co.kr/strange/2026/12/22/10/on441797904091_1399665285.jpg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T11:56:44+09:00"
-    },
-    {
-      "id": "bobae_c7a1d3d70c6b",
-      "source": "보배드림",
-      "title": "문콕한거 봐줬더니 나한테 충고하는 상대 차주",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057203&vdate=",
-      "author": "Parcf..",
-      "time": "2026-12-22 10:48",
-      "likes": "44",
-      "comments": "",
-      "content": "호의로 봐줬으면\n하다못해 커피 기프티콘이라도 보내는게 예의지\n피해차주도 저걸 봐주네\n나같으면 바로 보험접수하고 수리비 청구한다 ㅅㅂ",
-      "images": [
-        "https://file1.bobaedream.co.kr/humor/2026/12/22/10/AwAW1797903718_896160782.png",
-        "https://file1.bobaedream.co.kr/humor/2026/12/22/10/AwAW1797904113_476651538.gif"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T11:56:44+09:00"
-    },
-    {
-      "id": "bobae_44f8735f61e7",
-      "source": "보배드림",
-      "title": "기초생활수급자라서 힘들다는 사람",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057198&vdate=",
-      "author": "걸인28호",
-      "time": "2026-12-22 10:34",
-      "likes": "50",
-      "comments": "",
-      "content": "숨을 5분만 참으면 고통이 완전히 사라지는대",
-      "images": [
-        "https://file1.bobaedream.co.kr/humor/2026/12/22/10/risi1797903210_745794656.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/22/10/risi1797903213_1669909232.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/22/10/risi1797903214_2004924912.webp"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T11:56:44+09:00"
-    },
-    {
-      "id": "bobae_e8a86b0b5b3d",
-      "source": "보배드림",
-      "title": "명분없는 시국선언의 릴레이.",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057088&vdate=",
-      "author": "gyu70..",
-      "time": "2026-12-22 00:27",
-      "likes": "29",
-      "comments": "",
-      "content": "대부분 시국선언보면\n삼권분립을 외치고있는대\n대법원장 탄핵은 명백히 입법부에 명시되있는 권한입니다\n오히려 삼권분립이 살아있다는 반증입니다\n지금 외쳐야할건\n계엄때 한마디도 안했던 희대와  그 탄핵소추내용을 보고 비판을하시는게 맞지않을까요\n내용을 보면 쉴드못칠꺼라 생각하지만\n명분없이 보입니다",
-      "images": [],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "bobae_d15f36c88709",
-      "source": "보배드림",
-      "title": "악의가 보인다는 IQ 54 군복무 처분",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057085&vdate=",
-      "author": "포핸즈",
-      "time": "2026-12-22 00:00",
-      "likes": "24",
-      "comments": "",
-      "content": "진짜 일부러 엿먹이려고 저러는 걸까요?\n너무 악의적이라 말도 안나옴.\n병무청 직원이랑 판정관들도 판정에 책임을 져야 함\n안그러니까 저런 사단이 나지..\n데리고 군생활 하느라 같은 부대 사람들도 개고생 했을 듯",
-      "images": [
-        "https://file1.bobaedream.co.kr/humor/2026/12/21/23/loga1797864618_839951522.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/21/23/loga1797864618_1810057309.webp",
-        "https://file1.bobaedream.co.kr/humor/2026/12/21/23/loga1797864619_2106416238.webp"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "bobae_f565f5f37347",
-      "source": "보배드림",
-      "title": "대학생들 이 때는 왜 가만 있었어요?",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057090&vdate=",
-      "author": "정의의똥침",
-      "time": "2026-12-21",
-      "likes": "16",
-      "comments": "",
-      "content": "이게 진짜 코메디 아닌가 ㅎ",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/21/23/dion1797863062_1979549600.jpg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "bobae_8cf39bf2a08d",
-      "source": "보배드림",
-      "title": "이용 당하는 바보 청년들",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057089&vdate=",
-      "author": "바보맨",
-      "time": "2026-12-21",
-      "likes": "20",
-      "comments": "",
-      "content": "순진한 청년들이여\n세상이 그렇게 만만하지 않읍니다\nhttps://naver.me/FlBjToR0\n조선일보가\n입맛 쩝쩝 다시고 있읍니다",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/21/23/vict1797861865_1518365660.png"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "bobae_aac22fde73ec",
-      "source": "보배드림",
-      "title": "민주당 최고위원 누가 될까?",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057087&vdate=",
-      "author": "모범시민은..",
-      "time": "2026-12-21",
-      "likes": "19",
-      "comments": "",
-      "content": "가처분 소송운운함 바뀔거 같나?\n최고위원 선거 빨리 하자 ㅋㅋㅋ",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/21/22/mme31797860799_197111563.jpg"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
-    },
-    {
-      "id": "bobae_8849552b0a6a",
-      "source": "보배드림",
-      "title": "중앙대 현장 feat 가세연",
-      "url": "https://www.bobaedream.co.kr/view?code=best&No=1057077&vdate=",
-      "author": "좋빠가가카",
-      "time": "2026-12-21",
-      "likes": "72",
-      "comments": "",
-      "content": "투명하다........",
-      "images": [
-        "https://file1.bobaedream.co.kr/strange/2026/12/21/22/gusw1797860525_534054457.png"
-      ],
-      "is_cross_hot": false,
-      "collected_at": "2026-12-22T01:22:33+09:00"
     }
   ]
 }
