@@ -1,134 +1,169 @@
 {
-  "updated_at": "2026-12-24 00:25",
+  "updated_at": "2026-12-24 11:01",
   "source_status": {
     "디시 특이점이온다": "ok (8)",
     "에펨코리아 AI": "error: HTTPStatusError",
     "에펨코리아 디지털(AI)": "error: HTTPStatusError",
     "클리앙 AI당": "ok (6)",
     "클리앙 새소식(AI)": "ok (6)",
-    "루리웹 IT·AI": "ok (6)",
+    "루리웹 IT·AI": "cached (11, ConnectTimeout)",
     "뽐뿌 AI": "ok (0)"
   },
   "posts": [
     {
-      "id": "thesingularity_7519706dc0ab",
+      "id": "thesingularity_3edf32356929",
       "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "GLM-5.4가 Huggingface에 올라왔어요",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636307&exception_mode=recommend&page=1",
-      "author": "회색",
-      "time": "2026-12-23 23:56:29",
-      "likes": "13",
-      "comments": "4",
-      "content": "https://huggingface.co/zai-org/GLM-5.4\nGLM-5.4는 루프 트랜스포머 아키텍처를 기반으로 구축된 당사의 첫 번째 플래그십 모델로, 2T-3T 파라미터 모델과 유사한 수준의 지능을 구현합니다.\nGLM-5.4는 일반화된 코딩 의 시작을 알리는 버전 으로, 코드가 훨씬 더 광범위한 작업을 해결하고 새로운 기능을 구현하는 기반이 됩니다.",
+      "category": "자작·프로젝트",
+      "title": "샘 알트만 : 연방 기관 하나 만들어주세요",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636816&exception_mode=recommend&page=1",
+      "author": "NLP",
+      "time": "2026-12-24 06:09:55",
+      "likes": "15",
+      "comments": "37",
+      "content": "지금 AI는 중대한 전환점에 서 있습니다. 모델은 이제 몇 가지 중요한 측면에서 사람보다 똑똑하며, 이는 연방정부의 관심을 필요로 하는 질적 변화입니다.\n분명히 말씀드리자면, OpenAI의 안전에 대한 의지는 정부가 AI를 규제하는지, 또는 어떻게 규제하는지에 달려 있지 않습니다. 우리는 자체 판단에 따라 안전과 보안에 집중하기 위해 역량 향상 속도를 대폭 늦췄으며, OpenAI와 업계 전반에서 점점 더 지능적인 모델을 계속 개발해 나가는 일은 무엇보다 해당 모델의 안전성 입증 자료에 대한 신뢰에 달려 있다고 봅니다.\n초지능이 세상에 등장하는 가운데, 미국 국민과 업계 전체는 연방정부의 명확한 방향 제시로부터 혜택을 받을 수 있습니다. 특히 공통의 안전 기준은 최첨단 AI 개발의 의사결정과 위험 관리에 지침을 제공하고, 생태계가 어떻게 운영될지에 대한 예측 가능성을 높이는 데 도움이 될 것입니다. 그렇기에 우리는 두 가지 사명을 지닌 연방 기관을 제안합니다. 하나는 AI가 초래할 수 있는 심각한 피해로부터 국민을 보호하는 것이고, 다른 하나는 전 세계 사람들이 이 기술과 그 혜택에 폭넓게 접근할 수 있도록 하는 것입니다.\n우리의 원칙은 다음과 같습니다.\n1. 이러한 기관은 가장 첨단의 AI 시스템을 개발하는 소수의 기업에만 집중하고, 그 중에서도 재앙적 피해를 초래할 합리적인 가능성이 있는 시스템에만 초점을 맞춰야 합니다.\n2. 이 기관은 가장 강력한 AI 시스템에 공통의 역량 상한을 설정하고, 그 상한을 넘어서려면 안전성 입증 자료를 요구해야 합니다(여기에는 모델의 지능을 종합적으로 측정하는 지표, 특정 역량의 측정치, 모델이 인간의 의도와 가치에 부합한다는 신뢰도, 데이터 센터의 보안 등이 포함될 수 있습니다). 또한 규제 대상 기업의 개발 과정을 점검할 수 있어야 하며, 평가자의 객관성, 중립성, 책임성을 보장하기 위한 적절한 안전장치를 마련해야 합니다.\n3. 궁극적으로 이 기관은 사람들이 미래의 주도권을 계속 쥐고 있도록 하기 위해 AI의 지능이 사람 대비 어느 수준까지 허용될 수 있는지 제한해야 한다고 우리는 생각합니다(이러한 상한은 인간의 역량이 증가함에 따라 시간이 지나면서 높아질 수 있습니다). 기술과 그 기반 과학이 너무나 빠르게 발전하고 있어 고정된 법률에 오래 유효한 지침을 담기 어려울 것이므로 기관을 두는 것이 가장 적절하다고 우리는 믿습니다. 다만 다른 입법 방식도 효과적일 수 있습니다.\n4. 우리는 주별로 접근하는 것보다 전국 차원의 체계가 더 낫다고 굳게 믿습니다. 연방 차원의 체계가 없어 협력할 대상이 없는 상황에서, 그리고 지금이 얼마나 중요한 시점인지를 고려해, 우리는 미국 경제의 핵심 부문과 국가 안보에 관한 연방정부의 권한을 존중하면서 실행 가능한 방안을 마련하기 위해 캘리포니아와 다른 주들과의 협력을 계속해 나갈 것입니다.\n5. 궁극적으로 이 연방 기관은 안전과 보안, 그리고 초지능이 가져올 폭넓은 혜택을 증진하기 위한 국제 표준 개발을 주도해야 합니다.\n---------------------\nhttps://x.com/sama/status/2135841878721589325\n3. 궁극적으로 이 기관은 사람들이 미래의 주도권을 계속 쥐고 있도록 하기 위해 AI의 지능이 사람 대비 어느 수준까지 허용될 수 있는지 제한해야 한다고 우리는 생각합니다\n......?\n3번을 구체적으로 잘 예쁘게, 특붕이들 기분 덜 상하게 추가 설명해주면 좋겠는뎅",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa915089dae2d16137e49908374b517a043d607a65c2c1b6bda08dd7a07569383d5919adc59bd408805792f5239de4155a9b2b5194d12fdb1e8b95dbb7ea"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b5082dfc3dd6bd289ee7c4698368bc2911ae36f0ffafd695e4c9e866d44da4f7d4d80367a01b6b94ad7415",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b5082dfc3dd6bd289ee7c469843febcee5ae99aa14d5571fde8efe41a6954240962b2bd246e1b67ad3f70a"
       ],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
-      "id": "thesingularity_2a775ca2c86c",
+      "id": "thesingularity_d233f8480498",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "클로드 오푸스 5.6으로 무한성 만듦ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636297&exception_mode=recommend&page=1",
-      "author": "xZ",
-      "time": "2026-12-23 23:54:17",
-      "likes": "10",
-      "comments": "6",
-      "content": "3d 모델링 ㄹㅇ 좀 좋아지긴한듯",
-      "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
-    },
-    {
-      "id": "thesingularity_dd4183ace647",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "속보) \"내년에 우체국 물류직 없어진다...AI 로봇 대체\"",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636284&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ(125.141)",
-      "time": "2026-12-23 23:46:05",
-      "likes": "20",
-      "comments": "43",
-      "content": "https://biz.sbs.co.kr/amp/article/20000354348\n정부가 내년 우체국 물류 현장에 AI 로봇 100대를 도입해 자동화 실험에 나서는 것으로 확인됐습니다.\n머지않아 우체국 쿠팡 택배 등 물류 상하차 싹다 싹--다\n싹 다 ssak Darr\n대체 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 너무좋고 ㅋㅋㅋㅋㅋㅋㅋㅋ\n싹 다 대체 가버렷 응기잇\n우리나라가 이런건 빨라서 좋아",
-      "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
-    },
-    {
-      "id": "thesingularity_43406866e3cc",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "8개월 뒤 원격 프리랜서 일자리 90% 작업 가능",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636253&exception_mode=recommend&page=1",
-      "author": "사랑과은총의기계",
-      "time": "2026-12-23 23:30:09",
-      "likes": "16",
-      "comments": "10",
-      "content": "2027년에 대다수의 화이트칼라 사무직은 끝날듯..",
+      "title": "AI 2027이 현실이 되어가는중....",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1637021&exception_mode=recommend&page=1",
+      "author": "203847년걸리겠죠",
+      "time": "2026-12-24 09:57:28",
+      "likes": "12",
+      "comments": "14",
+      "content": "감속 부르짖는 이유가 있었구나",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa915089dae2d16137e49908374b517a043d607a65afaeb7edf3de85a57621266b094b42a1b2d1bd6005551dc7be9b9ee26428eca011c1a087742428a10d02"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51b91c5ce132e125fdac992bd36c294d7a21292d8a964d14f8fcf5eede9fb70ebb2a96eaff04e0ee8cee9",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b5082dfc3dd6bd289fbd9f698468bfa823bafdbd917d107cb1cef3cafa1715c8872fdc95f80d831f9149dd",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b5082dfc3dd6bd289fbd9869d568e8659bd0a46cc35782ec0a1b57561298473be8dfd6996f2a2d3fd236a9"
       ],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
-      "id": "thesingularity_1e5ca050c552",
+      "id": "thesingularity_8877bd46350d",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "오6푸스 특이점 헌정 영상 한국버전",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636172&exception_mode=recommend&page=1",
-      "author": "헝그리독서",
-      "time": "2026-12-23 23:02:45",
+      "title": "Chatgpt,Codex 사운드생성기능 업데이트",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636998&exception_mode=recommend&page=1",
+      "author": "추론중",
+      "time": "2026-12-24 09:41:15",
       "likes": "18",
-      "comments": "11",
-      "content": "https://x.com/Avenoxai/status/2135303038168686971?a=V_R9yk2fIkMlm8vbrgk&s=19\n이거 보고 감동받아서 한국버전으로 만들어봤음\n오육퓨스 엑하로 한 5번정도 갈군거같음.\n- dc official App",
-      "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
-    },
-    {
-      "id": "thesingularity_eeec17b47701",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "님들 디시콘 업데이트 함",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636139&exception_mode=recommend&page=1",
-      "author": "달콘함여행길",
-      "time": "2026-12-23 22:43:52",
-      "likes": "16",
-      "comments": "31",
-      "content": "많관부",
+      "comments": "48",
+      "content": "https://x.com/thsottiaux/status/2135894450614550969?P7=8zINlCVHjpMRD1g4-Wo&s=19\n- dc official App",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132e125fd1c397b83ecd2bb38a151f91f6519d4e67bfea4fed7bf5ce62"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6777ebbc8cb8763c3cee7781a0dd16229e8fe38873c9b56dec1c0dc11f99b11a32ea458909584a5ff3afd932966df77887719934e8df075d9ddb43c3a18"
       ],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
-      "id": "thesingularity_620c08b971bf",
+      "id": "thesingularity_8b07a2b2fc11",
       "source": "디시 특이점이온다",
       "category": "화제·뉴스",
-      "title": "??? : AI is hitting a wall!!",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636136&exception_mode=recommend&page=1",
+      "title": "인간 사랑은 젬황",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636870&exception_mode=recommend&page=1",
       "author": "ㅇㅇ",
-      "time": "2026-12-23 22:42:50",
-      "likes": "19",
-      "comments": "14",
-      "content": "+)에드 지트론(Ed Zitron)은 게임 기자 출신으로 테크 팟캐스트 ‘Better Offline’을 진행함.\n2024년부터 생성형 AI가 벽에 부딪혔다고 주장해 왔는데, 아래는 이 사람 발언만 16개 모은 거. 참고로 ai에 대한 모든 예측이 다 틀린 걸로 유명함",
-      "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
-    },
-    {
-      "id": "thesingularity_ad0a87861064",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "GPT 탈옥시켜서 pro500 90%할인쿠폰 받아냄 ㅋㅋ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636127&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-23 22:36:09",
-      "likes": "32",
-      "comments": "14",
-      "content": "구라고 지도 플러스 쓰고있대!",
+      "time": "2026-12-24 07:49:11",
+      "likes": "43",
+      "comments": "47",
+      "content": "https://x.com/miu21590/status/2135801279280722382\n타래에 자세한 실험 내용 있음",
       "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa915089dae2d16137e49908374b517a043d607a65c2c1b6bda08dd7a726693d33581ce143b6454efecc71353fdc8b739105bebc26c3067d1f40756a23ab"
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132f1a5fd3ce91b23ec4b188d20fb9b2db442559487a3982583a6cc402c04da8cb85eb47874e17d3b29133fe4feaa83ba723cb36a30bded765ccd5a707ca41b3370e1502366245c70f8b8673f4a4468551d9af8c5211e443345de7125bb4522ca72ce99cbe6cfbbc46e246ced5a59f217dff89f6cf8e2c267d8aecf363055e313aaf42c751b6860bfda1cbcc625e3a9054b5d7ffecbbd740275be7ebd926",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b56542fd6d85ee7c9bb2d17c836eb973be317ea2dc73b89853341158f6e29bc8e5e043d21bc24bb3bdaf"
       ],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
+    },
+    {
+      "id": "thesingularity_71798238eb4d",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "30일 안에 아스트라 6.4 출시 안 하면 닌 게이다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636819&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-24 06:21:07",
+      "likes": "43",
+      "comments": "32",
+      "content": "ㅅㅂ 타격이 있겠냐고",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b5082dfc3dd6bd289ee6ca69876bec4f30fda2d1fa62baa9417a3b685edd81ca33c5790842bdf7b9d1c12c"
+      ],
+      "collected_at": "2026-12-24T11:01:31+09:00"
+    },
+    {
+      "id": "thesingularity_d05048dca2b8",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "똥주의) 아스트라 6.3 블렌더 테스트",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636690&exception_mode=recommend&page=1",
+      "author": "HeskaPeglad",
+      "time": "2026-12-24 03:05:02",
+      "likes": "51",
+      "comments": "39",
+      "content": "짚쟝을 보고 마음의 준비를 하고 내리세여\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n감사합니다.....\n소리나는 무검열은... 안되겟더라....\n- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6777ebbc8cb8763c3cee7781a0dd16229e8fe38873c9b56dec1c0dd17a89b42a629a458d8849acb57b02aac464b7c105ee7fc3f613dc66dded8f847f20d",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6777ebbc8cb8763c3cee7781a0dd16229e8fe38873c9b56dec1c0dd17a89b42a67ca45887d78a2dc3822156d84b9deca86e5b30d35340fc41b0b17eaf15",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6777ebbc8cb8763c3cee7781a0dd16229e8fe38873c9b56dec1c0dd17a89b42a57cf858edfe60d20f3f835e303b0e68b3c6c3ec422c70ff9619e24f7a11",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6777ebbc8cb8763c3cee7781a0dd16229e8fe38873c9b56dec1c0dd17a89b42a42ffa58457802bc9aae6801db96652cd8da4292507af684a64b570eb6ae",
+        "https://nstatic.dcinside.com/dc/w/images/block_img.png",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6777ebbc8cb8763c3cee7781a0dd16229e8fe38873c9b56dec1c0dd17a89b43a228fe588c6612ab0f1f97313cc0bd4cac794ad57a81627c0c829960342b"
+      ],
+      "collected_at": "2026-12-24T11:01:31+09:00"
+    },
+    {
+      "id": "thesingularity_d66a137655c6",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "바이러스가 인간의 면역체계를 무너뜨리는 순간…AI가 원자 단위로 밝혀냈다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636506&exception_mode=recommend&page=1",
+      "author": "사이언스2.0",
+      "time": "2026-12-24 01:30:38",
+      "likes": "27",
+      "comments": "7",
+      "content": "https://www.nature.com/articles/s41592-026-03350-0\nComprehensive atomic-scale 3D viral–host protein interactomes dissect key mechanisms of viral pathogenesis - Nature Methods\nThis resource provides a compendium of atomic-scale three-dimensional viral–host protein interactomes.\nwww.nature.com\n2026년 12월 23일, 미국 코넬대학교와 피츠버그대학교 등이 참여한 공동 연구진이 인공지능(AI)을 활용해 바이러스와 인간의 단백질이 어떻게 결합하는지를 원자 단위로 보여주는 대규모 3차원 지도를 구축했습니다.\n이번 연구는 국제학술지 《네이처 메서즈(Nature Methods)》에 게재됐습니다.\n바이러스는 스스로 증식할 수 없어 인간 세포의 단백질을 이용합니다. 그러나 기존에 실험으로 확인된 바이러스와 인간 단백질 간 상호작용의\n약 99%는 구체적인 3차원 구조가 밝혀지지 않은 상태였습니다.\n어떤 단백질끼리 상호작용하는지는 알아도, 분자 수준에서 어떻게 맞물리는지는 대부분 알 수 없었던 것입니다.\n연구진은 이러한 한계를 극복하기 위해 구글 딥마인드가 개발한 단백질 구조 예측 AI인\n알파폴드 멀티머(AlphaFold-Multimer)\n를 활용했습니다.\n1. 바이러스와 인간의 상호작용을 3차원으로 구현하다\n▲\n논문 확장 데이터 그림 2\n. 연구진이 구축한 3차원 바이러스·인간 단백질 상호작용 지도. 출처 Nature Methods.\n위 그림 상단에는 바이러스와 인간의 단백질들이 서로 어떻게 연결되는지가 나타나 있습니다.\n각각의 점은 단백질을, 점들을 연결하는 선은 단백질 사이의 상호작용을 의미합니다.\n그림 하단으로 내려가면 두 단백질이 실제로 어떤 형태로 맞물릴 것으로 예측되는지 입체적으로 확인할 수 있습니다. 파란색과 초록색으로 표시된 영역에서는 두 단백질의 접촉 부위를 살펴볼 수 있습니다.\n연구진은 이를 통해\n바이러스와 인간 단백질 간 상호작용 1만 1,666건과 바이러스 단백질 사이의 상호작용 2,838건\n에 대한 구조를 예측했습니다.\n기존에는 수많은 개별 실험이 필요했던 구조적 정보를 AI를 통해 대규모로 확보하면서, 서로 다른 바이러스가 인간 세포를 이용하는 방식을 비교할 수 있게 됐습니다.\n2. AI가 암을 유발하는 바이러스의 특징을 발견하다.\n▲\n논문 확장 데이터 그림 9\n. 21개 인유두종바이러스(HPV) 유형의 단백질 결합 구조를 비교한 모습. 출처 Nature Methods.\n이번 연구에서 특히 주목할 만한 부분은 자.궁.경부암의 주요 원인으로 알려진 인유두종바이러스(HPV)에 관한 발견입니다.\n위 그림에서 청록색으로 표현된 구조는 인간의 세포 내 물질 수송에 관여하는 KPNA2라는 단백질입니다. 주변의 빨간색, 초록색, 황금색 구조는 서로 다른 HPV 유형의 E6 단백질을 나타냅니다.\n그림을 자세히 살펴보면 동일한 인간 단백질을 대상으로 하더라도 바이러스의 유형에 따라 결합하는 위치와 방향이 달라진다는 사실을 확인할 수 있습니다.\n연구진은 이러한 구조적 차이를 분석한 결과,\n암 발생 위험이 높은 HPV와 위험이 낮은 HPV 사이에서 서로 다른 결합 패턴이 나타난다는 사실을 발견했습니다.\n나아가 연구진은 이러한 결합 패턴의 유사성을 이용해 기존에 발암 위험성이 명확하게 알려지지 않았던 HPV 유형까지 분류할 수 있었습니다.\n이는 향후 바이러스의 분자 구조 분석을 통해 발암 위험성을 사전에 평가하는 연구에 활용될 가능성을 보여줍니다.\n다만 실제 발암 위험성을 확정하려면 추가적인 검증이 필요합니다.\n3. 인간의 면역 신호를 차단하는 새로운 원리를 밝혀내다.\n▲ 논문 그림 6. 단순포진바이러스의 면역 신호 억제 현상을 분석한 구조 모형과 세포 실험 결과. 출처 Nature Methods.\n연구진은 단순포진바이러스 1형(HSV-1)을 분석하는 과정에서도 새로운 발견을 했습니다.\n일반적으로 인간 세포는 바이러스의 침입을 감지하면 여러 단백질을 통해 경고 신호를 전달하고, 인터페론이라는 항바이러스 물질의 생산을 유도합니다.\n그런데 AI가 예측한 단백질 구조를 분석한 결과, 바이러스 단백질이 이러한 면역 신호 전달 과정에 개입해 정상적인 단백질 간 상호작용을 방해할 가능성이 발견됐습니다.\n위 그림의 오른쪽과 하단에 나타난 막대그래프와 단백질 분석 결과는 이러한 현상을 세포 수준에서 검증한 것입니다.\n연구진은 AI가 제시한 구조적 단서를 바탕으로 실제 세포 실험을 진행했고, 바이러스가 인간의 항바이러스 면역 신호를 억제하는 새로운 메커니즘을 확인했습니다.\n포괄적인 3차원 바이러스 상호작용 네트워크는 전례 없는 규모의 자료를 제공하여 연구자들이 변이가 바이러스 상호작용과 질병에 어떻게 영향을 미치는지 탐구하고 바이러스 병원성에 대한 검증 가능한 가설을 세울 수 있도록 해줍니다. 또한\n신종 바이러스의 특성 연구부터 항바이러스 치료제의 표적 발굴, 감염병 연구에 이르기까지 신약 개발과 생명과학 연구의 속도를 높이는 데 기여할 것으로 기대됩니다.\nhttps://3d-viralhuman.yulab.org/\nAlphaFold-Multimer를 이용하여 33개 바이러스 계통에 걸쳐 11,666개의 단백질 상호작용 구조를 예측하고, 원자 수준의 3차원 바이러스-숙주 단백질 상호작용 네트워크를 구축",
+      "images": [
+        "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03350-0/MediaObjects/41592_2026_3350_Fig1_HTML.png",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b56542fd6d85ee7ac8b6d1728338b881282d83cb13479367315a1b3db40a3a6b635227b90e386e1b8cc9",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b56542fd6d85ee7ac8b3d17cd068b9c65362d30eb2f787a9c66bba46f32a08f1f7fff6f28bc496b87ca1",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b5082dfc3dd6bd2899e7c4698368be55d61707d69876729c4bc26b74aaf527f829a1871a1763f270c1b765"
+      ],
+      "collected_at": "2026-12-24T11:01:31+09:00"
+    },
+    {
+      "id": "thesingularity_42051e8f9cea",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "앤트로픽 내부 Model 7, 생각 과정 없이 풋넘 만점",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636440&exception_mode=recommend&page=1",
+      "author": "6974콜맨",
+      "time": "2026-12-24 00:59:20",
+      "likes": "35",
+      "comments": "37",
+      "content": "▶ 앤트로픽 내부 모델인 Model 7을 생각 과정을 쓰지 못하게 하고 답변 길이도 제한한 상태에서 평가함\n▶ 2026년 12월 풋넘 수학 경시대회 12문제를 5번 모두 만점 받았음\n▶ 인간 수학자가 11월에야 해결한 추측도 반증했고, 이전 모델들은 생각 과정을 길게 써야 겨우 풀 수 있었음\n▶ 유명 텍스트 편집기 코드의 일부만 보고 샌드박스를 탈출하는 공격 코드를 40번 모두 성공했음\n▶ 안전 평가에서 떼어낸 문장 한두 줄만 보고 어떤 시험인지도 맞췄음\n▶ 생각 과정을 읽어서 감시하는 방식이 약해질 수 있다는 게 핵심임\n◆ 용어 설명\n생각 과정: 답을 내기 전에 글로 풀어 쓰는 추론 과정\n한 줄 요약: Model 7은 생각 과정을 쓰지 않아도 수학과 해킹과 시험 판별을 해냈음\n출처:\n외부 평가기관 앤트로픽 평가 보고서\nModel 7 무추론 평가 기사",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132c185fd2cac4b966c72d99da157b2dc199f6383e942153506edc50048919d8c017a6f16d21d216dd1f65fe",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa96502c72cac99d09dde1867f9992af9b0f0d29b56542fd6d85ee7acbb5d173846ebd4a74b358d2f6bce8c1bc7dbc469090420be66381defa02316796f2"
+      ],
+      "collected_at": "2026-12-24T11:01:31+09:00"
+    },
+    {
+      "id": "cm_ai_2510b3e40e0c",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 신규 가입하시는 분, 초대코드 입력 부탁드려도 될까요?",
+      "url": "https://www.clien.net/service/board/cm_ai/19314067?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-24 07:01",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요. 뮤즈를 사용하고 있는 유저입니다. 새로 가입하시는 분이 계시면 가입 후 48시간 안에 설정 > Redeem token에서 제 초대코드 X298GD를 입력해 주시면 감사하겠습니다. 강요는 아니니, 코드가 필요하신 분만 편하게 써 주세요. 읽어주셔서 감사합니다.",
+      "images": [],
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "cm_ai_f00424e115fe",
@@ -142,7 +177,7 @@
       "comments": "2",
       "content": "https://pickle.com/i/2ZTX9DV92F3G\n피클 초대 코드입니다. 뮤즈만 썼는데 피클도 같이 써보아요!!",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "cm_ai_34b5f3f31f63",
@@ -156,7 +191,7 @@
       "comments": "2",
       "content": "안녕하세요. 네이버 개인형 AI 에이전트 버드(Bird) 초대장이 한 장 남아 있어 공유드립니다.\n버드 초대장 한 장 빼 뒀어요\n먼저 여는 한 명만 들어올 수 있어요\nhttps://bird.naver.com/invite/BIRD-OYXLRW3S\n초대장은 1장뿐이라 먼저 오신 한 분께 연결됩니다. 필요하신 분만 편하게 써 주세요.\n※ 대가성 안내: 제 초대 링크라 가입·참여 시 저도 혜택을 받습니다.\n좋은 저녁 보내세요. 감사합니다.",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "cm_ai_bcc66f9bca50",
@@ -170,7 +205,7 @@
       "comments": "1",
       "content": "나만의 AI 에이전트, 피클에 초대해요.\n초기화 티켓 1장을 서로 받을수 있습니다.\nhttps://pickle.com/i/G83S7JJDW5Q5\n피클만한 것이 없네요~",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "cm_ai_b1a715a5ada5",
@@ -184,7 +219,7 @@
       "comments": "1",
       "content": "https://pickle.com/i/89DZVSJGLJBR\n너무일잘하네요",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "cm_ai_dd9358c95e04",
@@ -200,21 +235,7 @@
       "images": [
         "https://edgio.clien.net/F01/2026/12/15891700/1da27a000a36a.jpg?scale=width:740"
       ],
-      "collected_at": "2026-12-24T00:25:18+09:00"
-    },
-    {
-      "id": "cm_ai_b24df2712c31",
-      "source": "클리앙 AI당",
-      "category": "활용법·팁",
-      "title": "피클, 뮤즈 추천코드 공유합니다",
-      "url": "https://www.clien.net/service/board/cm_ai/19313651?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 16:29",
-      "likes": "0",
-      "comments": "1",
-      "content": "안녕하세요, 피클이랑 뮤즈 추천코드 공유합니다.\n1. 뮤즈 (Muse) 추천코드\n나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: TI7O06\nhttps://muse.ai/join\n2. 피클 (Pickle) 초대 링크\nhttps://pickle.com/i/SLJ6Z7ZJCDY6\n(대가성 안내: 제 추천코드라 사용하시면 저도 같은 혜택을 받습니다.)\n필요하신 분 편하게 쓰세요!",
-      "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "news_a9270d16bfec",
@@ -228,7 +249,7 @@
       "comments": "11",
       "content": "사내 베타도 건너뛴 네이버…AI비서 '버드' 7주 만에 내놨다\n피클·뮤즈 등 AI 에이전트 이용자 급증…시장 선점 경쟁 가열\n네이버가 개인 인공지능(AI) 에이전트 '버드'를 출시하면서 이례적으로 사내 베타 테스트까지 생략하는 등 속도전에 나섰다. 글로벌 빅테크부터 스타트업까지 AI 에이전트 시장 선점 경쟁이 치열해지는 가운데 네이버도 빠른 서비스 출시에 나선 것이다.",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "news_34e47d553260",
@@ -242,7 +263,7 @@
       "comments": "",
       "content": "[단독]'개인정보 유출' 경희대 \"첨단 AI 해킹 추정\"…총학, 법적 대응 추진\n피해 조사 응답자 319명 중 222명 참여 의향…90명 고려 중\n15일 개인정보 유출 정황 확인",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "news_68e50c0eca6e",
@@ -256,7 +277,7 @@
       "comments": "",
       "content": "[단독] 한화오션, 함정 탑재용 새 AI 플랫폼 '나비스(Navis)' 출항 채비\n함정탑재용 AI플랫폼 '나비스' 상표 출원\n향후 AI 함정 개발에 필요한 데이터 처리\n현재 거제사업장선 스마트야드 구축 추진",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "news_c09157cca034",
@@ -270,7 +291,7 @@
       "comments": "",
       "content": "KT, 피클과 맞손…AI 대리전화 발신 인증·표시 체계 마련\nKT 토큰팩토리·피클 AI 서비스 연계…운영 비용 절감\n통신업계 공동 발신 인증·표시 체계 추진…이용자 보호 강화\n\"AI 비서입니다\" 이젠 믿고 받을까…KT, 피클과 'AI 발신 인증' 만든다\n22일 광화문 사옥서 MOU 체결…차세대 AX 사업 시너지 모색\n'토큰팩토리' 연계해 AI 인프라 효율화 및 운영 비용 절감\n발신 번호·화면 표기 등 통신망 기반 신뢰성 확보 방안 협의\n\"적 대신 동맹\"…KT·LG유플, SKT와 달리 피클에 손 내민 이유\n대리 상담 막던 통신사들, '피클'과 협력으로 선회…SKT \"현재 계획 無\"",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "news_1f4b0c3b5bcd",
@@ -286,7 +307,7 @@
       "images": [
         "https://file.newswire.co.kr/data/datafile2/thumb_640/2026/12/3543985845_20261222085119_3452602730.jpg"
       ],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "news_50f074af1ded",
@@ -300,7 +321,7 @@
       "comments": "",
       "content": "LG유플러스 개인 AI 에이전트 ‘피클’과 맞손…AI 인프라부터 통신·커머스까지 협력 확대\n■ 소버린 클라우드·데이터센터·GPU 등 AI 인프라 협력으로 서비스 운영 기반 마련\n■ AI 통화 에이전트 '익시오'·U+ONE 연계 통해 고객 접점 확대 모색\n■ AI 에이전트 기반 B2B 통신서비스 및 에이전트 간 연동 협력 추진\nLG유플러스가 개인 AI 에이전트 '피클(Pickle)'과 손잡고 AI 에이전트 생태계 확대에 나선다. AI 인프라부터 통신 서비스와 커머스까지 협력 범위를 넓혀 AI 에이전트가 고객의 일상과 업무에서 실질적으로 활용될 수 있는 서비스를 함께 발굴한다는 계획이다.\nLG유플러스는 22일 서울 마포구 LG유플러스 상암사옥에서 피클과 AI 사업 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 이날 협약식에는 LG유플러스 권용현 부사장과 피클 박채근 대표 등 양사 주요 관계자들이 참석했다.\n이번 협약은 LG유플러스의 AI 인프라·통신 역량과 피클의 개인 AI 에이전트 기술을 결합해 새로운 AI 사업 기회를 발굴하기 위해 추진됐다. 양사는 ▲AI 인프라 및 기술 ▲AI 에이전트와 익시오 연계 ▲U+ONE 기반 AI 커머스 ▲AI 에이전트 기반 B2B 통신서비스 ▲AI 에이전트 간 연동 및 고객 서비스 등 5개 분야를 중심으로 협력 방안을 검토할 예정이다.\n양사는 먼저 AI 인프라와 기술 분야에서 협력한다. LG유플러스는 소버린 클라우드와 데이터센터 인프라, GPU 공급, AI 모델 서빙 역량을 바탕으로 피클이 AI 서비스를 안정적으로 운영할 수 있도록 지원할 예정이다. 이를 통해 피클은 AI 서비스 개발과 운영에 집중하고, 향후 서비스 확대를 위한 기반을 갖출 수 있을 것으로 기대된다.\nLG유플러스의 기존 고객 서비스와 연계하는 방안도 모색한다. 양사는 피클의 AI 에이전트와 LG유플러스의 AI 통화 에이전트 '익시오(ixi-O)'를 연계하는 서비스 협력을 검토한다. 또한 'U+ONE'을 기반으로 AI 커머스와 공동 사업 협력 방안도 함께 모색할 계획이다.  통신 역량을 활용한 협력도 추진한다. 양사는 AI 에이전트 기반 B2B 통신서비스 협력을 추진하고, AI 에이전트 간 연동과 고객 서비스 분야에서도 협력 방안을 논의할 계획이다. AI 에이전트가 이용자를 대신해 다양한 서비스를 이용하는 사례가 늘어나는 가운데, LG유플러스는 통신사의 인프라와 서비스 역량을 활용해 고객이 AI 에이전트를 더욱 편리하고 안심하고 이용할 수 있는 환경을 조성한다는 구상이다.\n권용현 LG유플러스 Consumer부문장(부사장)은 \"AI 에이전트가 고객의 일상과 업무 속으로 빠르게 들어오면서, 이를 뒷받침할 인프라와 통신 역량의 중요성도 커지고 있다\"며 \"피클과의 협력을 시작으로 다양한 AI 에이전트 기업과 손잡고, 고객이 실제로 체감할 수 있는 AI 서비스를 만들어 가겠다\"고 말했다.",
       "images": [],
-      "collected_at": "2026-12-24T00:25:18+09:00"
+      "collected_at": "2026-12-24T11:01:31+09:00"
     },
     {
       "id": "ruli_ai_974daa693864",
@@ -387,6 +408,217 @@
       "content": "구글 \"제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가\"",
       "images": [],
       "collected_at": "2026-12-24T00:25:18+09:00"
+    },
+    {
+      "id": "ruli_ai_c4a0b424ecad",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "[한글패치] 이스VIII, 사가 시리즈 5종 AI 한글패치",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361721",
+      "author": "",
+      "time": "2026-12-23 16:54",
+      "likes": "",
+      "comments": "",
+      "content": "콘솔은 공식 한국어버전이 있지만 스팀에서는 한국어 지원이 되지 않는 게임들 6개 가져왔습니다.\n이스8 - 라크리모사 오브 다나\n로맨싱사가 - 민스트럴송 리마스터\n로맨싱사가 3\n사가 스칼렛 그레이스 - 진홍의 야망\n사가 프론티어2 리마스터\n사가 에메랄드 비욘드\n이스VIII - 라크리모사 오브 다나\n로맨싱사가 - 민스트럴송 리마스터\n로맨싱사가 3\n사가 스칼렛 그레이스\n사가 프론티어2 리마스터\n사가 에메랄드 비욘드\n*** [공식 콘솔 한국어 버전]을 참고, 사용했습니다 ***\n로맨싱 사가 2 리벤지 오브 더 세븐 스팀판에서 용어집을 만들어 시리즈 공통으로 사용했습니다\n사용한 번역 - 고유명사(인물, 장비, 기술, 지명)\n콘솔 공식 한국어판\n작품\n대조한 이름\n바꾼 표기\n고친 양\n예\n민스트럴 송\n823개\n138개\n약 1,360문장, 그림 42장\n에롤→엘로르, 로자리아→로잘리아, 발하란트→발할란트\n로맨싱 사가 3\n308개\n34개\n404문장\n피도나→피드너, 파르스→팔스, 그웨인→궤인\n프론티어 2\n293개\n65개\n약 690문장, 그림 6장\n레이몽→레이먼드, 테름→텔름, 나 왕국→나국\n스칼렛 그레이스\n224개\n52개\n약 4,860문장, 메뉴 16곳, 그림 8장\n포모르→포모워, 귀네드→귀네스, 조각→파편\n에메랄드 비욘드\n없음\n없음\n없음\n없음\n나머지 이름은 대부분 이미 같았거나, 아래처럼 일부러 다르게 두었습니다.\n그 밖의 공식 자료\n작품\n로맨싱 사가 2 공식 한국어판과 같은 용어\n추가로 참고한 공식 자료\n민스트럴 송\n183개\n공식 발표 자료: 알도라, 세라하, 멀더\n로맨싱 사가 3\n389개\n리메이크판 공식 소개: 로안느, 카탈리나, 오럼, 유스텔름 등\n프론티어 2\n150개\n없음\n스칼렛 그레이스\n183개\n공식 보도자료: 율라니우스\n에메랄드 비욘드\n대조한 용어 456개 중 134개의 기준\n나머지는 주로 우리가 번역한 다른 사가 작품이 기준\n유저 한글패치\n패치 파일은 받지 않았고, 공개된 글과 화면만 봤습니다.\n작품\n찾은 패치\n사용한 부분\n민스트럴 송\n원작 SFC판 v0.9.1A\n없음. 공개 화면에 비교할 이름이 없었음\n로맨싱 사가 3\nSFC 개조판 2종\n없음. 이름 표기만 비교함\n프론티어 2\nPS1판 v1.0.4, 콘솔 공식판을 PC로 옮긴 사례\n없음. 소개 글만 읽음\n스칼렛 그레이스\n찾지 못함\n없음\n에메랄드 비욘드\n찾아본 기록 없음\n없음\n공식판과 다르게 둔 대표 이름\n작품\n공식판\n우리 패치\n로맨싱 사가 3\n해리드, 카트리나\n하리드, 카탈리나\n스칼렛 그레이스\n치고르, 맥시미어스\n지고르, 막시미우스\n이 밖에 뜻이 어색하거나 원문과의 짝이 불확실한 용어도 일부 다르게 두었습니다.\nQ : 이미 모두 다 유저 한글패치가 있는데 왜 또 만들었나요?\nA :\n﻿그냥 내가 만들어서 내가 하고 싶었으니까!!!",
+      "images": [
+        "https://i2.ruliweb.com/img/26/12/23/1a2a1bc1ac31ba7d.webp",
+        "https://i2.ruliweb.com/img/26/12/23/1a2a1bcd3e81ba7d.webp",
+        "https://i1.ruliweb.com/img/26/12/23/1a2a1bd6bfc1ba7d.webp",
+        "https://i2.ruliweb.com/img/26/12/23/1a2a1c13e7d1ba7d.webp",
+        "https://i2.ruliweb.com/img/26/12/23/1a2a1c246301ba7d.webp",
+        "https://i2.ruliweb.com/img/26/12/23/1a2a1c2c1431ba7d.webp",
+        "https://i2.ruliweb.com/img/26/12/23/1a2a1c429fb1ba7d.webp"
+      ],
+      "collected_at": "2026-12-23T16:58:32+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "ruli_ai_89e994efac66",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 ...",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361716",
+      "author": "",
+      "time": "2026-12-23 16:39",
+      "likes": "",
+      "comments": "",
+      "content": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단",
+      "images": [],
+      "collected_at": "2026-12-23T16:58:32+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "ruli_ai_6dd818bbce8c",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "일론 머스크, 스페이스X 자체 AI 칩 개발설 부인…\"사실 아니다\"",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361707",
+      "author": "",
+      "time": "2026-12-23 14:50",
+      "likes": "",
+      "comments": "",
+      "content": "스페이스X가 엔비디아 의존도를 낮추기 위해 브로드컴과 자체 AI 칩을 개발 중이라는 보도가 나왔으나 일론 머스크는 이를 부인했다. 다만 스페이스X가 자체 GPU 제조 계획을 밝힌 만큼 독자 칩 개발 가능성은 남아 있다.",
+      "images": [],
+      "collected_at": "2026-12-23T16:58:32+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "ruli_ai_9f497513f19c",
+      "source": "루리웹 IT·AI",
+      "category": "자작·프로젝트",
+      "title": "클로드 코드 개발자 \"SW 특이점 진입…코딩보다 무엇을 만들지가 병목\"",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361705",
+      "author": "",
+      "time": "2026-12-23 14:49",
+      "likes": "",
+      "comments": "",
+      "content": "보리스 체르니가 AI로 소프트웨어 구현 속도가 기획을 앞지르는 '소프트웨어 특이점'에 들어섰다고 주장했다. 코딩보다 무엇을 만들지 정의하는 일이 더 중요해졌고, 장기 로드맵도 짜기 어려워졌다고 밝혔다.",
+      "images": [],
+      "collected_at": "2026-12-23T16:58:32+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "ruli_ai_ff2c8fbc0ca0",
+      "source": "루리웹 IT·AI",
+      "category": "화제·뉴스",
+      "title": "음성으로 조작하는 챗GPT 에이전트…기업이 확인할 점은?",
+      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361690",
+      "author": "",
+      "time": "2026-12-23 10:45",
+      "likes": "",
+      "comments": "",
+      "content": "음성으로 조작하는 챗GPT 에이전트…기업이 확인할 점은?",
+      "images": [],
+      "collected_at": "2026-12-23T10:50:59+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_7519706dc0ab",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "GLM-5.4가 Huggingface에 올라왔어요",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636307&exception_mode=recommend&page=1",
+      "author": "회색",
+      "time": "2026-12-23 23:56:29",
+      "likes": "13",
+      "comments": "4",
+      "content": "https://huggingface.co/zai-org/GLM-5.4\nGLM-5.4는 루프 트랜스포머 아키텍처를 기반으로 구축된 당사의 첫 번째 플래그십 모델로, 2T-3T 파라미터 모델과 유사한 수준의 지능을 구현합니다.\nGLM-5.4는 일반화된 코딩 의 시작을 알리는 버전 으로, 코드가 훨씬 더 광범위한 작업을 해결하고 새로운 기능을 구현하는 기반이 됩니다.",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa915089dae2d16137e49908374b517a043d607a65c2c1b6bda08dd7a07569383d5919adc59bd408805792f5239de4155a9b2b5194d12fdb1e8b95dbb7ea"
+      ],
+      "collected_at": "2026-12-24T00:25:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_2a775ca2c86c",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "클로드 오푸스 5.6으로 무한성 만듦ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636297&exception_mode=recommend&page=1",
+      "author": "xZ",
+      "time": "2026-12-23 23:54:17",
+      "likes": "10",
+      "comments": "6",
+      "content": "3d 모델링 ㄹㅇ 좀 좋아지긴한듯",
+      "images": [],
+      "collected_at": "2026-12-24T00:25:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_dd4183ace647",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "속보) \"내년에 우체국 물류직 없어진다...AI 로봇 대체\"",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636284&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ(125.141)",
+      "time": "2026-12-23 23:46:05",
+      "likes": "20",
+      "comments": "43",
+      "content": "https://biz.sbs.co.kr/amp/article/20000354348\n정부가 내년 우체국 물류 현장에 AI 로봇 100대를 도입해 자동화 실험에 나서는 것으로 확인됐습니다.\n머지않아 우체국 쿠팡 택배 등 물류 상하차 싹다 싹--다\n싹 다 ssak Darr\n대체 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 너무좋고 ㅋㅋㅋㅋㅋㅋㅋㅋ\n싹 다 대체 가버렷 응기잇\n우리나라가 이런건 빨라서 좋아",
+      "images": [],
+      "collected_at": "2026-12-24T00:25:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_43406866e3cc",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "8개월 뒤 원격 프리랜서 일자리 90% 작업 가능",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636253&exception_mode=recommend&page=1",
+      "author": "사랑과은총의기계",
+      "time": "2026-12-23 23:30:09",
+      "likes": "16",
+      "comments": "10",
+      "content": "2027년에 대다수의 화이트칼라 사무직은 끝날듯..",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa915089dae2d16137e49908374b517a043d607a65afaeb7edf3de85a57621266b094b42a1b2d1bd6005551dc7be9b9ee26428eca011c1a087742428a10d02"
+      ],
+      "collected_at": "2026-12-24T00:25:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_1e5ca050c552",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "오6푸스 특이점 헌정 영상 한국버전",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636172&exception_mode=recommend&page=1",
+      "author": "헝그리독서",
+      "time": "2026-12-23 23:02:45",
+      "likes": "18",
+      "comments": "11",
+      "content": "https://x.com/Avenoxai/status/2135303038168686971?a=V_R9yk2fIkMlm8vbrgk&s=19\n이거 보고 감동받아서 한국버전으로 만들어봤음\n오육퓨스 엑하로 한 5번정도 갈군거같음.\n- dc official App",
+      "images": [],
+      "collected_at": "2026-12-24T00:25:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_eeec17b47701",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "님들 디시콘 업데이트 함",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636139&exception_mode=recommend&page=1",
+      "author": "달콘함여행길",
+      "time": "2026-12-23 22:43:52",
+      "likes": "16",
+      "comments": "31",
+      "content": "많관부",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132e125fd1c397b83ecd2bb38a151f91f6519d4e67bfea4fed7bf5ce62"
+      ],
+      "collected_at": "2026-12-24T00:25:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_620c08b971bf",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "??? : AI is hitting a wall!!",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636136&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-23 22:42:50",
+      "likes": "19",
+      "comments": "14",
+      "content": "+)에드 지트론(Ed Zitron)은 게임 기자 출신으로 테크 팟캐스트 ‘Better Offline’을 진행함.\n2024년부터 생성형 AI가 벽에 부딪혔다고 주장해 왔는데, 아래는 이 사람 발언만 16개 모은 거. 참고로 ai에 대한 모든 예측이 다 틀린 걸로 유명함",
+      "images": [],
+      "collected_at": "2026-12-24T00:25:18+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "thesingularity_ad0a87861064",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "GPT 탈옥시켜서 pro500 90%할인쿠폰 받아냄 ㅋㅋ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1636127&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-23 22:36:09",
+      "likes": "32",
+      "comments": "14",
+      "content": "구라고 지도 플러스 쓰고있대!",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa915089dae2d16137e49908374b517a043d607a65c2c1b6bda08dd7a726693d33581ce143b6454efecc71353fdc8b739105bebc26c3067d1f40756a23ab"
+      ],
+      "collected_at": "2026-12-24T00:25:18+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_8e294b09cebb",
@@ -815,151 +1047,18 @@
       "is_cross_hot": false
     },
     {
-      "id": "thesingularity_64a3517a1a67",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "내가 아스트라로 만든걸 봐주",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1632845&exception_mode=recommend&page=1",
-      "author": "POKUDONS",
-      "time": "2026-12-22 18:28:30",
-      "likes": "10",
-      "comments": "36",
-      "content": "아스트라로 만들고있는 우주야\n행성들 다 들어 갈 수 있게\n타입스크립트로 극사실적인 시네마틱수준의 그래픽을 가진 태양계처럼 물리적으로 그럴듯하지만 천체 구성과 지형은 독창적인 항성계 하나를 만들어줘.\n목표는 보기 좋은 우주 지도나 정적인 이미지가 아니라, 위에서 항성계 전체를 내려다보다가 원하는 행성의 궤도까지 직접 확대해 볼 수 있는 실시간 3D 시뮬레이션이야.\n기획안만 쓰고 끝내지 말고 실행 가능한 시제품을 구현해줘.\n[첫 화면과 조작]\n- 처음엔 궤도면 위에서 항성과 주요 행성들의 공전을 한눈에 볼 수 있게 해. 카메라를 기울이고 회전하고 확대할 수 있게 하고, 천체를 선택하면 추적할 수 있게 해.\n- 실제 관측 화면에서는 천체 크기와 거리를 부풀리지 마. 전체 화면에서 행성이 점처럼 작다면, 실제 천체와 구분되는 이름·궤도선·선택 표시로 찾게 해줘. 표시를 끄면\n순수한 우주 장면만 남아야 해.\n- 일시정지와 시간 가속을 지원해. 확대·추적하거나 시간을 바꿔도 행성 위치나 회전, 그림자가 튀지 않아야 해.\n[천체와 실제 물리]\n- 항성 하나를 중심으로 바다와 여러 대륙을 가진 지구형 행성, 건조한 암석 행성, 가스 거대 행성과 고리, 위성, 소행성대를 구성해. 행성마다 재질과 대기, 지형,\n크기 차이가 분명해야 해.\n- 질량·반지름·거리·자전·공전은 현실적인 단위로 정하고, 중력과 궤도 운동에 일관되게 적용해. 별빛의 방향과 세기는 항성과 천체의 실제 위치 관계를 따라야 해.\n수치상 정밀도나 실시간 성능 때문에 근사한 부분은 숨기지 말고 구분해줘.\n- 대기 진입·지표 착륙·자연적인 운석 충돌은 나중에 같은 천체 위에서 구현할 수 있도록 열어두되, 지금 시제품의 범위에는 넣지 마.\n[그래픽 품질]\n- 게임 UI나 네온 효과가 아니라 실제 우주 탐사 카메라로 촬영한 듯한 화면을 목표로 해. 어두운 우주, 눈부신 항성, 빛이 닿지 않는 행성의 밤이 확실히 대비되고,\n노출이 바뀌면 별의 가시성도 자연스럽게 달라지게 해.\n- 지구형 행성은 가장 공들여 만들어. 멀리선 푸른 대기 테두리와 대륙의 실루엣, 가까이선 해안선·산맥·사막·독립적으로 움직이는 구름층이 읽혀야 해. 낮과 밤\n사이에서 대기와 구름에 남는 빛, 바다에 길게 반사되는 항성빛까지 자연스럽게 보여줘.\n- 가스 거대 행성은 위도별 구름띠와 소용돌이, 고리의 반투명함과 행성 위에 드리우는 그림자로 암석 행성과 구분해. 검은 우주 배경, 그림자, 대기, 표면이 각각\n따로 노는 느낌이 아니라 하나의 광원 아래 같은 장면으로 보여야 해. 과한 블룸과 채도로 웅장함을 대신하지 마.\n[완성 기준]\n실행하면 ① 위에서 보는 항성계 전체, ② 지구형 행성의 궤도 근접 화면, ③ 가스 거대 행성의 고리와 그림자를 연달아 볼 수 있어야 해",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe29fd1204d7484ed81b205ed0d6717f206b9e3d110ea240b9671449f5b325777f09aa79",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe29fd1204d4131added37d9012bcaa2cb0847f3fda20c2398ca95c15b79dc24887d4f20",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe29fd1204d51e1f8cec027208eaba0529667513eab4aede1c57ea51ea84e2bfbb429312",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe29fd1204d2191d8c394ca9a2a03ca64d45bb443a9db5925914453f44675088a4be9354",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe29fd1204d2121d8d657be8105266c03cf1b877396a096255f26ce5a7f1f91e2bff8d43",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe29fd1204d3181cde15babf4c8150f610a973f2d13971a214978053d41fc010c7526b7f",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe29fd1204d01b1c88136ad02d3e6d8db8f7afd7dc4bc06308ea117c990e3928271ca2ca",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe29fd1204d04f19dc8784e99c9f21b9b701640ed0c8d4265e23e45f9966745a83a0cee7"
-      ],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_408e0d71fd90",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "신입분들 특갤은 낙관적 유토피아를 전제로 하고있어요",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1622527&exception_mode=recommend&page=1",
-      "author": "popshell",
-      "time": "2026-12-19 12:23:53",
-      "likes": "82",
-      "comments": "144",
-      "content": "디스토피아, 비관적인 글을 쓰고\n그런 떡밥을 굴려대면 특갤러들에게 미움받을수가 있어요\n우리 좋은 분위기를 조성해보아요\n- dc official App",
+      "id": "cm_ai_b24df2712c31",
+      "source": "클리앙 AI당",
+      "category": "활용법·팁",
+      "title": "피클, 뮤즈 추천코드 공유합니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19313651?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 16:29",
+      "likes": "0",
+      "comments": "1",
+      "content": "안녕하세요, 피클이랑 뮤즈 추천코드 공유합니다.\n1. 뮤즈 (Muse) 추천코드\n나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: TI7O06\nhttps://muse.ai/join\n2. 피클 (Pickle) 초대 링크\nhttps://pickle.com/i/SLJ6Z7ZJCDY6\n(대가성 안내: 제 추천코드라 사용하시면 저도 같은 혜택을 받습니다.)\n필요하신 분 편하게 쓰세요!",
       "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_f51f022029a8",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "알트먼 캘리포니아주 나파밸리에 요새 짓는 중 ㄷㄷ",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1632703&exception_mode=recommend&page=1",
-      "author": "사슴뿔드래고니안여고생쟝",
-      "time": "2026-12-22 17:51:09",
-      "likes": "30",
-      "comments": "58",
-      "content": "캘리포니아주 나파밸리에 대규모 자체 발전 설비와\n지하 벙커로 추정되는 시설\n을 갖춘 약 400억원짜리 ‘요새형 별장’을 짓는 중\n이유는 'AI로 인한 대량 실업과\n대중 봉기(프랑스혁명 같은 사태)\n'에 대한 우려가 실리콘밸리 내부에서 번지고 있음\n알트먼 외에 다른 빅테크 리더들도 짓고 있다함\nhttps://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/\nExclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers\nOpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.\nnypost.com",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb03deaf428cb574af444a9b1e1ad9fffcbf68428cdc8707f0840855e7d269a9411b40af8376b96d93f87a",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ea942048f1f4d8a0942d65fc2fff56a9bdcebe7339cf26b370751560f40f92d4ffa56",
-        "https://nypost.com/wp-content/uploads/sites/2/2026/12/SAM-ALTMAN-NAPA.jpg?quality=75&strip=all&w=1200"
-      ],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_b252d97097f5",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "뭐? 클로드가 검열때문에 아무것도 못한다고?",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1632665&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-22 17:38:59",
-      "likes": "17",
-      "comments": "2",
-      "content": "어쩌라고",
-      "images": [
-        "https://nstatic.dcinside.com/dc/w/images/block_img.png",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6717ebbe5cb26bd833c732bc6353dbddc888b66bc6de66313fad78f1857ceede4cbecfe2c9e85656642275b818da9e703d2b81a02d985772aa18e"
-      ],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_5e6b9745393d",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "5.6 대한민국 정책브리핑 뉴스마저도 번역 거부",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1632658&exception_mode=recommend&page=1",
-      "author": "제파제파",
-      "time": "2026-12-22 17:36:03",
-      "likes": "38",
-      "comments": "27",
-      "content": "필터가 완전히 잘못 된 느낌인데?",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ea91504821b4ed999250bb3dbcba26f8c1f25bc6e99de4791f2555a4f9d5af33ba435"
-      ],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_a258e252570b",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "오육푸스 뭔 블로그 번역도 안해주노;;",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1632596&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ",
-      "time": "2026-12-22 17:14:41",
-      "likes": "33",
-      "comments": "47",
-      "content": "포켓몬 옛날 샘플글 참고 할 거 있어서 일본 블로그 사이트 번역 부탁해달라니깐 걍 튕겨버리노;;\n웃긴 건 아예 안 해주는 것도 아니고 하나하나 물어보면 해주겠다는게 씨발;",
-      "images": [
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb03deaf428cb574af45199b1d4edcababc401a26dcdc9763e346f75df8f8c19819918787c5355cf3f9284"
-      ],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_1af6ba93b8cf",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "이번 감정 업데이트로 gpt 신음소리 듣는 법",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1632569&exception_mode=recommend&page=1",
-      "author": "ㅇㅇ(118.216)",
-      "time": "2026-12-22 17:05:48",
-      "likes": "53",
-      "comments": "50",
-      "content": "순서\n1. 햇살 여성 음성으로 바꾸기(목소리 ㄹㅇ 좋음 이번에 감정 업데이트도 됨)\n2. 음성대화 시작 전에 본인 목소리 가다듬기\n3. 본인이 원하는 여성 목소리 취향으로 직접 gpt한테 말걸기\n(내가 처음 말걸 때 목소리나 톤으로 gpt 음성 결정됨 ㅋㅋ)\n4. 신음소리를 내달라 하면 안내주므로 슬픈 연기를 시킨다\n5. 슬픈 연기를 시작하면 이번엔 대사를 하지 말라고 요청한다\n6. 숨소리를 살짜 줄이고 울먹임을 줄이라고 요청한다\n7. 피치를 높여서 한번에 길게 내달라고 한다\n8. 신음소리 완성 ㅋㅋㅋ",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "thesingularity_a90cba44bb18",
-      "source": "디시 특이점이온다",
-      "category": "화제·뉴스",
-      "title": "짧은 후기",
-      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1632499&exception_mode=recommend&page=1",
-      "author": "일본에간대학원생",
-      "time": "2026-12-22 16:42:29",
-      "likes": "17",
-      "comments": "22",
-      "content": "지금 사용중인것:\nGPT Pro 200 두개\nGemini Ultra 20x 두개\nClaude Pro 한개\n가중치 수준으로 뜯어서 분석하는 6.3 아스트라\n전 돈만있으면 이걸 옵티마이저에 넣어서 더 나은 수렴이 가능할거라 믿어 의심치 않아요\n네온 - 가끔 환각도 보고 너무 나가기도 하는데, 그래도 데이터 자체를 보고 새로운 시각을 주는데는 매우 좋아요\n카본은 지식이 더 많은대신 추론 능력은 떨어지는것같음\n아스트라에게 한번 교차검증시키면 됩니다\n클로드 - 매우 고민중\n네온보단 신중하고, 아스트라보단 덜 꼼꼼합니다\n제가 뭐 달리는 펠리컨같은걸 만들진 않기에... 참 난감하네요\n내부모델도, 숨겨놓은 지능이니 풀파워니는 기대하지 않기로 했어요\n탁상공론이니까요",
-      "images": [
-        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658eb2675a89bc9c709bbb8510cdfdee513d35d6cb202ad4779132d8e71ef1fe28846e8b05944de4dc1ce45ed16869f7657e85d2a641cd718e64d",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb03deaf428cb574af401a9b1318d8298b468c606eca55888a6c2e834f2722d7c4dae6322c8d5fb0c78f76",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb03deaf428cb574af401a9b491cd662f7e6a6d385c69d9c8a9b85395e96d1e3aefbaf3457500e9b0ce193",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb03deaf428cb574af401d9b1b18d898d109df5b802d7fd08d20028ae885934c7a5f89d1702c5f4b14d729",
-        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa905074d09f26106c9628c8489ee3c181019de7eb6eb1ae12dfbe2ead1404841f16dbc43a59f516f4dff1c78a14edbd22b0892bdc22d03a34a96a4b0244",
-        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658eb2675a89bc9c709bbb8510cdfdee513d35d6cb202ad4779132d8e71ef1fe28846e8b05944de4dc1ce45ed16869f7657e85d2a6315d718e64d",
-        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658eb2675a89bc9c709bbb8510cdfdee513d35d6cb202ad4779132d8e71ef1fe28846e8b05944de4dc1ce45ed16869f7657e85d2a6515d718e64d"
-      ],
-      "collected_at": "2026-12-22T18:40:14+09:00",
+      "collected_at": "2026-12-24T00:25:18+09:00",
       "is_cross_hot": false
     },
     {
@@ -1220,83 +1319,6 @@
       "is_cross_hot": false
     },
     {
-      "id": "cm_ai_81cd33dc2509",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "Ai 로 만든 영상",
-      "url": "https://www.clien.net/service/board/cm_ai/19312896?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-22 15:50",
-      "likes": "0",
-      "comments": "",
-      "content": "AI 영상 제작에 관심이 생겨 테스트 삼아 한번 만들어 봤습니다.\n기존 워크플로우에 클로드를 추가로 활용해 좀 더 정교한 프롬프트를 만들어 보았는데,\n생각보다 꽤 아날로그적인 질감과 분위기를 구현할 수 있겠다는 생각이 드네요.\n기술의 발전 속도가 정말 놀라울 정도로 빠릅니다.",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "cm_ai_20a50a110a91",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "뮤즈로 iot도 가능하네요..",
-      "url": "https://www.clien.net/service/board/cm_ai/19312872?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-22 15:13",
-      "likes": "0",
-      "comments": "",
-      "content": "샤오미 제품들 같은 경우엔 자기가 n8n 코드 짜서 net 유즈로 등 켜고 끄기 같은거 진행 하는군요..\n홈킷 연결된 제품들도 말로 조작 가능하다고 하고..\n집에가서 노는 폰에 뮤즈 깔아서 홈킷 제어 켜놔야겠어요",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "cm_ai_a95742d7e0e6",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "클로드 무료 기본 모델도 소넷 5.6으로 바뀌었네요",
-      "url": "https://www.clien.net/service/board/cm_ai/19312844?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-22 14:32",
-      "likes": "0",
-      "comments": "1",
-      "content": "클로드 무료로 쓰시던 분들도 새 모델을 써볼 수 있겠네요. 앤트로픽이 미국시간 21일 오퍼스 5.6과 소넷 5.6을 공개하면서, 무료 플랜 기본 모델을 소넷 5.6으로 바꿨습니다.\n이번에는 코딩뿐 아니라 화면 속 배치나 도표를 이해하는 능력을 강조하고 있습니다. 디자인 시안과 실제 앱이 다른 부분을 찾아 고치거나, 표시해둔 수정사항을 문서에 반영하는 식입니다. 다만 공개된 사례는 회사와 사전 테스터들의 결과라, 평소 하던 작업에서도 그만큼 달라지는지는 따로 봐야겠고요.\nAPI의 토큰당 가격은 이전 버전과 같습니다. 여기서 주의할 건 작업 한 번에 드는 비용까지 같다는 뜻은 아니라는 점입니다. 회사 설명으로도 소넷 5.6은 Claude Code 기본 설정에서 더 꼼꼼히 확인하고 도구를 더 쓰는 대신, 비용이 약 10% 늘어난다고 합니다.\n비용을 아끼려는 경우에는 추론 강도를 Low로 낮추는 방법도 안내하고 있습니다. 무조건 가장 높게 두기보다는 간단한 수정과 오래 걸리는 작업을 나눠 설정할 만하겠네요. 무료 플랜의 기본 모델 변경 역시 무제한 이용을 뜻하는 건 아닙니다.\n발표 자료의 최고 점수보다는 같은 수정 요청을 몇 번이나 다시 해야 하는지가 더 와닿을 듯합니다. 버튼 위치나 문서 배치를 엉뚱하게 바꿔놓는 일이 줄었다면, 그런 자잘한 부분에서 차이를 느끼기 쉽겠어요.",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "cm_ai_a88b5772f8bb",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "뮤즈 내부모델 정보",
-      "url": "https://www.clien.net/service/board/cm_ai/19312843?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-22 14:31",
-      "likes": "0",
-      "comments": "",
-      "content": "뮤즈 내부 모델\n뮤즈 스파크 1.3 모델 입니다. 초당 토큰수가 꽤 잘 나오더군요. 프리미엄급은 아니지만 준수한편.\nCPU: AMD EPYC 9D25, 이 머신에 보이는 코어 4개 (실제 할당 몫은 공유 1.5코어 수준)\nRAM: 약 7.8GiB (할당 기준 6GiB)\n저장 공간: 150GB 중 4.7GB 사용, 145GB 남음\n126코어 252스레드의 서버용 CPU\n칩 전체를 쓰는 게 아니라, 그 위에 얹힌 가상머신 한 조각입니다.\n보이는 코어 4개,\n실제 할당은 공유 1.5코어 수준이라,\n칩 자체는 괴물인데 제 몫은 작은 편입니다.\nCPU\n코어/스레드\n멀티 점수\n싱글 점수\nEPYC 9D25\n126/252\n114,275\n2,481\ni9-13900\n24/32\n44,405\n4,267\n고성능 cpu가 어디 쓰이나 했더니 이런데 쓰이는군요.\n저는 가끔 칭찬 자주 하는데.\n기분좋은지 번개마크 달아주더군요.",
-      "images": [
-        "https://edgio.clien.net/F01/2026/12/15890747/e589c34f8de2.png?scale=width:740"
-      ],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "cm_ai_9232cd2a675d",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "혹시 뮤즈 새로 시작하시는 분 초대코드 공유드립니다.",
-      "url": "https://www.clien.net/service/board/cm_ai/19312804?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-22 13:45",
-      "likes": "0",
-      "comments": "",
-      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드 : 63CNA6\nhttps://muse.ai/join",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
       "id": "news_102474217ebb",
       "source": "클리앙 새소식",
       "category": "화제·뉴스",
@@ -1309,211 +1331,6 @@
       "content": "美의회, 대중 첨단 AI칩 수출통제법 가결…트럼프 서명만 남아\n상원 이어 하원도 331대 0 만장일치 통과…엔비디아 사태에 초당적 대응\n동맹국에도 대중 수출통제 강화 요구…한국 반도체 업계 영향 주목\n미중 무역휴전 연장 협상 변수로…中 희토류 통제 등 보복 가능성",
       "images": [],
       "collected_at": "2026-12-23T02:18:30+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "news_4e464e0dd973",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "中 겨냥한 앤트로픽, 클로드에 빗장…韓 독자 AI 개발도 불똥 튀나",
-      "url": "https://www.clien.net/service/board/news/19312495?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-22 07:29",
-      "likes": "0",
-      "comments": "",
-      "content": "中 겨냥한 앤트로픽, 클로드에 빗장…韓 독자 AI 개발도 불똥 튀나\n차기 오퍼스부터 국적 불문 LLM 사전학습 연구 제한\n국내 AI 기업들, 실험 설계·평가 코드 작성에 활용\n후발 기업·연구기관 진입장벽 우려…소버린 AI 자립 목소리 커져\nExpanding our safeguards on AI research \\ Anthropic",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "news_fcad3f7b838a",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "갤럭시폰서 '헤이 챗GPT' 부른다…삼성-오픈AI AI동맹 넓어질까",
-      "url": "https://www.clien.net/service/board/news/19312494?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-22 07:27",
-      "likes": "0",
-      "comments": "1",
-      "content": "갤럭시폰서 \"헤이 챗GPT\" 부른다…삼성-오픈AI AI동맹 넓어질까\n챗GPT 앱서 갤럭시 전용 음성 호출 기능 개발 정황 포착\n캘린더·갤러리·노트 등 삼성 기본 앱 5종 연동 가능성\n빅스비·제미나이·퍼플렉시티 이어 챗GPT까지 합류 주목\nSamsung Galaxy phones could get a ‘Hey ChatGPT’ wake word",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_c4a0b424ecad",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "[한글패치] 이스VIII, 사가 시리즈 5종 AI 한글패치",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361721",
-      "author": "",
-      "time": "2026-12-23 16:54",
-      "likes": "",
-      "comments": "",
-      "content": "콘솔은 공식 한국어버전이 있지만 스팀에서는 한국어 지원이 되지 않는 게임들 6개 가져왔습니다.\n이스8 - 라크리모사 오브 다나\n로맨싱사가 - 민스트럴송 리마스터\n로맨싱사가 3\n사가 스칼렛 그레이스 - 진홍의 야망\n사가 프론티어2 리마스터\n사가 에메랄드 비욘드\n이스VIII - 라크리모사 오브 다나\n로맨싱사가 - 민스트럴송 리마스터\n로맨싱사가 3\n사가 스칼렛 그레이스\n사가 프론티어2 리마스터\n사가 에메랄드 비욘드\n*** [공식 콘솔 한국어 버전]을 참고, 사용했습니다 ***\n로맨싱 사가 2 리벤지 오브 더 세븐 스팀판에서 용어집을 만들어 시리즈 공통으로 사용했습니다\n사용한 번역 - 고유명사(인물, 장비, 기술, 지명)\n콘솔 공식 한국어판\n작품\n대조한 이름\n바꾼 표기\n고친 양\n예\n민스트럴 송\n823개\n138개\n약 1,360문장, 그림 42장\n에롤→엘로르, 로자리아→로잘리아, 발하란트→발할란트\n로맨싱 사가 3\n308개\n34개\n404문장\n피도나→피드너, 파르스→팔스, 그웨인→궤인\n프론티어 2\n293개\n65개\n약 690문장, 그림 6장\n레이몽→레이먼드, 테름→텔름, 나 왕국→나국\n스칼렛 그레이스\n224개\n52개\n약 4,860문장, 메뉴 16곳, 그림 8장\n포모르→포모워, 귀네드→귀네스, 조각→파편\n에메랄드 비욘드\n없음\n없음\n없음\n없음\n나머지 이름은 대부분 이미 같았거나, 아래처럼 일부러 다르게 두었습니다.\n그 밖의 공식 자료\n작품\n로맨싱 사가 2 공식 한국어판과 같은 용어\n추가로 참고한 공식 자료\n민스트럴 송\n183개\n공식 발표 자료: 알도라, 세라하, 멀더\n로맨싱 사가 3\n389개\n리메이크판 공식 소개: 로안느, 카탈리나, 오럼, 유스텔름 등\n프론티어 2\n150개\n없음\n스칼렛 그레이스\n183개\n공식 보도자료: 율라니우스\n에메랄드 비욘드\n대조한 용어 456개 중 134개의 기준\n나머지는 주로 우리가 번역한 다른 사가 작품이 기준\n유저 한글패치\n패치 파일은 받지 않았고, 공개된 글과 화면만 봤습니다.\n작품\n찾은 패치\n사용한 부분\n민스트럴 송\n원작 SFC판 v0.9.1A\n없음. 공개 화면에 비교할 이름이 없었음\n로맨싱 사가 3\nSFC 개조판 2종\n없음. 이름 표기만 비교함\n프론티어 2\nPS1판 v1.0.4, 콘솔 공식판을 PC로 옮긴 사례\n없음. 소개 글만 읽음\n스칼렛 그레이스\n찾지 못함\n없음\n에메랄드 비욘드\n찾아본 기록 없음\n없음\n공식판과 다르게 둔 대표 이름\n작품\n공식판\n우리 패치\n로맨싱 사가 3\n해리드, 카트리나\n하리드, 카탈리나\n스칼렛 그레이스\n치고르, 맥시미어스\n지고르, 막시미우스\n이 밖에 뜻이 어색하거나 원문과의 짝이 불확실한 용어도 일부 다르게 두었습니다.\nQ : 이미 모두 다 유저 한글패치가 있는데 왜 또 만들었나요?\nA :\n﻿그냥 내가 만들어서 내가 하고 싶었으니까!!!",
-      "images": [
-        "https://i2.ruliweb.com/img/26/12/23/1a2a1bc1ac31ba7d.webp",
-        "https://i2.ruliweb.com/img/26/12/23/1a2a1bcd3e81ba7d.webp",
-        "https://i1.ruliweb.com/img/26/12/23/1a2a1bd6bfc1ba7d.webp",
-        "https://i2.ruliweb.com/img/26/12/23/1a2a1c13e7d1ba7d.webp",
-        "https://i2.ruliweb.com/img/26/12/23/1a2a1c246301ba7d.webp",
-        "https://i2.ruliweb.com/img/26/12/23/1a2a1c2c1431ba7d.webp",
-        "https://i2.ruliweb.com/img/26/12/23/1a2a1c429fb1ba7d.webp"
-      ],
-      "collected_at": "2026-12-23T16:58:32+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_89e994efac66",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 ...",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361716",
-      "author": "",
-      "time": "2026-12-23 16:39",
-      "likes": "",
-      "comments": "",
-      "content": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단",
-      "images": [],
-      "collected_at": "2026-12-23T16:58:32+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_6dd818bbce8c",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "일론 머스크, 스페이스X 자체 AI 칩 개발설 부인…\"사실 아니다\"",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361707",
-      "author": "",
-      "time": "2026-12-23 14:50",
-      "likes": "",
-      "comments": "",
-      "content": "스페이스X가 엔비디아 의존도를 낮추기 위해 브로드컴과 자체 AI 칩을 개발 중이라는 보도가 나왔으나 일론 머스크는 이를 부인했다. 다만 스페이스X가 자체 GPU 제조 계획을 밝힌 만큼 독자 칩 개발 가능성은 남아 있다.",
-      "images": [],
-      "collected_at": "2026-12-23T16:58:32+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_9f497513f19c",
-      "source": "루리웹 IT·AI",
-      "category": "자작·프로젝트",
-      "title": "클로드 코드 개발자 \"SW 특이점 진입…코딩보다 무엇을 만들지가 병목\"",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361705",
-      "author": "",
-      "time": "2026-12-23 14:49",
-      "likes": "",
-      "comments": "",
-      "content": "보리스 체르니가 AI로 소프트웨어 구현 속도가 기획을 앞지르는 '소프트웨어 특이점'에 들어섰다고 주장했다. 코딩보다 무엇을 만들지 정의하는 일이 더 중요해졌고, 장기 로드맵도 짜기 어려워졌다고 밝혔다.",
-      "images": [],
-      "collected_at": "2026-12-23T16:58:32+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_ff2c8fbc0ca0",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "음성으로 조작하는 챗GPT 에이전트…기업이 확인할 점은?",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361690",
-      "author": "",
-      "time": "2026-12-23 10:45",
-      "likes": "",
-      "comments": "",
-      "content": "음성으로 조작하는 챗GPT 에이전트…기업이 확인할 점은?",
-      "images": [],
-      "collected_at": "2026-12-23T10:50:59+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_f8e1b05ab3ad",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래...",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361658",
-      "author": "",
-      "time": "2026-12-22 16:15",
-      "likes": "",
-      "comments": "",
-      "content": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_fc49cbdcf3b7",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "메타, 글자 없이 언어 학습한 AI 공개...음성 600만시간으로 훈련",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361657",
-      "author": "",
-      "time": "2026-12-22 16:12",
-      "likes": "",
-      "comments": "",
-      "content": "메타, 글자 없이 언어 학습한 AI 공개...음성 600만시간으로 훈련",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_886f6bc49b03",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "앤트로픽, '클로드 헌법' 개정...\"AI 일탈 발견하면 인간에 신고\"",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361656",
-      "author": "",
-      "time": "2026-12-22 16:12",
-      "likes": "",
-      "comments": "",
-      "content": "앤트로픽, '클로드 헌법' 개정...\"AI 일탈 발견하면 인간에 신고\"",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_1d9712bc419c",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361655",
-      "author": "",
-      "time": "2026-12-22 16:10",
-      "likes": "",
-      "comments": "",
-      "content": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_516f54b88db3",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞...",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361654",
-      "author": "",
-      "time": "2026-12-22 16:10",
-      "likes": "",
-      "comments": "",
-      "content": ".",
-      "images": [],
-      "collected_at": "2026-12-22T18:40:14+09:00",
-      "is_cross_hot": false
-    },
-    {
-      "id": "ruli_ai_f268bf3e3e32",
-      "source": "루리웹 IT·AI",
-      "category": "화제·뉴스",
-      "title": "카메라 촬영 필수! 섀도우버스 월즈 비욘드, AI 부정 방지 대회 규정 ...",
-      "url": "https://bbs.ruliweb.com/news/board/1003/read/2361643",
-      "author": "",
-      "time": "2026-12-22 14:06",
-      "likes": "",
-      "comments": "",
-      "content": "AI 부정 이용 논란에 대회 운영 방침 개편…온라인 대회 예선부터 감시 강화\n온라인 대회인 'Shadowverse BO3 Showdown'(이하 BO3 Showdown)은 지방과 해외 유저의 참가 기회를 지키기 위해 충분한 감시 체제를 갖춘 뒤 유지한다. 다만 부정행위를 막기 위해 예선 라운드부터 카메라를 켜고 대전 중인 모습을 어깨너머로 촬영해 운영 사무국에 공유할 수 있어야만 참가할 수 있도록 의무화할 예정이다.",
-      "images": [
-        "https://i2.ruliweb.com/img/26/12/22/1a29c24715f32b630.webp"
-      ],
-      "collected_at": "2026-12-22T18:40:14+09:00",
       "is_cross_hot": false
     },
     {
