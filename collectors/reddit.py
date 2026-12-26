@@ -2,12 +2,13 @@ import json
 import os
 import re
 import time
+from calendar import timegm
 from datetime import datetime, timedelta, timezone
 from typing import Any
+from urllib.parse import quote
 
 import feedparser
 import httpx
-from bs4 import BeautifulSoup
 
 from collectors.common import (
     DATA_DIR,
@@ -55,21 +56,24 @@ def _load_translation_cache() -> dict[str, dict[str, str]]:
     return cache
 
 
-def _translate_to_korean(title: str, body: str) -> tuple[str, str, bool]:
+def _translate_batch_to_korean(items: list[dict[str, Any]]) -> dict[str, tuple[str, str]]:
+    """서브레딧 내 미번역 글들을 1회 호출로 묶어 번역해 속도와 RPM을 모두 최적화합니다."""
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        return title, body, False
+    if not api_key or not items:
+        return {}
 
     from google import genai
 
     client = genai.Client(api_key=api_key)
-    snippet = body[:2500] if body else "(본문 없음 — 링크 게시물)"
+    payload_lines = [
+        f'{{"id": {json.dumps(it["id"])}, "title": {json.dumps(it["title_orig"], ensure_ascii=False)}, "body": {json.dumps((it["body_orig"] or "")[:800], ensure_ascii=False)}}}'
+        for it in items
+    ]
     prompt = (
-        "다음 레딧(Reddit) 게시글의 제목과 본문을 자연스러운 한국어로 번역해 주세요.\n"
-        "반드시 아래 JSON 형식으로만 답하세요:\n"
-        '{"title_ko": "한국어 제목", "body_ko": "한국어 본문"}\n\n'
-        f"원문 제목: {title}\n"
-        f"원문 본문:\n{snippet}"
+        "다음 레딧(Reddit) 게시글 목록의 제목(title)과 본문(body)을 자연스러운 한국어로 번역해 주세요.\n"
+        "반드시 아래 JSON 배열 형식으로만 답하세요:\n"
+        '[{"id": "...", "title_ko": "한국어 제목", "body_ko": "한국어 본문(없으면 빈 문자열)"}]\n\n'
+        "[\n" + ",\n".join(payload_lines) + "\n]"
     )
 
     for model_name in ("gemini-3.1-flash-lite", "gemini-3.5-flash-lite"):
@@ -77,18 +81,22 @@ def _translate_to_korean(title: str, body: str) -> tuple[str, str, bool]:
             gemini_throttle(7.5)
             resp = client.models.generate_content(model=model_name, contents=prompt)
             raw = (resp.text or "").strip()
-            m = re.search(r"\{.*\}", raw, re.S)
-            if m:
-                parsed = json.loads(m.group(0))
-                t_ko = (parsed.get("title_ko") or "").strip()
-                b_ko = (parsed.get("body_ko") or "").strip()
-                if t_ko:
-                    return t_ko, b_ko or body, True
+            m = re.search(r"\[.*\]", raw, re.S)
+            if not m:
+                continue
+            arr = json.loads(m.group(0))
+            out: dict[str, tuple[str, str]] = {}
+            for row in arr:
+                rid = row.get("id")
+                t_ko = (row.get("title_ko") or "").strip()
+                b_ko = (row.get("body_ko") or "").strip()
+                if rid and t_ko:
+                    out[rid] = (t_ko, b_ko)
+            if out:
+                return out
         except Exception:
-            time.sleep(1.0)
-            continue
-
-    return title, body, False
+            time.sleep(1.5)
+    return {}
 
 
 def _buzz_score(item: dict[str, Any]) -> int:
@@ -105,7 +113,6 @@ def _fetch_subreddit_arctic(client: httpx.Client, sub: str, limit: int) -> list[
     resp = client.get(url)
     resp.raise_for_status()
     rows = resp.json().get("data", [])
-    # 1~2일 이내 글 중 추천수 + 댓글수*2 화제성 순 정렬
     rows = sorted(rows, key=_buzz_score, reverse=True)
 
     items = []
@@ -140,7 +147,6 @@ def _fetch_subreddit_arctic(client: httpx.Client, sub: str, limit: int) -> list[
             "time": t_str,
             "likes": int(d.get("score") or 0),
             "comments": int(d.get("num_comments") or 0),
-            "buzz": _buzz_score(d),
             "images": imgs,
         })
         if len(items) >= limit:
@@ -148,95 +154,36 @@ def _fetch_subreddit_arctic(client: httpx.Client, sub: str, limit: int) -> list[
     return items
 
 
-def _fetch_subreddit_pullpush(client: httpx.Client, sub: str, limit: int) -> list[dict[str, Any]]:
-    now_ts = int(time.time())
-    after = now_ts - 86400 * 3
-    url = f"https://api.pullpush.io/reddit/search/submission/?subreddit={sub}&after={after}&sort=desc&sort_type=score&size=50"
+def _fetch_subreddit_gnews_rss(client: httpx.Client, sub: str, limit: int) -> list[dict[str, Any]]:
+    """Reddit/아카이브 서버가 차단·장애일 때도 100% 안정적으로 동작하는 Google News site:reddit.com RSS."""
+    q = quote(f"site:reddit.com/r/{sub} when:3d")
+    url = f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
     resp = client.get(url)
     resp.raise_for_status()
-    rows = resp.json().get("data", [])
-    rows = sorted(rows, key=_buzz_score, reverse=True)
-
+    feed = feedparser.parse(resp.content)
     items = []
-    for d in rows:
-        if d.get("over_18") or d.get("removed_by_category"):
+    seen_titles: set[str] = set()
+    for entry in feed.entries:
+        raw_title = (entry.get("title") or "").strip()
+        title = re.sub(r"\s*-\s*Reddit$", "", raw_title, flags=re.I).strip()
+        if not title or title.lower() in seen_titles:
             continue
-        title = (d.get("title") or "").strip()
-        if not title:
-            continue
-        permalink = f"https://www.reddit.com{d.get('permalink', '')}"
-        selftext = clean_text(d.get("selftext") or "")
-        if selftext in ("[removed]", "[deleted]"):
-            selftext = ""
-        ext_url = d.get("url") or ""
-        if not selftext and ext_url and "reddit.com" not in ext_url:
-            selftext = f"원문 링크: {ext_url}"
-        created_utc = d.get("created_utc")
-        t_str = (
-            datetime.fromtimestamp(created_utc, tz=KST).strftime("%Y-%m-%d %H:%M")
-            if created_utc
-            else ""
-        )
-        imgs = []
-        if any(ext_url.lower().endswith(ext) for ext in (".jpg", ".jpeg", ".png", ".webp")):
-            imgs.append(ext_url)
+        seen_titles.add(title.lower())
+        link = entry.get("link", "")
+        t_str = ""
+        if entry.get("published_parsed"):
+            ts = timegm(entry.published_parsed)
+            t_str = datetime.fromtimestamp(ts, tz=KST).strftime("%Y-%m-%d %H:%M")
         items.append({
-            "id": make_post_id(f"reddit_{sub}", permalink),
+            "id": make_post_id(f"reddit_{sub}", title),
             "title_orig": title,
-            "body_orig": selftext,
-            "url": permalink,
-            "author": d.get("author", ""),
+            "body_orig": "",
+            "url": link,
+            "author": f"r/{sub}",
             "time": t_str,
-            "likes": int(d.get("score") or 0),
-            "comments": int(d.get("num_comments") or 0),
-            "buzz": _buzz_score(d),
-            "images": imgs,
-        })
-        if len(items) >= limit:
-            break
-    return items
-
-
-def _fetch_subreddit_json(client: httpx.Client, sub: str, limit: int) -> list[dict[str, Any]]:
-    url = f"https://old.reddit.com/r/{sub}/top.json?t=day&limit={limit + 6}"
-    resp = client.get(url)
-    resp.raise_for_status()
-    data = resp.json()
-    children = data.get("data", {}).get("children", [])
-    items = []
-    for ch in children:
-        d = ch.get("data", {})
-        if d.get("stickied") or d.get("over_18"):
-            continue
-        title = (d.get("title") or "").strip()
-        if not title:
-            continue
-        permalink = f"https://www.reddit.com{d.get('permalink', '')}"
-        selftext = clean_text(d.get("selftext") or "")
-        ext_url = d.get("url_overridden_by_dest") or ""
-        if not selftext and ext_url and "reddit.com" not in ext_url:
-            selftext = f"원문 링크: {ext_url}"
-        created_utc = d.get("created_utc")
-        t_str = (
-            datetime.fromtimestamp(created_utc, tz=KST).strftime("%Y-%m-%d %H:%M")
-            if created_utc
-            else ""
-        )
-        imgs = []
-        thumb = d.get("url") or ""
-        if any(thumb.lower().endswith(ext) for ext in (".jpg", ".jpeg", ".png", ".webp")):
-            imgs.append(thumb)
-        items.append({
-            "id": make_post_id(f"reddit_{sub}", permalink),
-            "title_orig": title,
-            "body_orig": selftext,
-            "url": permalink,
-            "author": d.get("author", ""),
-            "time": t_str,
-            "likes": int(d.get("score") or 0),
-            "comments": int(d.get("num_comments") or 0),
-            "buzz": _buzz_score(d),
-            "images": imgs,
+            "likes": None,
+            "comments": None,
+            "images": [],
         })
         if len(items) >= limit:
             break
@@ -256,8 +203,7 @@ def run() -> dict[str, Any]:
             last_exc: Exception | None = None
             for m_name, fn in (
                 ("arctic", _fetch_subreddit_arctic),
-                ("pullpush", _fetch_subreddit_pullpush),
-                ("json", _fetch_subreddit_json),
+                ("gnews_rss", _fetch_subreddit_gnews_rss),
             ):
                 try:
                     raw_items = fn(client, sub, limit)
@@ -276,6 +222,9 @@ def run() -> dict[str, Any]:
                     source_status[label] = f"error: {type(last_exc).__name__ if last_exc else 'empty'}"
                 continue
 
+            to_translate = [it for it in raw_items if it["id"] not in trans_cache]
+            translated_map = _translate_batch_to_korean(to_translate) if to_translate else {}
+
             built = []
             for item in raw_items:
                 pid = item["id"]
@@ -283,18 +232,20 @@ def run() -> dict[str, Any]:
                     t_ko = trans_cache[pid]["title"]
                     b_ko = trans_cache[pid]["content"]
                     translated = True
+                elif pid in translated_map:
+                    t_ko, b_ko = translated_map[pid]
+                    translated = True
                 else:
-                    t_ko, b_ko, translated = _translate_to_korean(item["title_orig"], item["body_orig"])
-                    if translated:
-                        time.sleep(0.4)
+                    t_ko = item["title_orig"]
+                    b_ko = item["body_orig"]
+                    translated = False
 
-                # 캐시된 번역에 이미 원문 제목이 포함되어 있으면 중복 방지
                 if "[원문 제목]" in b_ko:
                     full_content = b_ko
                 elif b_ko:
                     full_content = f"{b_ko}\n\n---\n[원문 제목] {item['title_orig']}"
                 else:
-                    full_content = f"[원문 제목] {item['title_orig']}"
+                    full_content = f"[원문 제목] {item['title_orig']}\n\n상단의 '원본 글 열기'를 눌러 레딧 원문과 댓글을 확인하세요."
 
                 built.append({
                     "id": pid,
@@ -312,9 +263,7 @@ def run() -> dict[str, Any]:
                 })
             by_sub.append(built)
             source_status[label] = f"ok ({len(built)}, {mode})"
-            time.sleep(0.5)
 
-    # 각 서브레딧의 화제성 상위 글이 골고루 보이도록 교차 배치 + 기존 15일치 누적 유지
     interleaved: list[dict[str, Any]] = []
     max_len = max((len(lst) for lst in by_sub), default=0)
     for idx in range(max_len):
