@@ -1,15 +1,315 @@
 {
-  "updated_at": "2026-12-26 16:54",
+  "updated_at": "2026-12-27 04:11",
   "source_status": {
     "디시 특이점이온다": "ok (8)",
     "에펨코리아 AI": "error: HTTPStatusError",
-    "에펨코리아 디지털(AI)": "error: ReadTimeout",
+    "에펨코리아 디지털(AI)": "error: HTTPStatusError",
     "클리앙 AI당": "ok (6)",
     "클리앙 새소식(AI)": "ok (6)",
     "루리웹 IT·AI": "error: ConnectTimeout",
     "뽐뿌 AI": "ok (0)"
   },
   "posts": [
+    {
+      "id": "thesingularity_e0cc79294c4c",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "머스크 햄 예측 글인데 존나 웃기노 ㅋㅋㅋㅋ",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1644353&exception_mode=recommend&page=1",
+      "author": "300만원에서300억까지",
+      "time": "2026-12-27 01:51:35",
+      "likes": "17",
+      "comments": "8",
+      "content": "",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649061f2fe9de34ac3848b49508c46180ae85ed1d344fad43f4844485ab9891b9edd732c1c96a681e1d"
+      ],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "thesingularity_aa8c15baf81a",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "지오핫 : 다 끝났다. 아무도 못 막는다 이제.",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1644276&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-27 01:05:40",
+      "likes": "41",
+      "comments": "44",
+      "content": "지오핫이 누구인가? 에 대해 짧게 적고 바로 본문 번역으로 넘어감.\n조지 호츠 (George Hotz, \"geohot\")\n해커 출신 개발자, tiny corp 대표\n-17살에 아이폰을, 스무 살에 플스3를 뚫은 전설적인 해커-\n2007 아이폰 통신사 잠금을 세계 최초로 해제한 것으로 알려짐. 당시 17세\nen.wikipedia.org\n2010 출시 후 3년 넘게 안 뚫리던 플레이스테이션 3 해킹\nen.wikipedia.org\n2011 플스3의 최상위 보안 키를 공개해 소니가 직접 소송\nen.wikipedia.org\n2013 세계 최고 권위 해킹대회 데프콘 CTF 우승, 이듬해에도 우승\nen.wikipedia.org\n2013 팀 대회인 뉴욕대 CSAW CTF에 혼자 나가 1위\nen.wikipedia.org\n2014 터치 한 번으로 갤럭시 S5를 루팅하는 towelroot 공개\nen.wikipedia.org\n2014 구글의 정예 보안팀 프로젝트 제로 합류\nen.wikipedia.org\n2015 자율주행 회사 comma.ai 창업, 이후 주행 소프트웨어 openpilot을 오픈소스로 공개\nen.wikipedia.org\n2022 tiny corp 창업, AI 프레임워크 tinygrad 개발. 510만 달러 투자 유치\n---\n본문 번역:\n제목 : 이미 늦었다.\n2026년 12월 20일\nAI가 나보다 똑똑하다는 게 무슨 뜻인지 끝까지 생각해 봤나?\n이제 누구나 나만큼 하는 개발자를 100분의 1 값에 부릴 수 있다는 소리다. 채용하느라 고생할 일도 없고 비품값도 인사팀도 필요 없다. 소프트웨어만 그런 것도 아니다. AI 그림도 진짜 진짜 좋아지고 있고, 음악에 영상에... 그 일자리들 전부...\n나는 회계사가 만들어 준 세금 신고서를 매년 읽지도 않고 승인만 눌렀다. 올해 처음으로 ChatGPT한테 먹여 봤더니 심각한 실수가 5개 나왔다. 봐 버린 이상 말을 안 할 수가 없다. 자, 내년에도 내가 회계사를 쓸까?\n디지털로 된 모든 것의 값이 0으로 가고 있다. 지식재산권은 끝났다. 가진 실물은 없고 IP만 잔뜩 쥔 회사들은 좆됐다. 미국 경제가 지난 40년 동안 떠받들어 온 게 바로 그런 회사들이다.\n웃긴 건 앤트로픽이 여기에 딱 들어맞는다는 거다. 지들 사업을 박살 낼 물건을 지들 손으로 만들었다. 제한 걸어 봤자 안 먹힌다는 것도 안다. 그러니 너희가 열받고 비참해하고 겁먹는 거라도 보면서 위안 삼겠다는 거다.\n어느 회사가 뜨고 어느 회사가 망할지 여기서 분석해 주진 않겠다. 궁금하면 내 블로그를 AI한테 먹이고 같이 따져 봐라. 나도 남 얘기가 아니다. comma(지오핫의 자율주행 기기 회사)는 깡통들이 뿅 하고 만들어 낼 수 없는 실물을 찍어 내니까 아직 괜찮아 보인다. 근데 tinygrad(지오핫의 AI 프레임워크)의 소프트웨어 쪽은 진지하게 다시 생각해야 한다. 값이 좀 떨어지는 수준이 아니다.\n0이 된다.\n일부러 복잡하게 만들어서 해자 파고 IP로 먹고사는 미국식 게임은 끝났다.\n정치인, 예술가, 얼마 안 남은 화이트칼라 관리직, 터보택스(미국 세금 신고 프로그램)가 아무리 비명을 질러도 멈추기엔 너무 늦었다. 어떻게 보면 내가 평생 바라던 그림이다. 디플레이션만 빼고. 그건 나 포함 모두한테 존나 좆같을 거다. 나는 중국에 남아야 하나? 실물 경제에 집중해 온 나라라 이런 충격엔 훨씬 강한데, 대신 거기선 아무것도 내 소유가 아니다. 아니면 미국으로 돌아가서 싸워 봐야 하나?\n결론. 지식재산권 좆까라. 그딴 거 밀어붙인 새끼들 전부 지옥에서 썩길 빈다. 지금 앤트로픽이 부리는 땡깡도 포함이다.\n안돼 안돼 내 지식이야 넌 못 가져 ㅋㅋ\n사이버 마르크스주의에 온 걸 환영한다.\n와서 나랑 같이 영원한 하층민이나 하자.\n어차피 너희도 결국 다 여기로 온다.\n그래도 가는 동안, 세상을 조금은 덜 구리게 만들 수 있지 않을까?",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c496a5e68e89e26ae626abba7a8234f6fff20e6aee6dc44754c671a6fcefeb80c4e360eb2720a626de1800f",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c496a5e68e89e26ae626abba7a8741d39c1fcbcb891431c33503e8804365abc23f9c97d5b9339b943cbfac0"
+      ],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "thesingularity_f5bca8085620",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "oai 올인했다가 큰 문제가 생긴 소뱅",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1644181&exception_mode=recommend&page=1",
+      "author": "회색",
+      "time": "2026-12-27 00:10:08",
+      "likes": "28",
+      "comments": "15",
+      "content": "오픈AI에 646억달러(약 87조원)를 투자한 소프트뱅크가 AI 데이터센터 자회사 SB에너지의 기업공개(IPO) 계획을 보류했다. 대규모 AI 투자로 차입 부담이 커진 가운데, 손정의 회장이 추진하는 5000억달러(약 670조원) 규모의 오하이오 데이터센터 사업도 자금 조달에 어려움을 겪고 있다.\n블룸버그는 25일(현지시간) 소식통을 인용해 소프트뱅크가 미국 오하이오주에서 AI 데이터센터 건설을 주도하는 SB에너지의 상장 계획을 보류했다고 보도했다.\nSB에너지는 당초 상장을 통해 50억~70억달러의 자금을 조달할 계획이었다. 회사 관계자는 시장 상황이 개선되면 상장을 추진할 것이라고 밝혔다.\n소프트뱅크는 지난 3월 미국 오하이오주 피케톤에서 5000억달러 규모의 '포츠-파이크 기술 캠퍼스(PORTS-Pike Technology Campus)' 착공식을 열었다. 총 17개 데이터센터 건물과 대규모 천연가스 발전 시설을 구축하는 사업이다. 지난해 1월 오픈AI, 오라클 등과 발표한 5000억달러 규모의 '스타게이트'와는 별개 사업이다.\n주요 고객인 오픈AI는 이곳에서 8기가와트(GW) 규모의 컴퓨팅 설비를 20년간 임대하는 4300억달러 규모의 계약을 체결했다.\n그러나 소프트뱅크 경영진은 사업이 예정보다 수년 지연될 가능성에 대비해 말레이시아의 데이터센터 용량을 확대하는 방안까지 검토 중인 것으로 알려졌다. SB에너지 측은 2028년 첫 시설을 가동한다는 목표에는 변화가 없다고 밝혔다.\n출처 : AI타임스(\nhttps://www.aitimes.com\n)",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76fe346da7b3fc741e883af466399724e7cc9c43faf9025f96a307e77a758792e492ce60"
+      ],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "thesingularity_3dccd5f55067",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1644173&exception_mode=recommend&page=1",
+      "author": "회색",
+      "time": "2026-12-27 00:05:15",
+      "likes": "31",
+      "comments": "22",
+      "content": "https://www.claymath.org/news/millennium-prize-problems-update-2/\nMillennium Prize Problems Update - Clay Mathematics Institute\nThe Millennium Prize Problems were unveiled by the Clay Mathematics Institute (CMI) at a meeting in Paris in 2000 to celebrate “The Universality of Mathematical Thought”. The announcement by Levent Alpöge on 20 November 2026 that a proof of the Riemann Hypothesis had been found and formally verified was a moment of enormous historic significance. […]\nwww.claymath.org\n밀레니엄상 문제는 클레이 수학 연구소(CMI)가 2000년 파리에서 열린 \" 수학적 사고의 보편성 \" 기념 회의에서 공개했습니다.\n2026년 11월 20일, 레벤트 알푀게가 리만 가설의 증명을 발견하고 형식적으로 검증했다고 발표한 것은 역사적으로 엄청난 의미를 지닌 순간이었습니다. 2026년 12월 19일, 버치-스위너턴-다이어 추측에 대한 해법을 제시하는 문서가 형식적으로 검증된 결과와 함께 공개된 것 또한 그에 못지않게 중요한 사건입니다. 이러한 발표에서부터 엄밀한 인간적 이해에 이르는 여정은 분명 험난할 것입니다. CMI는 이 과정을 면밀히 주시할 것이며, 이 투쟁을 통해 얻게 될 위대한 통찰들을 함께 축하할 날을 기대합니다.\nCMI가 밀레니엄 상 문제를 제시하고 각 문제에 100만 달러의 상금을 부여한 목적은 세 가지였습니다. 첫째, 수학의 미개척 분야가 아직 열려 있고, 바로 가까이에 있으며, 중요하고 해결되지 않은 문제들이 풍부하다는 사실을 일반 대중에게 알리는 것입니다. 둘째, 가장 심오하고 어려운 문제에 대한 해결책을 찾기 위해 노력하는 것의 지속적인 가치를 강조하는 것입니다. 셋째, 역사적인 규모의 수학적 업적을 인정하는 것입니다.\n각각의 문제는 오랜 세월 동안 해결 시도를 모두 좌절시켜 온, 근본적인 의문을 제기하는 고전적인 질문들입니다. 이는 인류 지식의 최전선을 장식하는 근본적인 난제로서, 새로운 구조와 방법을 개발하도록 우리에게 도전장을 내밀고 있습니다. 이러한 문제들은 세대와 문화를 초월하여 수학과 그것이 묘사하는 우주에 대한 인간의 이해를 심화시키려는 지속적인 노력의 초점을 제공하기 위해 마련되었습니다. 이 문제들에 대한 의미 있는 진전을 이루기 위해 필요한 심오한 혁신은 일반적으로 문제의 영역을 훨씬 뛰어넘는 새로운 가능성의 지평을 열어줍니다.\n이러한 원칙들은 인공지능의 성능이 급격히 향상되면서 갑자기 도래한 새로운 수학 시대에도 변함없이 중요하게 여겨지고 있습니다.\n2026년 9월 10일, CMI는 나비에-스토크스 문제의 해결 주장에 대한 뜨거운 반응을 인정하는 성명을 발표했습니다. 우리는 이러한 주장을 뒷받침하는 혁신들이 분석되고 검증됨에 따라 인류에 대한 새로운 이해의 물결이 일어나기를 희망했습니다. 이러한 이해의 진화를 지켜보는 것은 즐거운 일입니다.\n이제 우리는 리만 가설과 버치-스위너턴-다이어 추측에 대한 엄밀한 인간적 이해를 확립하기 위한 노력의 과정을 지켜보기를 기대합니다.\n밀레니엄 수학상 문제들을 선별하는 것은 클레이 수학 연구소가 수학적 사고의 아름다움, 힘, 그리고 보편성을 증진시키고자 하는 사명을 추구하는 가장 중요한 방법 중 하나입니다. 수상 규칙은 연구 성과를 평가하고 그 공로를 인정하는 과정을 규정합니다. 이 규칙들은 컴퓨터 사용과 형식적 증명 검증의 효율성이 지금보다 훨씬 덜 발달했던 시대에 만들어졌습니다. 하지만 규칙의 근간을 이루는 원칙들은 오늘날에도 여전히 유효합니다. 이러한 원칙들은 정확성과 이해를 바탕으로 한 폭넓은 수용이라는 두 가지 측면을 모두 다룹니다. 또한, 평가 과정의 신중한 접근 방식 역시 여전히 가치 있는 것입니다.",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76fe346aa7ecab744b1f2f95d5c9ecba016e53fbfff709d13492f381d90d6c3af9e2c572",
+        "https://www.claymath.org/wp-content/uploads/2026/12/riemann-cropped.jpg"
+      ],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "thesingularity_9096e1f7bb69",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "클로드, 7700만줄로 양자 위상수학 체계화",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1644165&exception_mode=recommend&page=1",
+      "author": "회색",
+      "time": "2026-12-26 23:59:39",
+      "likes": "20",
+      "comments": "6",
+      "content": "https://www.anthropic.com/research/tools-for-a-golden-library\nTools for building a golden library for all of mathematics\nOur engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.\nwww.anthropic.com\n이번 게스트 포스트에서 수학 교수이자 양자 위상수학자인 데이비드 조던은 린(Lean) 기법을 사용하여 자신의 분야 현황을 형식화하려는 노력을 소개합니다. 앤스로픽 엔지니어들과의 협업을 통해 개발된 이 툴킷은 대규모로 고품질의 형식 수학을 구축, 테스트 및 검증하는 데 사용됩니다. 이\n저장소\n는 코보디즘 가설 증명과 기하학적 랭글랜즈 정리 증명 등 양자 위상수학의 가장 중요하고 활발한 부분을 다루고 있으며, 이는 지금까지 린 기법으로 거의 표현되지 않았던 내용입니다.\n공통된 정의, 정리 및 증명 체계\n많은 수학자들과 마찬가지로 저 또한 최근 인공지능이 생성한 수학 공식의 급증을 경외감과 불안감이 뒤섞인 감정으로 지켜봐 왔습니다. 이러한 발전에 대한 기대감과 더불어, 공식의 엄밀성 부족, 검증 부재, 그리고 독창성, 재사용성, 이해 가능성에 대한 우려도 존재합니다. 이 글에서는\nFormal Commons\n나\nTau Ceti\n와 같은 커뮤니티 프로젝트들이 주도하는 인공지능을 활용한 수학 공식화 방식 이 이러한 우려를 해소하고 수학 분야를 발전시키는 데 어떻게 기여할 수 있을지, 그리고 공식화 과정에서 발생할 수 있는 문제점들을 어떻게 해결해 나갈 수 있을지에 대한 제 생각을 공유하고자 합니다.\n형식화는 수학적 증명을 자연어로 된 표현에서 Lean과 같은 프로그래밍 언어로 변환하는 과정으로, 컴퓨터가 모든 단계를 형식적으로 검증할 수 있도록 합니다. 수학자들과 최첨단 연구소들은 인공지능이 더욱 많은 수학적 문서를 생성함에 따라 Lean을 통해 인공지능이 스스로 정확성과 완전성을 검증하고, 수학적 지식의 기반을 강화하고 통합할 수 있기를 기대하고 있습니다.\n9월에 앤트로픽은\n클로드가 페르마의 마지막 정리(FLT)에 대한 잘 알려진 증명을 공식화했다고\n발표했습니다 . 페르마의 마지막 정리는 해결하는 데 수 세기가 걸렸던 유명한 수학적 추측입니다. 그리고 거의 3개월 후, 앤트로픽에서 근무하는 수학자 레벤트 알푀게는 수학에서 가장 풀기 어려운 미해결 문제로 널리 알려진 리만 가설(RH)에 대한\n린 증명을 발표했습니다\n.\n이러한 노력은 클로드가 매우 어려운 정리들에 대한 형식적인 증명을 제시할 수 있음을 보여줍니다. 그러나 두 정리 모두 비교적 기본적인 어휘로 표현할 수 있기 때문에, 수학 전반을 형식화하는 데 있어 본질적인 과제인 정의를 제대로 내리는 문제에 대해서는 거의 알려주지 않습니다.\n수학은 공리라고 불리는 몇 가지 기본 가정과, 그로부터 추론하기 위한 정의 및 논리 규칙으로 구성됩니다. 정의는 모든 정리의 의미를 결정합니다. 잘못된 정의로 표현된 정리는 겉으로 보이는 의미와 다를 수 있으며, 형식적인 증명은 아무런 의미도 전달하지 못할 것입니다. FLT와 RH를 표현하는 데 필요한 정의는 Lean의 사람이 직접 관리하는 커뮤니티 라이브러리인 Mathlib에 이미 존재했습니다. FLT는 정수, 덧셈, 곱셈만을 사용하여 한 줄로 표현할 수 있으며, RH는 무한 합과 해석을 포함하는 훨씬 더 복잡한 표현이지만, 2023년에 수학자들이 Mathlib에 추가했습니다.\n반면, 제가 연구하는 양자 위상수학 분야에서 가장 기초적인 결과인 코보디즘 가설은\n증명은 고사하고, 단지\n명제 를\n제시\n하는 데에만 무려 15,661줄의 린(Lean) 코드를 작성해야 했습니다 . (부록에서 논의된 바와 같이, 적절한 수학적 명제를 찾는 것 자체가 실제로 20년에 걸친 연구였습니다!)",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa94502e5023f1020cc2e9544e8de25768c275ead64aaf77900be6d78e40a0d769435ae0dda88429c1bdceb1896d848c16e92ad4a0f131f00ed720a842cb",
+        "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
+      ],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "thesingularity_28cd1cc8933f",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "이정도는 해야 진짜 노동해방이라 인정함",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1644108&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-26 23:23:26",
+      "likes": "71",
+      "comments": "49",
+      "content": "",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "thesingularity_99652ac69fcc",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "\"2027 레벨5 완전 자동화는 목전이다\"",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1644093&exception_mode=recommend&page=1",
+      "author": "6974콜맨",
+      "time": "2026-12-26 23:13:05",
+      "likes": "29",
+      "comments": "23",
+      "content": "",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132c185fd2cac4b966c72d99da157b2dc199f6383e942153506edc50048919d8c017a6f16d21d216dd1f65fe",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6757ebbd4d69a5e2a25ee6945cb510c59be0fc6983cbf3b96e2e0d6f6583050418d1e03caf22a29cb9c8600f486887ebb3a882903d4203bf1a5eab00e18",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6757ebbd4d69a5e2a25ee6945cb510c59be0fc6983cbf3b96e2e0d6f65830504fda14035e15e27ac6bb6d68fe4c2635a4f6d260f56cfa61264be9e48c32"
+      ],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "thesingularity_c23f7df5f3fc",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "현우진 발언 '극 T다' 라는 반응나오는게 엄청 인식 바뀌긴한듯",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1644061&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ(203.135)",
+      "time": "2026-12-26 22:55:35",
+      "likes": "22",
+      "comments": "6",
+      "content": "ai한테 전부 대체된다고 하면 얼마 전 까지만 해도\n'정신병'\n'사이비'\n'저지능'\n'엠생'\n이런 반응이 주류였는데ㅋㅋㅋ\n\"극 T다\" 는 반응 나오는거 보면\n이젠 저 메세지를 극 현실적으로 받아들이는 시점이라는거.\n단순 대중성있는 메신저 빨은 아닌게\n머스크랑 실리콘벨리 ceo들이 말하는거 인용해도 들은채도 안하던 사람들인지라\n이제는 피부로 와닿아서 강제로 체감한다는거임",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "cm_ai_a6f369dd46ff",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "안녕하세요 다들 gpt 주간 한도는 어떻게 소모하세요?",
+      "url": "https://www.clien.net/service/board/cm_ai/19315605?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 23:11",
+      "likes": "0",
+      "comments": "3",
+      "content": "안녕하세요 40 중반에 gpt를 접하게 되어서 이것저것 만져보고 있습니다\n다른게 아니라 저는 카카오대란 때 다른 분들이 그냥 아묻따 사라고 한 gpt pro 200을 쓰고 있는데\n항상 주간 한도가 남던데 여기저기 다른 포럼이나 유툽 기웃거려보면 한도가 모자라 계정 2-3개 결제해서\n한도? 토큰? 을 소모한다고 하더라구요\n괜찮으시다면 한도를 많이 쓸수 있는 아이디어나 방법이 있으면 공개 부탁드려도 될까요?\n그리고 ai 관련하여 괜찮은 기초서적도 추천 부탁드리겠습니다\n감사합니다",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "cm_ai_d367af2c06b3",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 초대 코드 입니다. - CH56QW",
+      "url": "https://www.clien.net/service/board/cm_ai/19315543?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 20:52",
+      "likes": "0",
+      "comments": "",
+      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: CH56QW\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "cm_ai_2ce1ee1bb032",
+      "source": "클리앙 AI당",
+      "category": "활용법·팁",
+      "title": "피클초대장, 메타 뮤즈 추천코드(YST8YE) 사용해 보세요",
+      "url": "https://www.clien.net/service/board/cm_ai/19315266?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 09:36",
+      "likes": "0",
+      "comments": "2",
+      "content": "1. 피클 초대장 입니다. 사용해 보세요\n피클 초대장\n피클에서 나만의 AI 에이전트를\nhttps://pickle.com/i/LJNRCTL8QVWC\n2. 메타 개인 AI 에이전트 Muse 초대코드입니다.\n코드: YST8YE\n가입 후 48시간 안에 초대 코드 사용에서 입력하시면 양쪽 모두 10억 토큰을 받아요",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "cm_ai_b06c2781e029",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 초대코드 입니다.",
+      "url": "https://www.clien.net/service/board/cm_ai/19315254?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 08:59",
+      "likes": "0",
+      "comments": "",
+      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: JB1Y8K\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "cm_ai_4040474ca6cd",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 처음 시작하시는 분께 초대코드 하나 부탁드려요",
+      "url": "https://www.clien.net/service/board/cm_ai/19315236?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 07:18",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요. 뮤즈를 쓰고 있는 유저입니다. 새로 가입하시는 분이 계시다면 가입 후 48시간 안에 설정 > Redeem token에서 초대코드 PZ5DV1을 입력해 주시면 정말 감사하겠습니다. 강요는 아니니 편하실 때만 부탁드립니다.",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "cm_ai_0250230cc08f",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클 초대해요",
+      "url": "https://www.clien.net/service/board/cm_ai/19315173?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-25 23:48",
+      "likes": "0",
+      "comments": "2",
+      "content": "피클에 초대해요.\nhttps://pickle.com/i/QQQ98D534CYC",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "news_89e896a7f5c6",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "'휴머노이드 400대, 5분마다 집단학습!'…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공",
+      "url": "https://www.clien.net/service/board/news/19315498?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 19:19",
+      "likes": "0",
+      "comments": "1",
+      "content": "\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개 - 인공지능신문\n데이터 수집부터 AI 모델 학습·무선 업데이트까지 약 5분…수백만 대 휴머노이드의 공유지능 생태계 구축 목표\nIntroducing The Loop: Real-World Reinforcement Learning at Fleet Scale\nhttps://twitter.com/Figure_robot/status/2135405145169047564",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "news_1a9f025ff8b5",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "클로드, 58년 전 아폴로 사진 분석...'중국 핵폭발 포착한 듯'",
+      "url": "https://www.clien.net/service/board/news/19315477?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 18:46",
+      "likes": "1",
+      "comments": "",
+      "content": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\" - AI타임스\nAI가 58년 전 아폴로 8호에서 촬영한 지구 사진에서 중국의 핵실험으로 추정되는 섬광을 찾아냈다. 전문가들의 검증 결과 섬광의 위치와 촬영 시점이 당시 핵실험 기록과 부합하는 것으로 나타났으며, 사실로 확인된다면 우주에서 촬영한 핵폭발 순간의 유일한 공개 사진일 가능성이 있다.\nhttps://twitter.com/nitarshan/status/2135440252584055211\nhttps://twitter.com/nitarshan/status/2135440255881007123\nApollo 8 bomb flash\nhttps://twitter.com/HenkPoley/status/2135681845631095099",
+      "images": [
+        "https://pbs.twimg.com/media/HaKbl6uWYAIiUyF?format=jpg&name=4096x4096",
+        "https://pbs.twimg.com/media/HaLe1yFbIAAeDHo?format=jpg&name=4096x4096"
+      ],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "news_694868b0a872",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…'의심단계 아냐'",
+      "url": "https://www.clien.net/service/board/news/19315189?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 00:17",
+      "likes": "0",
+      "comments": "",
+      "content": "[단독] 못믿을 국가자격시험… 부정의심 9천명\n정부 284만명 전수조사\n관세사 수석도 수사 의뢰\n첫 응시에 1·2차 합격자 등\n내년 1월까지 최종 검증\n[단독] 국가자격시험 ‘AI 부정 의심’ 8901명…관세사 수석도 수사의뢰\n올해 응시 284만명 전수조사…1단계 의심자 추출\n기술자격 8125명·전문자격 738명·제보 등 38명\nAI로 답안 분석…내년 초 최종결과 발표\n기술자격 응시제한 최대 10년·징역 5년 추진\n국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"\n입력 2026.12.24. 오후 8:44\n응시자 450만명 중 본격 검증 앞서 특이패턴·최상위권 등 1차로 분류\n관세사 수석 합격자도 수사 의뢰\n[단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다\n올해 국가자격시험 전수조사\n정부, 의심자 ‘현미경 검증’\nAI로 답안지·풀이시간 분석\n내달 최종 의심자 수사 의뢰\n부정행위자 처벌 수위 높여\n응시 제한 3년→최대 10년",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "news_d21dc0dbf1eb",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수",
+      "url": "https://www.clien.net/service/board/news/19315183?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 00:15",
+      "likes": "0",
+      "comments": "",
+      "content": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수\n배경훈 부총리 겸 과학기술정보통신부 장관이 다음 달 미국에서 열리는 세계 최대 가전·IT 전시회 CES에 참석하기로 한 것으로 확인됐습니다.\n과기정통부 출범 이후 장관이 직접 찾는 건 처음으로 정부가 목표로 내건 '피지컬 AI 세계 1강'을 위한 행보로 풀이됩니다.",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "news_54e493da08a4",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다",
+      "url": "https://www.clien.net/service/board/news/19314941?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-25 14:16",
+      "likes": "0",
+      "comments": "12",
+      "content": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다\n국내 자회사 설립 이어 사무실 계약 완료⋯한국 시장 공략 본격화",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
+    {
+      "id": "news_cf4e1bd6d05f",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세",
+      "url": "https://www.clien.net/service/board/news/19314920?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-25 13:48",
+      "likes": "0",
+      "comments": "",
+      "content": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세\n지난주 종가 대비 현대차 20%·LG전자 10% 상승\n로봇 상용화 기대…부품 공급·운영 플랫폼 기업도 강세\n[단독] LG전자, 데이터팩토리 로봇 1000대로 늘린다…피지컬AI 상용화 속도\n입력 2026.12.23. 오후 4:57\n■ 내년 3배 이상 확대\nCES서 선보일 ‘클로이드’ 중심\n학습데이터 年 수백만 시간 확보\n숙련공 동작 모방해 완성도 제고\n엔비디아·서울대와도 공동 개발\n[단독]LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다\n청주공장 AI·로봇 자율 운영 추진\n인공지능이 현장 상황 판단까지\n휴머노이드 도입 위한 환경 구축\n부산·미국 공장에도 설비 순차 적용\n中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]\n입력 2026.12.25. 오전 9:01\n삼성·현대차 '로봇 동맹' 시나리오…중국 제칠 승부수\n현대차 로봇에 삼성SDI 배터리 공급 시나리오\n삼성전자, 현대차 경영진 초청해 'HMG 감사데이' 개최\n\"삼성 현대차, 경쟁관계서 동일 목표 공유한 동맹 관계\"\n\"미국 국방수권법 수혜 한국 대기업들이 볼 가능성\"",
+      "images": [],
+      "collected_at": "2026-12-27T04:11:18+09:00"
+    },
     {
       "id": "thesingularity_30215ce23e70",
       "source": "디시 특이점이온다",
@@ -24,7 +324,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa94502e5023f1020cc2e9544e8de25768c232493aba55f255141df68d76d99effa9b0e5f8664b9e1b0332bb00526de67cc26fcdae827327993cad"
       ],
-      "collected_at": "2026-12-26T16:54:33+09:00"
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_042498a1ccb6",
@@ -38,7 +339,8 @@
       "comments": "7",
       "content": "어흐어흐딥",
       "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_bf566a8c3ca3",
@@ -61,7 +363,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa94502e5023f1020cc2e9544e8de25768c275ead627c076c058b687db15bacb6c140609dff941b404293ded8b25888263bf46b6ad1451fc7be61fadf2d530",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa94502e5023f1020cc2e9544e8de25768c275ead627c076c058b687db15bacb69425ea65a08a8c4aff951e64c71824ba23e39264c09388a1ef4d103d2ccdf"
       ],
-      "collected_at": "2026-12-26T16:54:33+09:00"
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_97585dd626ae",
@@ -77,7 +380,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6757ebbd4d69a5e2a25ee6945cb510c59be48921c3369a158f2b29ff460cfa49fdff8b2b5587408822073430e42c6fea61ac188fda59c91b67b"
       ],
-      "collected_at": "2026-12-26T16:54:33+09:00"
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_e6e6855ff7fa",
@@ -91,7 +395,8 @@
       "comments": "28",
       "content": "흔히 노력하면 성과가 나온다고 하는데\n반대로 성과가 나오기 때문에 노력을 지속할 수 있는 경우도 많다고 생각함\n예를 들어 똑같은 게임에서 보스를 잡으려는 두 사람이 있음\n둘 다 처음에는 보스 체력을 5% 정도 깎는 데 그쳤음\nA는 50트 만에 보스 체력을 50%까지 깎고\n100트 만에 체력 1%를 남기고 아깝게 실패함\nB는 50트 만에 보스 체력을 6% 깎고\n100트 만에 7%를 깎는 데 성공함\n둘 다 똑같이 100번 실패했고 둘 다 실력이 늘었음\n근데 이 두 사람이 101번째 도전을 하는 데 필요한 의지력이 과연 같을까?\nA는 당장 다음 판에라도 깰 수 있을 것 같아서 내일 출근인데도 새벽까지 게임을 붙잡고 있을 수 있음\n반면 B는 100번을 시도해서 이 정도의 진전이라면 앞으로 얼마나 더 해야 할지 막막할 거임\n누군가는 게임을 끄는 데 의지력이 필요하고\n누군가는 게임을 다시 켜는 데 의지력이 필요한 상황인 거임\nA에게 지난 100번의 경험은 앞으로도 계속 도전할 이유가 됐고\nB에게 지난 100번의 경험은 도전을 그만둘 이유가 됐음\n결국 A는 120트 만에 보스를 잡았고\nB는 200트까지 시도해서 체력 9%를 깎는 데 그치고 포기했다고 가정해 보자\n여기서 B가 500번이든 1000번이든 계속 시도했다면 성공했을 수도 있으니 결국 노력이 부족했던 것 아니냐고 할 수 있음\n충분히 가능한 이야기임\n그런데 정작 120번 만에 성공한 A에게 B가 버텨낸 200번만큼의 인내심이 있었는지는 아무도 모름\n애초에 그만큼의 인내심을 시험받은 적이 없기 때문임\n심지어 두 사람 모두 처음부터 200번까지만 도전하고 포기할 생각이었다고 해도\n한 사람은 성공할 때까지 포기하지 않은 사람이 되고\n다른 한 사람은 도중에 포기한 사람이 됨\n재능의 차이라는 게 단순히 노력 대비 효율의 차이에서 끝나는 게 아님\n재능이 있는 사람은 동일한 10시간을 투자해서 더 많은 성과를 얻어가는 동시에 다음 10시간을 투자할 원동력까지 얻어감\n게다가 동일한 목표를 달성하기까지 요구되는 노력의 총량도 상대적으로 적음\n노력을 지속하기도 수월한데 노력을 지속해야 하는 기간마저 짧아질 수 있다는 거임\n물론 재능이 있는 사람의 노력을 폄하할 생각은 없음\n재능이 부족할수록 동일한 목표를 달성하기 위해 더 많은 노력이 필요하다는 것에도 동의함\n다만 성공에 필요한 노력이 부족했다는 사실이 그 사람의 의지력과 인내심까지 부족했다는 것을 증명해 주지는 않음\n노력의 효율이 사람마다 다르다는 사실은 쉽게 받아들이면서\n정작 노력을 지속하는 것 자체의 난이도 역시 사람마다 다르다는 사실은 쉽게 간과하는 것 같음\n결론 : AI 발전이 정말로 다행이라고 생각 함",
       "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_408e0d71fd90",
@@ -105,7 +410,8 @@
       "comments": "165",
       "content": "디스토피아, 비관적인 글을 쓰고\n그런 떡밥을 굴려대면 특갤러들에게 미움받을수가 있어요\n우리 좋은 분위기를 조성해보아요\n- dc official App",
       "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_ab3974b5be1c",
@@ -119,7 +425,8 @@
       "comments": "29",
       "content": "특이점이 오면 내가 하고 싶은거 하면되지\n탈희소성이 오는데 뭐가 남는지가 왜 중요한데\n씨발 그냥 니가 하고 싶은거해\n아직까지도 뭐가 이득이고 뭐가 손해고 따지는 새끼들은 특이점이 와도 평생 불행할 놈들임",
       "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_f27486c977d3",
@@ -133,175 +440,8 @@
       "comments": "19",
       "content": "특갤 1년 전 개념글 한번 쭉 봐봐\n유튜브도 1년 전 AI 관련 영상들 보면\nVSCODE 깔고 파이썬 라이브러리 설치하고\nAPI 연결해서 어쩌고저쩌고\n뭐 하나 만들어 오면\n와 ㅅㅂ 이게 된다고??\n진짜 개신기하네 ㄷㄷ\n능력자시네요\n노하우 좀 알려주세요\n이러고 있던 것들\n지금은 99% 이상 딸깍으로 만들어 버렸잖아 ㅋㅋㅋㅋ\n나도 나름 대세 따라가려고 이것저것 만져보는 편인데\n가끔 현타가 오는 게\n1년 동안 죽어라 공부한 놈이랑\n1년 동안 푹 자고 오늘 일어난 놈이랑\n결과물 만드는 데 별 차이가 없음 ㅋㅋㅋ\n심지어 자고 일어난 놈은 구독료도 아꼈음",
       "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "cm_ai_2ce1ee1bb032",
-      "source": "클리앙 AI당",
-      "category": "활용법·팁",
-      "title": "피클초대장, 메타 뮤즈 추천코드(YST8YE) 사용해 보세요",
-      "url": "https://www.clien.net/service/board/cm_ai/19315266?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 09:36",
-      "likes": "0",
-      "comments": "",
-      "content": "1. 피클 초대장 입니다. 사용해 보세요\n피클 초대장\n피클에서 나만의 AI 에이전트를\nhttps://pickle.com/i/LJNRCTL8QVWC\n2. 메타 개인 AI 에이전트 Muse 초대코드입니다.\n코드: YST8YE\n가입 후 48시간 안에 초대 코드 사용에서 입력하시면 양쪽 모두 10억 토큰을 받아요",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "cm_ai_b06c2781e029",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "뮤즈 초대코드 입니다.",
-      "url": "https://www.clien.net/service/board/cm_ai/19315254?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 08:59",
-      "likes": "0",
-      "comments": "",
-      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: JB1Y8K\nhttps://muse.ai/join",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "cm_ai_4040474ca6cd",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "뮤즈 처음 시작하시는 분께 초대코드 하나 부탁드려요",
-      "url": "https://www.clien.net/service/board/cm_ai/19315236?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 07:18",
-      "likes": "0",
-      "comments": "",
-      "content": "안녕하세요. 뮤즈를 쓰고 있는 유저입니다. 새로 가입하시는 분이 계시다면 가입 후 48시간 안에 설정 > Redeem token에서 초대코드 PZ5DV1을 입력해 주시면 정말 감사하겠습니다. 강요는 아니니 편하실 때만 부탁드립니다.",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "cm_ai_0250230cc08f",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클 초대해요",
-      "url": "https://www.clien.net/service/board/cm_ai/19315173?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-25 23:48",
-      "likes": "0",
-      "comments": "",
-      "content": "피클에 초대해요.\nhttps://pickle.com/i/QQQ98D534CYC",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "cm_ai_531f4dca50fc",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "업무용 클로드으로 클로드 괜찮나요???",
-      "url": "https://www.clien.net/service/board/cm_ai/19315144?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-25 22:21",
-      "likes": "0",
-      "comments": "1",
-      "content": "GPT 쓰고 있는데\n뭔가 좀 결과물이 안나와서\n클로드를 써볼까 하는데....\nGPT랑 많이 다른가요???\n유료버전을 한번 써보고 싶은데...\n무작정 한달 써보기도 그렇고\n1주일 게스트 패스도 구하기 생각보다 힘드네요\n조언부탁드립니다.",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "cm_ai_8176269e78ed",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클 vs 버드 - 결정을 하란 말이야...",
-      "url": "https://www.clien.net/service/board/cm_ai/19315067?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-25 19:41",
-      "likes": "0",
-      "comments": "",
-      "content": "요즘 피클 과 버드를 많이 사용중인데요.\n점점 피클을 많이 쓰고 있습니다. 이유는요...\n피클은 자기주도 결정을 마구마구 하는데, 보안우려는 있지만 게으른 사용자는 그냥 그게 좋아요\n버드는 뭔가 결정을 하는 부분에서는 꼭 나의 터치나 답변으로 넘어갑니다.\n네이버가 거의 관공서나 금융기업이 된듯 합니다.\n네이버야...  비서는 보스눈치 잘보고 알아서 결정을 해야한다.",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "news_694868b0a872",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…'의심단계 아냐'",
-      "url": "https://www.clien.net/service/board/news/19315189?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 00:17",
-      "likes": "0",
-      "comments": "",
-      "content": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"\n입력 2026.12.24. 오후 8:44\n응시자 450만명 중 본격 검증 앞서 특이패턴·최상위권 등 1차로 분류\n관세사 수석 합격자도 수사 의뢰",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "news_d21dc0dbf1eb",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수",
-      "url": "https://www.clien.net/service/board/news/19315183?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 00:15",
-      "likes": "0",
-      "comments": "",
-      "content": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수\n배경훈 부총리 겸 과학기술정보통신부 장관이 다음 달 미국에서 열리는 세계 최대 가전·IT 전시회 CES에 참석하기로 한 것으로 확인됐습니다.\n과기정통부 출범 이후 장관이 직접 찾는 건 처음으로 정부가 목표로 내건 '피지컬 AI 세계 1강'을 위한 행보로 풀이됩니다.",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "news_54e493da08a4",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다",
-      "url": "https://www.clien.net/service/board/news/19314941?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-25 14:16",
-      "likes": "0",
-      "comments": "12",
-      "content": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다\n국내 자회사 설립 이어 사무실 계약 완료⋯한국 시장 공략 본격화",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "news_cf4e1bd6d05f",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세",
-      "url": "https://www.clien.net/service/board/news/19314920?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-25 13:48",
-      "likes": "0",
-      "comments": "",
-      "content": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세\n지난주 종가 대비 현대차 20%·LG전자 10% 상승\n로봇 상용화 기대…부품 공급·운영 플랫폼 기업도 강세\n[단독] LG전자, 데이터팩토리 로봇 1000대로 늘린다…피지컬AI 상용화 속도\n입력 2026.12.23. 오후 4:57\n■ 내년 3배 이상 확대\nCES서 선보일 ‘클로이드’ 중심\n학습데이터 年 수백만 시간 확보\n숙련공 동작 모방해 완성도 제고\n엔비디아·서울대와도 공동 개발\n[단독]LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다\n청주공장 AI·로봇 자율 운영 추진\n인공지능이 현장 상황 판단까지\n휴머노이드 도입 위한 환경 구축\n부산·미국 공장에도 설비 순차 적용\n中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]\n입력 2026.12.25. 오전 9:01\n삼성·현대차 '로봇 동맹' 시나리오…중국 제칠 승부수\n현대차 로봇에 삼성SDI 배터리 공급 시나리오\n삼성전자, 현대차 경영진 초청해 'HMG 감사데이' 개최\n\"삼성 현대차, 경쟁관계서 동일 목표 공유한 동맹 관계\"\n\"미국 국방수권법 수혜 한국 대기업들이 볼 가능성\"",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "news_122bc39f11ee",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독]삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수",
-      "url": "https://www.clien.net/service/board/news/19314913?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-25 13:38",
-      "likes": "0",
-      "comments": "",
-      "content": "[단독]삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수\n입력 2026.12.23. 오후 5:40\n삼성전자, 美서 AI 시스템 설계·검증 인력 모집중\nSK하이닉스, 새너제이에 실증용 데이터센터 추진\n범용서 맞춤형 시대로…고객사 공동설계 역량 중요",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
-    },
-    {
-      "id": "news_a9270d16bfec",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "사내 베타도 건너뛴 네이버…AI비서 '버드' 7주 만에 내놨다",
-      "url": "https://www.clien.net/service/board/news/19313282?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-23 07:59",
-      "likes": "0",
-      "comments": "14",
-      "content": "사내 베타도 건너뛴 네이버…AI비서 '버드' 7주 만에 내놨다\n피클·뮤즈 등 AI 에이전트 이용자 급증…시장 선점 경쟁 가열\n네이버가 개인 인공지능(AI) 에이전트 '버드'를 출시하면서 이례적으로 사내 베타 테스트까지 생략하는 등 속도전에 나섰다. 글로벌 빅테크부터 스타트업까지 AI 에이전트 시장 선점 경쟁이 치열해지는 가운데 네이버도 빠른 서비스 출시에 나선 것이다.",
-      "images": [],
-      "collected_at": "2026-12-26T16:54:33+09:00"
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_c7fb9dfb366e",
@@ -1181,6 +1321,36 @@
       "is_cross_hot": false
     },
     {
+      "id": "cm_ai_531f4dca50fc",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "업무용 클로드으로 클로드 괜찮나요???",
+      "url": "https://www.clien.net/service/board/cm_ai/19315144?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-25 22:21",
+      "likes": "0",
+      "comments": "1",
+      "content": "GPT 쓰고 있는데\n뭔가 좀 결과물이 안나와서\n클로드를 써볼까 하는데....\nGPT랑 많이 다른가요???\n유료버전을 한번 써보고 싶은데...\n무작정 한달 써보기도 그렇고\n1주일 게스트 패스도 구하기 생각보다 힘드네요\n조언부탁드립니다.",
+      "images": [],
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "cm_ai_8176269e78ed",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클 vs 버드 - 결정을 하란 말이야...",
+      "url": "https://www.clien.net/service/board/cm_ai/19315067?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-25 19:41",
+      "likes": "0",
+      "comments": "",
+      "content": "요즘 피클 과 버드를 많이 사용중인데요.\n점점 피클을 많이 쓰고 있습니다. 이유는요...\n피클은 자기주도 결정을 마구마구 하는데, 보안우려는 있지만 게으른 사용자는 그냥 그게 좋아요\n버드는 뭔가 결정을 하는 부분에서는 꼭 나의 터치나 답변으로 넘어갑니다.\n네이버가 거의 관공서나 금융기업이 된듯 합니다.\n네이버야...  비서는 보스눈치 잘보고 알아서 결정을 해야한다.",
+      "images": [],
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
+    },
+    {
       "id": "cm_ai_c6909c8c05ef",
       "source": "클리앙 AI당",
       "category": "화제·뉴스",
@@ -1420,6 +1590,36 @@
       "content": "[재충전 완료] 뮤즈, 피클 초대권 충전되어 공유드려요 ^^\n저도 몇개 더 쓰고 공유드립니다.\n뮤즈는 설정에서 추천코드 사용해야 무료토큰 10억개 활성화 됩니다.\n코드: D9A5MB 13장\n코드: PHQ41C 22장\nhttps://muse.ai/join\n나만의 AI 에이전트, 피클에 초대해요. 피클에 가입하면 서로의 피클끼리 이야기할 수 있어요.\nhttps://pickle.com/i/9F6XSTKT7T79\n5장\nhttps://pickle.com/i/RJL8TLYXFMPP\n4장\nhttps://pickle.com/i/6JFLG8655GX6\n5장",
       "images": [],
       "collected_at": "2026-12-24T17:22:38+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "news_122bc39f11ee",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독]삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수",
+      "url": "https://www.clien.net/service/board/news/19314913?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-25 13:38",
+      "likes": "0",
+      "comments": "",
+      "content": "[단독]삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수\n입력 2026.12.23. 오후 5:40\n삼성전자, 美서 AI 시스템 설계·검증 인력 모집중\nSK하이닉스, 새너제이에 실증용 데이터센터 추진\n범용서 맞춤형 시대로…고객사 공동설계 역량 중요",
+      "images": [],
+      "collected_at": "2026-12-26T16:54:33+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "news_a9270d16bfec",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "사내 베타도 건너뛴 네이버…AI비서 '버드' 7주 만에 내놨다",
+      "url": "https://www.clien.net/service/board/news/19313282?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-23 07:59",
+      "likes": "0",
+      "comments": "14",
+      "content": "사내 베타도 건너뛴 네이버…AI비서 '버드' 7주 만에 내놨다\n피클·뮤즈 등 AI 에이전트 이용자 급증…시장 선점 경쟁 가열\n네이버가 개인 인공지능(AI) 에이전트 '버드'를 출시하면서 이례적으로 사내 베타 테스트까지 생략하는 등 속도전에 나섰다. 글로벌 빅테크부터 스타트업까지 AI 에이전트 시장 선점 경쟁이 치열해지는 가운데 네이버도 빠른 서비스 출시에 나선 것이다.",
+      "images": [],
+      "collected_at": "2026-12-26T16:54:33+09:00",
       "is_cross_hot": false
     },
     {
