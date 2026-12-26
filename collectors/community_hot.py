@@ -9,6 +9,7 @@ from collectors.common import (
     clean_text,
     detect_cross_topics,
     is_noise_post,
+    load_previous_cross_topics,
     load_previous_posts,
     make_client,
     make_post_id,
@@ -397,8 +398,15 @@ def run() -> dict[str, Any]:
                     source_status[name] = f"error: {type(exc).__name__}"
 
     all_posts = fresh_posts + cached_posts
-    merged_posts = merge_posts(all_posts, prev_by_source, max_total=120)
+    merged_posts = merge_posts(all_posts, prev_by_source, max_total=400)
     cross_topics = detect_cross_topics(merged_posts[:80])
+    if not cross_topics:
+        valid_ids = {p["id"] for p in merged_posts}
+        prev_topics = load_previous_cross_topics("community_hot.json")
+        cross_topics = [
+            t for t in prev_topics
+            if any(tp.get("id") in valid_ids for tp in t.get("posts", []))
+        ][:3]
     payload = {
         "updated_at": now_kst_str(),
         "source_status": source_status,

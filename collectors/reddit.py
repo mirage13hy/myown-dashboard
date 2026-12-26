@@ -15,6 +15,7 @@ from collectors.common import (
     gemini_throttle,
     load_previous_posts,
     make_post_id,
+    merge_posts,
     now_kst_str,
     save_json,
 )
@@ -147,6 +148,55 @@ def _fetch_subreddit_arctic(client: httpx.Client, sub: str, limit: int) -> list[
     return items
 
 
+def _fetch_subreddit_pullpush(client: httpx.Client, sub: str, limit: int) -> list[dict[str, Any]]:
+    now_ts = int(time.time())
+    after = now_ts - 86400 * 3
+    url = f"https://api.pullpush.io/reddit/search/submission/?subreddit={sub}&after={after}&sort=desc&sort_type=score&size=50"
+    resp = client.get(url)
+    resp.raise_for_status()
+    rows = resp.json().get("data", [])
+    rows = sorted(rows, key=_buzz_score, reverse=True)
+
+    items = []
+    for d in rows:
+        if d.get("over_18") or d.get("removed_by_category"):
+            continue
+        title = (d.get("title") or "").strip()
+        if not title:
+            continue
+        permalink = f"https://www.reddit.com{d.get('permalink', '')}"
+        selftext = clean_text(d.get("selftext") or "")
+        if selftext in ("[removed]", "[deleted]"):
+            selftext = ""
+        ext_url = d.get("url") or ""
+        if not selftext and ext_url and "reddit.com" not in ext_url:
+            selftext = f"원문 링크: {ext_url}"
+        created_utc = d.get("created_utc")
+        t_str = (
+            datetime.fromtimestamp(created_utc, tz=KST).strftime("%Y-%m-%d %H:%M")
+            if created_utc
+            else ""
+        )
+        imgs = []
+        if any(ext_url.lower().endswith(ext) for ext in (".jpg", ".jpeg", ".png", ".webp")):
+            imgs.append(ext_url)
+        items.append({
+            "id": make_post_id(f"reddit_{sub}", permalink),
+            "title_orig": title,
+            "body_orig": selftext,
+            "url": permalink,
+            "author": d.get("author", ""),
+            "time": t_str,
+            "likes": int(d.get("score") or 0),
+            "comments": int(d.get("num_comments") or 0),
+            "buzz": _buzz_score(d),
+            "images": imgs,
+        })
+        if len(items) >= limit:
+            break
+    return items
+
+
 def _fetch_subreddit_json(client: httpx.Client, sub: str, limit: int) -> list[dict[str, Any]]:
     url = f"https://old.reddit.com/r/{sub}/top.json?t=day&limit={limit + 6}"
     resp = client.get(url)
@@ -202,21 +252,29 @@ def run() -> dict[str, Any]:
     with httpx.Client(headers=REDDIT_HEADERS, timeout=12.0, follow_redirects=True) as client:
         for sub, label, category, limit in SUBREDDITS:
             raw_items: list[dict[str, Any]] = []
-            try:
-                raw_items = _fetch_subreddit_arctic(client, sub, limit)
-                mode = "arctic"
-            except Exception:
+            mode = ""
+            last_exc: Exception | None = None
+            for m_name, fn in (
+                ("arctic", _fetch_subreddit_arctic),
+                ("pullpush", _fetch_subreddit_pullpush),
+                ("json", _fetch_subreddit_json),
+            ):
                 try:
-                    raw_items = _fetch_subreddit_json(client, sub, limit)
-                    mode = "json"
+                    raw_items = fn(client, sub, limit)
+                    if raw_items:
+                        mode = m_name
+                        break
                 except Exception as exc:
-                    cached = prev_by_source.get(label, [])
-                    if cached:
-                        by_sub.append(cached)
-                        source_status[label] = f"cached ({len(cached)}, {type(exc).__name__})"
-                    else:
-                        source_status[label] = f"error: {type(exc).__name__}"
-                    continue
+                    last_exc = exc
+
+            if not raw_items:
+                cached = prev_by_source.get(label, [])
+                if cached:
+                    by_sub.append(cached)
+                    source_status[label] = f"cached ({len(cached)}, {type(last_exc).__name__ if last_exc else 'empty'})"
+                else:
+                    source_status[label] = f"error: {type(last_exc).__name__ if last_exc else 'empty'}"
+                continue
 
             built = []
             for item in raw_items:
@@ -256,7 +314,7 @@ def run() -> dict[str, Any]:
             source_status[label] = f"ok ({len(built)}, {mode})"
             time.sleep(0.5)
 
-    # 각 서브레딧의 화제성 상위 글이 골고루 보이도록 교차 배치
+    # 각 서브레딧의 화제성 상위 글이 골고루 보이도록 교차 배치 + 기존 15일치 누적 유지
     interleaved: list[dict[str, Any]] = []
     max_len = max((len(lst) for lst in by_sub), default=0)
     for idx in range(max_len):
@@ -264,10 +322,11 @@ def run() -> dict[str, Any]:
             if idx < len(lst):
                 interleaved.append(lst[idx])
 
+    merged = merge_posts(interleaved, prev_by_source, max_total=350)
     payload = {
         "updated_at": now_kst_str(),
         "source_status": source_status,
-        "posts": interleaved,
+        "posts": merged,
     }
     save_json("reddit.json", payload)
     return payload

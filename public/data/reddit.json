@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26 01:03",
+  "updated_at": "2026-12-26 09:08",
   "source_status": {
-    "r/OutOfTheLoop": "error: HTTPStatusError",
-    "r/news": "error: HTTPStatusError",
-    "r/worldnews": "error: HTTPStatusError",
-    "r/technology": "error: HTTPStatusError",
-    "r/LocalLLaMA": "error: HTTPStatusError",
-    "r/artificial": "error: HTTPStatusError"
+    "r/OutOfTheLoop": "error: JSONDecodeError",
+    "r/news": "error: JSONDecodeError",
+    "r/worldnews": "error: JSONDecodeError",
+    "r/technology": "error: JSONDecodeError",
+    "r/LocalLLaMA": "error: JSONDecodeError",
+    "r/artificial": "error: JSONDecodeError"
   },
   "posts": []
 }

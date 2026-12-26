@@ -1,5 +1,6 @@
 const DEAL_CATEGORIES = ["AI·구독", "게임·콘솔", "디지털·가전", "상품권·이용권", "항공·여행"];
 const LOCAL_SCRAP_KEY = "myown_dash_scraps_v1";
+const GIST_SYNC_KEY = "myown_dash_gist_sync_v1";
 const PIN_AUTH_KEY = "myown_dash_pin_exp_v1";
 const PIN_HASH = "d2c3f2c1"; // lightweight gate for static Pages hosting
 
@@ -93,7 +94,88 @@ async function fetchJson(path, fallback) {
   }
 }
 
+function getGistConfig() {
+  try {
+    return JSON.parse(localStorage.getItem(GIST_SYNC_KEY) || "null");
+  } catch {
+    return null;
+  }
+}
+
+async function syncScrapsToGist(items) {
+  const cfg = getGistConfig();
+  if (!cfg || !cfg.token) return;
+  try {
+    const body = {
+      description: "MyOwn Dashboard Scraps Sync",
+      public: false,
+      files: { "scraps.json": { content: JSON.stringify(items, null, 2) } },
+    };
+    const url = cfg.gistId
+      ? `https://api.github.com/gists/${cfg.gistId}`
+      : "https://api.github.com/gists";
+    const res = await fetch(url, {
+      method: cfg.gistId ? "PATCH" : "POST",
+      headers: {
+        Authorization: `Bearer ${cfg.token}`,
+        Accept: "application/vnd.github+json",
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(body),
+    });
+    if (res.ok) {
+      const data = await res.json();
+      if (data.id && data.id !== cfg.gistId) {
+        localStorage.setItem(GIST_SYNC_KEY, JSON.stringify({ ...cfg, gistId: data.id }));
+      }
+    }
+  } catch {}
+}
+
+async function loadScrapsFromGist() {
+  const cfg = getGistConfig();
+  if (!cfg || !cfg.token) return null;
+  try {
+    if (cfg.gistId) {
+      const res = await fetch(`https://api.github.com/gists/${cfg.gistId}`, {
+        headers: { Authorization: `Bearer ${cfg.token}`, Accept: "application/vnd.github+json" },
+      });
+      if (res.ok) {
+        const data = await res.json();
+        const raw = data.files?.["scraps.json"]?.content;
+        if (raw) return JSON.parse(raw);
+      }
+    } else {
+      const res = await fetch("https://api.github.com/gists?per_page=30", {
+        headers: { Authorization: `Bearer ${cfg.token}`, Accept: "application/vnd.github+json" },
+      });
+      if (res.ok) {
+        const list = await res.json();
+        const found = list.find((g) => g.files && g.files["scraps.json"]);
+        if (found) {
+          localStorage.setItem(GIST_SYNC_KEY, JSON.stringify({ ...cfg, gistId: found.id }));
+          const detail = await fetch(`https://api.github.com/gists/${found.id}`, {
+            headers: { Authorization: `Bearer ${cfg.token}`, Accept: "application/vnd.github+json" },
+          });
+          if (detail.ok) {
+            const d = await detail.json();
+            const raw = d.files?.["scraps.json"]?.content;
+            if (raw) return JSON.parse(raw);
+          }
+        }
+      }
+    }
+  } catch {}
+  return null;
+}
+
 async function loadScraps() {
+  const gistItems = await loadScrapsFromGist();
+  if (Array.isArray(gistItems)) {
+    state.scraps = gistItems;
+    localStorage.setItem(LOCAL_SCRAP_KEY, JSON.stringify(state.scraps));
+    return;
+  }
   try {
     const res = await fetch("/.netlify/functions/scraps");
     if (res.ok) {
@@ -114,7 +196,7 @@ function isScrapped(post) {
   return state.scraps.some((s) => s.id === post.id || s.url === post.url);
 }
 
-async function toggleScrap(post) {
+async function toggleScrap(post, starBtnEl = null) {
   const payload = {
     id: post.id,
     title: post.title,
@@ -126,27 +208,35 @@ async function toggleScrap(post) {
     images: post.images || [],
   };
 
-  try {
-    const res = await fetch("/.netlify/functions/scraps", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload),
-    });
-    if (res.ok) {
-      const data = await res.json();
-      state.scraps = data.items || [];
-      localStorage.setItem(LOCAL_SCRAP_KEY, JSON.stringify(state.scraps));
-      render();
-      return;
-    }
-  } catch {}
-
   const exists = isScrapped(post);
   state.scraps = exists
     ? state.scraps.filter((s) => s.id !== post.id && s.url !== post.url)
     : [{ ...payload, saved_at: new Date().toISOString() }, ...state.scraps];
   localStorage.setItem(LOCAL_SCRAP_KEY, JSON.stringify(state.scraps));
-  render();
+
+  // 스크롤 위치가 맨 위로 튀지 않도록 해당 버튼만 즉시 갱신
+  const nowSaved = !exists;
+  if (starBtnEl) {
+    starBtnEl.classList.toggle("saved", nowSaved);
+    starBtnEl.textContent = nowSaved ? "★" : "☆";
+  }
+  if (state.currentPostId === post.id) {
+    updateDetailStarButton(post);
+  }
+  if (state.tab === "scraps") {
+    const keepY = window.scrollY;
+    updateTimestamp();
+    renderPostList();
+    window.scrollTo({ top: keepY, behavior: "instant" });
+  }
+
+  // 비동기 클라우드 동기화 (GitHub Gist 설정 시 또는 Netlify 환경)
+  syncScrapsToGist(state.scraps);
+  fetch("/.netlify/functions/scraps", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  }).catch(() => {});
 }
 
 async function fetchDataset(name, fallback) {
@@ -203,8 +293,13 @@ function findPostById(id) {
 
 function renderFilters() {
   if (state.tab === "scraps") {
-    els.filterBar.classList.add("hidden");
-    els.filterBar.innerHTML = "";
+    els.filterBar.classList.remove("hidden");
+    const synced = Boolean(getGistConfig()?.token);
+    els.filterBar.innerHTML = `
+      <button class="chip ${synced ? "active" : ""}" data-scrap-sync="1">${synced ? "☁️ Gist 동기화 켜짐" : "☁️ 기기간 동기화 설정"}</button>
+      <button class="chip" data-scrap-export="1">📥 백업(JSON)</button>
+      <button class="chip" data-scrap-import="1">📤 복원(JSON)</button>
+    `;
     return;
   }
 
@@ -313,18 +408,41 @@ function renderMarkets() {
   `;
 }
 
+function parsePostSortKey(p) {
+  const candidates = [p.time, p.collected_at];
+  for (const raw of candidates) {
+    if (!raw) continue;
+    const m = String(raw).match(/(20\d{2})[-./](\d{1,2})[-./](\d{1,2})(?:[T\s](\d{1,2}):(\d{2})(?::(\d{2}))?)?/);
+    if (m) {
+      return Date.UTC(
+        Number(m[1]),
+        Number(m[2]) - 1,
+        Number(m[3]),
+        Number(m[4] || 0),
+        Number(m[5] || 0),
+        Number(m[6] || 0)
+      );
+    }
+  }
+  return 0;
+}
+
 function renderPostList() {
-  let posts = getAllPostsForCurrentTab();
+  let posts = [...getAllPostsForCurrentTab()];
 
   if (state.tab === "deals") {
     if (state.dealToggles.size > 0) {
       posts = posts.filter((p) => state.dealToggles.has(p.category));
     }
+    posts.sort((a, b) => parsePostSortKey(b) - parsePostSortKey(a));
   } else if (state.tab !== "scraps") {
     if (state.filter === "__cross__") {
       posts = posts.filter((p) => p.is_cross_hot);
     } else if (state.filter !== "all") {
       posts = posts.filter((p) => p.source === state.filter);
+    }
+    if (["hot", "ai", "games"].includes(state.tab)) {
+      posts.sort((a, b) => parsePostSortKey(b) - parsePostSortKey(a));
     }
   }
 
@@ -495,7 +613,72 @@ els.mainTabs.addEventListener("click", (e) => {
   render();
 });
 
-els.filterBar.addEventListener("click", (e) => {
+els.filterBar.addEventListener("click", async (e) => {
+  if (e.target.closest("[data-scrap-sync]")) {
+    const cur = getGistConfig();
+    const token = window.prompt(
+      "기기간 동기화용 GitHub Personal Access Token(gist 권한)을 입력하세요.\n(비워두고 확인하면 동기화 해제)",
+      cur?.token || ""
+    );
+    if (token === null) return;
+    if (!token.trim()) {
+      localStorage.removeItem(GIST_SYNC_KEY);
+      renderFilters();
+      return;
+    }
+    localStorage.setItem(GIST_SYNC_KEY, JSON.stringify({ token: token.trim(), gistId: cur?.gistId || "" }));
+    const remote = await loadScrapsFromGist();
+    if (Array.isArray(remote) && remote.length > 0) {
+      const mergedMap = new Map();
+      for (const item of [...state.scraps, ...remote]) {
+        mergedMap.set(item.url || item.id, item);
+      }
+      state.scraps = Array.from(mergedMap.values());
+      localStorage.setItem(LOCAL_SCRAP_KEY, JSON.stringify(state.scraps));
+    }
+    await syncScrapsToGist(state.scraps);
+    render();
+    alert("GitHub Gist 기기간 동기화가 연결되었습니다!");
+    return;
+  }
+
+  if (e.target.closest("[data-scrap-export]")) {
+    const blob = new Blob([JSON.stringify(state.scraps, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `myown-scraps-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    return;
+  }
+
+  if (e.target.closest("[data-scrap-import]")) {
+    const input = document.createElement("input");
+    input.type = "file";
+    input.accept = "application/json";
+    input.onchange = async () => {
+      const file = input.files?.[0];
+      if (!file) return;
+      try {
+        const imported = JSON.parse(await file.text());
+        if (Array.isArray(imported)) {
+          const mergedMap = new Map();
+          for (const item of [...imported, ...state.scraps]) {
+            mergedMap.set(item.url || item.id, item);
+          }
+          state.scraps = Array.from(mergedMap.values());
+          localStorage.setItem(LOCAL_SCRAP_KEY, JSON.stringify(state.scraps));
+          await syncScrapsToGist(state.scraps);
+          render();
+          alert(`스크랩 ${state.scraps.length}건이 복원되었습니다.`);
+        }
+      } catch {
+        alert("올바른 JSON 백업 파일이 아닙니다.");
+      }
+    };
+    input.click();
+    return;
+  }
+
   const toggleBtn = e.target.closest("[data-deal-toggle]");
   if (toggleBtn) {
     const cat = toggleBtn.dataset.dealToggle;
@@ -526,7 +709,7 @@ document.addEventListener("click", (e) => {
     e.stopPropagation();
     const id = starBtn.dataset.starId;
     const post = findPostById(id) || state.scraps.find((s) => s.id === id);
-    if (post) toggleScrap(post);
+    if (post) toggleScrap(post, starBtn);
     return;
   }
 

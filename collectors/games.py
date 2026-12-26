@@ -137,7 +137,7 @@ def run() -> dict[str, Any]:
                     source_status[name] = f"error: {type(exc).__name__}"
 
     all_posts = fresh_posts + cached_posts
-    merged = merge_posts(all_posts, prev_by_source, max_total=120)
+    merged = merge_posts(all_posts, prev_by_source, max_total=350)
     payload = {
         "updated_at": now_kst_str(),
         "source_status": source_status,

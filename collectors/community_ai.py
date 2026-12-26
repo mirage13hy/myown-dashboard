@@ -258,7 +258,7 @@ def run() -> dict[str, Any]:
                 else:
                     source_status[name] = f"error: {type(exc).__name__}"
 
-    merged_posts = merge_posts(all_posts, prev_by_source, max_total=100)
+    merged_posts = merge_posts(all_posts, prev_by_source, max_total=350)
     payload = {
         "updated_at": now_kst_str(),
         "source_status": source_status,

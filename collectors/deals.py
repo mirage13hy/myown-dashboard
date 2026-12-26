@@ -129,46 +129,51 @@ def _scrape_ppomppu_board(client, limit: int = 25) -> list[dict[str, Any]]:
     return posts
 
 
-def _scrape_clien_jirum(client, limit: int = 25) -> list[dict[str, Any]]:
-    url = "https://www.clien.net/service/board/jirum"
-    resp = client.get(url)
-    resp.raise_for_status()
-    soup = BeautifulSoup(resp.text, "lxml")
+def _scrape_clien_jirum(client, limit: int = 30) -> list[dict[str, Any]]:
     posts = []
-    for row in soup.select("div.list_item.symph_row"):
-        if "notice" in " ".join(row.get("class", [])):
-            continue
-        a = row.select_one("a.list_subject span.subject_fixed, span.list_subject a")
-        link_el = row.select_one("a.list_subject") or a
-        if not a or not link_el:
-            continue
-        title = a.get_text(strip=True)
-        if not title or is_noise_post(title):
-            continue
-        cat = _classify_deal(title)
-        if not cat:
-            continue
-        href = urljoin(url, link_el.get("href", ""))
-        t_str = _extract_clien_time(row)
-        like_el = row.select_one("div.list_symph span")
-        cmt_el = row.select_one("span.rSymph05")
-        content, imgs, detail_t = _fetch_detail_with_time(client, href, ["div.post_article"])
-        posts.append({
-            "id": make_post_id("clien_deal", href),
-            "source": "클리앙 알뜰구매",
-            "category": cat,
-            "title": title,
-            "url": href,
-            "author": "",
-            "time": t_str or detail_t,
-            "likes": like_el.get_text(strip=True) if like_el else "",
-            "comments": cmt_el.get_text(strip=True) if cmt_el else "",
-            "content": content,
-            "images": imgs,
-        })
-        if len(posts) >= limit:
-            break
-        time.sleep(0.15)
+    seen: set[str] = set()
+    for page in (0, 1):
+        url = f"https://www.clien.net/service/board/jirum?od=T31&category=0&po={page}"
+        resp = client.get(url)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "lxml")
+        for row in soup.select("div.list_item.symph_row"):
+            if "notice" in " ".join(row.get("class", [])):
+                continue
+            a = row.select_one("a.list_subject span.subject_fixed, span.list_subject a")
+            link_el = row.select_one("a.list_subject") or a
+            if not a or not link_el:
+                continue
+            title = a.get_text(strip=True)
+            if not title or is_noise_post(title):
+                continue
+            cat = _classify_deal(title)
+            if not cat:
+                continue
+            href = urljoin(url, link_el.get("href", ""))
+            if href in seen:
+                continue
+            seen.add(href)
+            t_str = _extract_clien_time(row)
+            like_el = row.select_one("div.list_symph span")
+            cmt_el = row.select_one("span.rSymph05")
+            content, imgs, detail_t = _fetch_detail_with_time(client, href, ["div.post_article"])
+            posts.append({
+                "id": make_post_id("clien_deal", href),
+                "source": "클리앙 알뜰구매",
+                "category": cat,
+                "title": title,
+                "url": href,
+                "author": "",
+                "time": t_str or detail_t,
+                "likes": like_el.get_text(strip=True) if like_el else "",
+                "comments": cmt_el.get_text(strip=True) if cmt_el else "",
+                "content": content,
+                "images": imgs,
+            })
+            if len(posts) >= limit:
+                return posts
+            time.sleep(0.15)
     return posts
 
 
@@ -207,7 +212,7 @@ def run() -> dict[str, Any]:
                     source_status[name] = f"error: {type(exc).__name__}"
 
     all_posts = fresh_posts + cached_posts
-    merged = merge_posts(all_posts, prev_by_source, max_total=120)
+    merged = merge_posts(all_posts, prev_by_source, max_total=350)
     payload = {
         "updated_at": now_kst_str(),
         "source_status": source_status,

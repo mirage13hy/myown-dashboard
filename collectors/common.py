@@ -155,6 +155,18 @@ def is_post_expired(post: dict[str, Any], max_age_hours: int = 36) -> bool:
 
 
 def save_json(filename: str, payload: dict[str, Any]) -> Path:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    out = DATA_DIR / filename
+
+    # 모든 소스가 일시 실패해 0건이 된 경우 기존 글 목록을 덮어쓰지 않고 보존
+    if "posts" in payload and len(payload["posts"]) == 0 and out.exists():
+        try:
+            old = json.loads(out.read_text(encoding="utf-8"))
+            if old.get("posts"):
+                payload["posts"] = old["posts"]
+        except Exception:
+            pass
+
     now_iso = now_kst().isoformat(timespec="seconds")
     for p in payload.get("posts", []):
         if p.get("time"):
@@ -162,8 +174,6 @@ def save_json(filename: str, payload: dict[str, Any]) -> Path:
         if not p.get("collected_at"):
             p["collected_at"] = now_iso
 
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    out = DATA_DIR / filename
     out.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # Netlify Blobs 무배포 갱신 (토큰이 설정된 경우 자동 업로드)
@@ -184,8 +194,8 @@ def save_json(filename: str, payload: dict[str, Any]) -> Path:
     return out
 
 
-def load_previous_posts(filename: str, max_age_hours: int = 36) -> dict[str, list[dict[str, Any]]]:
-    """수집 실패 시 직전 성공 데이터를 소스별로 보존하되, max_age_hours 지난 묵은 캐시는 자동 폐기합니다."""
+def load_previous_posts(filename: str, max_age_hours: int = 360) -> dict[str, list[dict[str, Any]]]:
+    """기존 JSON을 읽어 소스별로 반환하며, max_age_hours(기본 15일=360시간) 지난 글만 정리합니다."""
     path = DATA_DIR / filename
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
     if not path.exists():
@@ -201,12 +211,24 @@ def load_previous_posts(filename: str, max_age_hours: int = 36) -> dict[str, lis
     return grouped
 
 
+def load_previous_cross_topics(filename: str = "community_hot.json") -> list[dict[str, Any]]:
+    """직전 실행의 공동화제를 보존해 일시적 AI 미감지/오류 시 깜빡임을 방지합니다."""
+    path = DATA_DIR / filename
+    if not path.exists():
+        return []
+    try:
+        old = json.loads(path.read_text(encoding="utf-8"))
+        return old.get("cross_topics", [])
+    except Exception:
+        return []
+
+
 def merge_posts(
     new_posts: list[dict[str, Any]],
     prev_by_source: dict[str, list[dict[str, Any]]],
-    max_total: int = 120,
+    max_total: int = 400,
 ) -> list[dict[str, Any]]:
-    """새로 수집한 글을 앞에 두고 기존 글을 누적 유지(중복 제거, 최대 max_total개)합니다."""
+    """새로 수집한 글을 맨 위에 쌓고 기존 글을 최대 15일/max_total개까지 누적 유지합니다."""
     seen_urls: set[str] = set()
     merged: list[dict[str, Any]] = []
 
