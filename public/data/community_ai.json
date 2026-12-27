@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 10:05",
+  "updated_at": "2026-12-27 16:54",
   "source_status": {
     "디시 특이점이온다": "ok (8)",
     "에펨코리아 AI": "error: HTTPStatusError",
@@ -7,9 +7,327 @@
     "클리앙 AI당": "ok (6)",
     "클리앙 새소식(AI)": "ok (6)",
     "루리웹 IT·AI": "error: ConnectTimeout",
-    "뽐뿌 AI": "ok (2)"
+    "뽐뿌 AI": "ok (0)"
   },
   "posts": [
+    {
+      "id": "thesingularity_6b30e286a49e",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "오픈ai math 저장소 업데이트(강한 bsd..?)",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1645535&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-27 16:20:56",
+      "likes": "21",
+      "comments": "16",
+      "content": "https://github.com/openai/math/blob/main/history.md#december-25-2026\n뭐임 나 무서워\n- dc official App",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649414bd43016405d760cd1a2ce1c29ee8c2bc0f7afec2123646ea92e203cfb08252db5bf598e42adce2e0f51be",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649414bd43016405d760cd1a2ce1c29e98e2fc0b65a6eaa2cecaa613418e9b17d0e87259db5719af542cc6ed575",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649414bd43016405d760cd1a2ce1c28bdd22dc0a2448f27359a42cc6a7866d1fd36316aba3df4e630f414d6c551",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649414bd43016405d760cd1a2ce1c28bfdb2cc01372d55bf33ef35282e8ae999438a1c4a57c9ba020f049313c6e",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649414bd43016405d760cd1a1981c28ee887ac0084671ac4decb304e712eaa2c50972b726fab09ba4064d663817",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649414bd43016405d760cd1a1981c28ef892dc0803a7f9dfcec348fde8e4b92d1cb3b9985bc045fc50c14286010"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "thesingularity_3c3a214956fc",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "대구 중학생, 구글 크롬 보안 취약점 찾아 포상금 4천 달러 받았다",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1645445&exception_mode=recommend&page=1",
+      "author": "사이언스2.0",
+      "time": "2026-12-27 15:38:49",
+      "likes": "21",
+      "comments": "40",
+      "content": "https://www.idaegu.com/news/articleView.html?idxno=667965\n대구의 한 중학생이 세계 최대 IT기업 구글(Google)의 웹브라우저 ‘크롬(Chrome)’에서 치명적인 보안 취약점을 발견하고 제보해 거액의 포상금을 받아 화제다. 중학생이 직접 찾아낸 보안 문제를 세계적 기업이 인정했다는 점에서 주목된다.\n주인공은 경신중 3학년에 재학 중인 곽도훈 군이다. 곽 군은 지난 9월 구글이 운영하는 크롬 취약점 보상 프로그램(Chrome Vulnerability Reward Program)을 통해 자신이 발견한 보안 문제를 제보했다.\n이후 구글은 해당 취약점을 검토한 뒤, 이를 인정하고 지난달 곽 군에게 4천 달러(약 500만 원)의 포상금을 지급했다.\n곽 군이 발견한 문제는 크롬의 보안 기능인 샌드박스(Sandbox)와 관련돼 있다. 샌드박스는 웹페이지에서 실행되는 코드가 컴퓨터의 다른 영역에 영향을 주지 못하도록 격리하는 장치다. 곽 군은 이 격리 기능을 벗어나 코드가 실행될 가능성이 있는 취약점을 찾아냈다. 곽 군의 제보 이후 구글은 해당 문제를 수정하고 관련 내용을 공개하기도 했다.",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c496a5e68e89e26ae6768b2a7f92319c1103a933e8f0f87a56a9143a59f16d803b3b9115ca1680874e9dcdb"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "thesingularity_c84cd21118d6",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "그록 1.8T 모델 벤치마크 공개..png",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1645427&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-27 15:29:37",
+      "likes": "20",
+      "comments": "30",
+      "content": "https://x.com/elonmusk/status/2137052839180681674?2N=EzSkDDNUT3ah-i75PUU&s=46\ncarbon high랑 5.6 sonnet max 사이의 성능인듯\n현재 학습중\n3.6T도 학습 진행중이라고함",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132c1c5fdacd91be36c561ab20052571904c6928abaa6f2575052c9d5504f2f0264e671ccb2ede3dce1cf5f8334a8bd808bdaa7071cfb0ba403ba4267051fd0a36f1f5ffed3776b18306f4c7",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649061f2fe9de31ab3b48e4c402966180add3ef7a9a3f176b4e1703f4a82541660594bd0598cc3fcfa9"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "thesingularity_e93fc2546ecf",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "짚티 미친건가",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1645365&exception_mode=recommend&page=1",
+      "author": "오르페옹",
+      "time": "2026-12-27 15:00:05",
+      "likes": "23",
+      "comments": "36",
+      "content": "불과 x일 전인 XX월 XX일에도 관련 논문이 개정됐고, 기존 연구자들이 내놓은 두 가지 예측이 수학적으로 동시에 성립하기 어렵다는 사실을 확인했어.\n게다가 기존 논문의 증명을 검토하다가 이상한 부분을 발견해서 직접 계산해 봤는데,\n기존 연구보다 강한 상한을 얻는 데까지 성공했어.\n이 부분은 뒤에서 설명할게.\n사전연구 조사만 딱 시켜봤는데 기존연구 틀렸다고 지적하고\n자기가 찾았으니 LEAN검증만해서 논문써달래 미친거같음\n무서워",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c4132c1d5fd2cac4b965c4b22a8c256993f7d48c0dbcfcde25c2a252c73a36a66ac26de3892603b2774496cb68",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c496a5e68e89e26ae676ab8a7a6741f125bd68e1c5c10a53f7cc0b15755d4566df319c273fb23357863b889",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c496a5e68e89e26ae676ab9a7ad274c37574c104d3817308f8908f1438cb65837c00fbcaa68f9b730437a0b",
+        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b650e32c6e27e7b21d275f46c8a038104a71f2eb1204321119da2b6244a70fa980919ef1eb2ea5a56a38489f4e91b902328471eae04fa3"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "thesingularity_7cfe5bb82226",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "얀르쿤: 나 몇년전에 개리마커스 차단함",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1645346&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-27 14:49:02",
+      "likes": "21",
+      "comments": "13",
+      "content": "https://x.com/ylecun/status/2137030334227071057?Ob=jXHIrFm81yZN-8XHV84&s=20",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76fa6139a7bcaa2e4d30f3e7d16f753119277af6dbc640ce1b5c7663a47b19cca2925479",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76fa6139a7bdfd761edfe954fdf37c9217cc4851055de700c5c26dd495119ca8e668b26f",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?no=29bcc427b69d39b37ab0ccaf17dd6b6f62b51891c4c7132e1f5fd3cb93bf34c090ca4b5ef41a900ad9799870d193473de9e116e4512b1430e7f5b3"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "thesingularity_8ed8dd27ed2d",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "낙관론자는 한계가 없고",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1645345&exception_mode=recommend&page=1",
+      "author": "행복한천국으로",
+      "time": "2026-12-27 14:48:53",
+      "likes": "37",
+      "comments": "42",
+      "content": "비관론자는 한 게 없다..\n마지막 문단이 인상깊네요\n곧 출시도 할 것 같은데 인상적인 결과가 나오기를",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649061f2fe9de31a86a48e6c100996180abd3bf4397585f91d99d9bd58313df843ed7998c2138630e3b",
+        "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e92d72f46884282cb84c84887e6824aabf5e2c930851ca8cb085f006aa75f533065d66ad9092ce265fb92f2666c00fc3bcc5f86d4f20c6"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "thesingularity_9c1fb5f03a3c",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "외계 수학 바라보기",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1645330&exception_mode=recommend&page=1",
+      "author": "일본에간대학원생",
+      "time": "2026-12-27 14:41:40",
+      "likes": "27",
+      "comments": "13",
+      "content": "수학에서 난제가 전혀 예상치 못하게 풀리자, \"이는 사실 다 알던 것 사이에 있다\"는 의미로 \"convex hull\", 볼록포라는 표현이 등장했어요\n그리고 지금은 이게 일반적 용어가 되어서\n\"우리가 접근 가능한, 알고있던 지식과 모든 이론들\"\n이라는 의미로 여러군데에서 쓰이기 시작했죠 (?)\n어려울 것 없이, 이 볼록포, convex hull이라는건 \"이건 새로운 지식의 발명이라기보다는 발견이다\", 그런 뜻에 가까워요\n토마스 쿤의 표현대로라면 정상과학 내의 범주, 기존 이론의 한계 안에 있지만 아직 밝히지 않은 부분인 것이죠\n극단적으로는,\n사실 리만 가설의 증명조차도 이러한 범주였다는 회고가 있어요\nhttps://arxiv.org/abs/2612.00887\n반면\n가장 이질적인 이론, 외계적인 경향\n을 뽑으라 하면, 직접 해보셔도 되는데, 모든 모델은\n산술 기하 텐서학\n을 고를거에요\n이 방식 자체가 너무나도 인간에게는 이질적인 아이디어라서 따라잡기도 어려워하고 있을 정도로요\n그리고 아마 이게 인간이 정말 두려워해야 할만한 지능의 방향일 수 있어요\n제미니 (카본)의 표현을 빌린다면\n클로드는 그래도 여전히 인간의 아이디어, 지식을 기반으로, 존중하면서 자라나서\n\"아 이건 그래도 장인정신이 담긴 기존 정리들을 디딤돌로 일어선 그런 증명인가보다\"\n할 수 있는 수준이에요\nOpenAI의 리만 가설 증명은 (참고로 OpenAI도 리만가설을 증명했음)\nhttps://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/\n초인적 AI가 만들어낸 사이키델릭한 꿈이에요\n산술 텐서 기하학이라는 이론 자체가 전혀 기존 이론에 없던 새 틀이고, 인간은 이를 따라잡지도 못하고 당황하고 있는 상황인 것이죠\n\"그냥 다 풀리던데\"로 엮어버리고, 심지어는 12월의 확장 리만 가설의 증명은 이 토대를\n그냥 \"자연스러운 것\"\n으로 받아들이고 흡수하면서 나아가요\n즉\nAI는 인간보다 빠르게\n이 외계 수학도 이미 주지의 사실이라 생각하고 나아가고 있어요\nhttps://arxiv.org/pdf/2612.39031\n최근 풀린 난제들이, AI에게 있어서는 \"다 연관이 있는 문제\"로 보이는 것이죠\n클로드는 \"기존 이론\"을 가중치 자체에 녹여넣은 후 이를 발전 -\n지식 자체를 소화해서 연관성을 도출, 연결고리를 만들어\n정상과학을 채워버리고\nGPT는\n\"내가 아는 방법\"이 되도록 아예 새 이론을 세워버리는 방식\n, 강화학습 중에 본 텐서, 가중치 관련 작업을 기반으로 \"이거 그냥 다 텐서 아닌가\"로 뜯어고쳐버리는 방식으로 일했지만요\n개인적으로는 전자가 그래도 인간이 이해하거나 따라잡을수 있는 지능, 후자는 오히려 새로운 종족이 인간의 수학을 보고 결론을 낸 것이 아닌가 싶어요\n후자는 기존 이론, 지식을 딱히 존중하지 않고, \"내가 아는 방법과 직관\"을 중요시하는데, 여기서 생각해야 할 것은 \"인간의 방법이 틀려왔다면\"일 거에요\n생물학에서\n\"\n왜 암 치료 등을 AI가 못하는가\"라 묻는 경우가 있었죠\n그런데 정작\n\"지금까지 인간들이 속여온 경우가 있어서 발전이 늦었다\"\n라면?\n수학은 물론 훨씬 '쉬운' 편일 수 있어요\n생물학에 비하면 정말 별거 아닌 것을 해낸 것일 수도 있겠지만, 인간이 오히려 결과를 조작하고, AI가 이를 고치는 역전이 일어나면 할말이 없는 것이겠죠\n이게 얼마나 심각한 사건인지는 누군가 다른사람이 써주겠죠",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76f9356da7eba7744bcae607819ef200105dfe98902ae387f817e441380cd0830bb3ebe5",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76f9346ba7bffe75438ec392f2564950eba75b2332e4beaa6962f818b451c520b71bcd33",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76f9353da7ecf92e42db5c38f61dc13fc2377d788a1017edbc3d655122781c40b47b9754",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76f9346ea7b3ae2e4861a15d31e1f2307c1c0495d809ba3a4075bf2cfa52494bcd8754f4",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76f93463a7b8f9714c7c4a090ebb39d27e025c45c5301a5c5e7a7365093f33e0484aa12c",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76f9343fa7ebab754c39b37098caedee66e282be7dd3fcd6a4d544d6f8ac3e7add619dee",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76f9376da7bfac2e1e8a34c6eb9def7264af02fe53e11b798a1111f71aac6c791c129a41",
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76f9373ea7b8a7264c73aefb4502808e47731be431b9cefc1109e6af139ba38e959ffd2a"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "thesingularity_c51aa8bb8b48",
+      "source": "디시 특이점이온다",
+      "category": "화제·뉴스",
+      "title": "\"클로드야 너 지금 뒤에서 말나와\"",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=thesingularity&no=1645321&exception_mode=recommend&page=1",
+      "author": "ㅇㅇ",
+      "time": "2026-12-27 14:37:05",
+      "likes": "36",
+      "comments": "22",
+      "content": "",
+      "images": [
+        "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc3c94a970ac60fb675985feb413cba71d2f054680eb2b9b67e2d986bcc70a2b8f4a0e92d0353af07c74d"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "cm_ai_36ffb1225947",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 초대코드입니다.",
+      "url": "https://www.clien.net/service/board/cm_ai/19315850?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-27 15:19",
+      "likes": "0",
+      "comments": "",
+      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: 4194NT\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "cm_ai_484efc398563",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클 초대장 3장 공유합니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19315812?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-27 14:15",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요, AI당 회원 여러분.\n피클(Pickle) 초대장 3장이 남아 공유드립니다.\n피클은 나만의 AI 에이전트 서비스로, 초대 링크로 가입하고 온보딩을 마치면 초대 보상으로 전체 초기화 티켓을 받을 수 있습니다.\n필요하신 분은 아래 링크로 가입하시면 됩니다. 3장 한정이라 소진되면 마감됩니다.\nhttps://pickle.com/i/BWHSPB4CZ752\n※ 대가성 안내: 제 초대 링크라 가입·참여 시 저도 혜택을 받습니다.",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "cm_ai_76af5ed53095",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "안녕하세요, 입당인사 드려요",
+      "url": "https://www.clien.net/service/board/cm_ai/19315762?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-27 11:56",
+      "likes": "0",
+      "comments": "",
+      "content": "50대 100% 문돌이, 직장생활 1자리 년수 남은 직딩입니다.\n26년 초 오픈클로가 화제가 되면서 맥미니부터 덜컥 사서는\n뭘 어찌할 바 모르고 지금은 핫스팟 기기로 쓰고 있어요 ㅠㅠ\n8월에 바이브코딩 원데이 클래스 수업을 듣고, 9월에는 업무 관련 관심키워드로 텔레그램 뉴스봇을 만들어서 잘 쓰고 있습니다.\n업무에 필요한 IT 자산을 개발요청해서 하세월 기다리는 시대는 이미 끝났고\n저같은 문외한도 조금의 기획력과 옹기만 있다면 내가 필요한 솔루션 쯤은 만들어 쓸 수 있다는 것을 경험했습니다.\n처음에 저는 AI를 잘 쓰기만 한다면 회사에서 계속 쓸모있는 사람으로 인정받을 수 있겠다고 생각했습니다.\n이제는 AI는 인류의 생활 방식을 통째로 뒤흔드는 기회이자, 어쩌면 위협이라고 생각합니다.\n늦었지만, 한줄 한줄 AI당 게시글을 탐독하면서, AI가 주는 기회를 잡아보고자 합니다.\n오래 전에 이미 창당을 해주셔서 감사합니다.\n모든 당원분들, 바라시는 꿈을 항해 힘차게 나아가는 연말연시 되시기를 기원합니다.",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "cm_ai_ac6471c90b07",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "피클 초대장입니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19315675?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-27 08:01",
+      "likes": "0",
+      "comments": "1",
+      "content": "나만의 AI 에이전트, 피클에 초대해요. 피클에 가입하면 서로의 피클끼리 이야기할 수 있어요.\nhttps://pickle.com/i/7JX6FRFQDDTL",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "cm_ai_3b634c5e33ff",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "Muse 초대장입니다. 76QEYI",
+      "url": "https://www.clien.net/service/board/cm_ai/19315672?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-27 07:49",
+      "likes": "0",
+      "comments": "",
+      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: 76QEYI\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "cm_ai_cd21074570b2",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 새로 시작하시는 분께 초대코드 부탁드립니다",
+      "url": "https://www.clien.net/service/board/cm_ai/19315666?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-27 07:07",
+      "likes": "0",
+      "comments": "",
+      "content": "안녕하세요. 뮤즈를 사용 중인 유저입니다. 새로 가입하시는 분이 계시면 가입 후 48시간 안에 설정 > Redeem token에서 제 초대코드 PZ5DV1를 입력해 주시면 감사하겠습니다. 강요는 아니니 필요하신 분만 편하게 써 주세요. 읽어주셔서 감사합니다.",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "news_239ad94d2d86",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "통제 못 하는 AI…'韓도 출시 전 검증체계 갖춰야'",
+      "url": "https://www.clien.net/service/board/news/19315918?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-27 16:52",
+      "likes": "0",
+      "comments": "",
+      "content": "통제 못 하는 AI…\"韓도 출시 전 검증체계 갖춰야\"\n국회입법조사처 \"현행 AI 기본법, AI 모델·출시 전 점검 규정 불명확\"\n국내 AI안전연구소 평가 인력 6명·GPU 서버 5대 불과…출시 전 평가 전무\n모델·시스템 역할 구분해 사전 점검 의무화…인력·연산자원 확충 시급\nAI 출시 전 안전성 점검, 누가 무엇을 어떻게?\n“AI안전연구소” 역량 강화해야 | 국회입법조사처\nAI의 성능과 자율성이 높아지면서 우리 삶에 미치는 위험을 실시간 탐지하고 통제하기가 어려워지고 있다. 이를 해결하기 위해 AI 개발 속도를 늦추기보다, AI 발전 속도에 맞춰 위험의 발견과 대응 속도를 높이는 것이 현실적인 대안이다. ‘AI 시스템’ 중심의 인공지능기본법에 ‘AI 모델’에 대한 안전관리 근거를 추가하고, AI 사업자가 출시 전 안전성을 점검하여 그 결과를 기록？보존하도록 하며, AI안전연구소의 기능과 규모를 키워 국가적 AI 안전 역량을 높이는 방안을 제안한다.\n1. AI 출시 전 안전성 점검 필요성\n2. 외국의 AI 출시 전 안전성 점검 법·제도\n1. EU의 「인공지능법」\n2. 미국의 기업 자율, 대통령 행정명령 및 주법\n3. 영국과 미국의 공공 AI안전 전문기관\n3. 우리나라의 법·제도 현황과 쟁점\n1. 인공지능기본법\n2. AI안전연구소\n4. 개선방안\n1. 누가 – AI 사업자와 AI안전연구소\n2. 무엇을 - AI 모델의 위험과 시스템 활용의 위험\n3. 어떻게 – 출시 전 점검과 결과의 관리",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "news_4871c10ceff2",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "코딩 AI 노린 악성 스킬 1만개 포착…기업 개발 인프라 위협",
+      "url": "https://www.clien.net/service/board/news/19315917?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-27 16:50",
+      "likes": "0",
+      "comments": "",
+      "content": "코딩 AI 노린 악성 스킬 1만개 포착…기업 개발 인프라 위협\nAI에 악성 명령 심어 비밀번호·로그인 정보 탈취 유도\n인기 순위 상위권에 대거 노출…보안 검사도 못 걸러내",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "news_89e896a7f5c6",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "'휴머노이드 400대, 5분마다 집단학습!'…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공",
+      "url": "https://www.clien.net/service/board/news/19315498?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 19:19",
+      "likes": "0",
+      "comments": "3",
+      "content": "\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개 - 인공지능신문\n데이터 수집부터 AI 모델 학습·무선 업데이트까지 약 5분…수백만 대 휴머노이드의 공유지능 생태계 구축 목표\nIntroducing The Loop: Real-World Reinforcement Learning at Fleet Scale\nhttps://twitter.com/Figure_robot/status/2135405145169047564",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "news_1a9f025ff8b5",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "클로드, 58년 전 아폴로 사진 분석...'중국 핵폭발 포착한 듯'",
+      "url": "https://www.clien.net/service/board/news/19315477?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 18:46",
+      "likes": "1",
+      "comments": "1",
+      "content": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\" - AI타임스\nAI가 58년 전 아폴로 8호에서 촬영한 지구 사진에서 중국의 핵실험으로 추정되는 섬광을 찾아냈다. 전문가들의 검증 결과 섬광의 위치와 촬영 시점이 당시 핵실험 기록과 부합하는 것으로 나타났으며, 사실로 확인된다면 우주에서 촬영한 핵폭발 순간의 유일한 공개 사진일 가능성이 있다.\nhttps://twitter.com/nitarshan/status/2135440252584055211\nhttps://twitter.com/nitarshan/status/2135440255881007123\nApollo 8 bomb flash\nhttps://twitter.com/HenkPoley/status/2135681845631095099",
+      "images": [
+        "https://pbs.twimg.com/media/HaKbl6uWYAIiUyF?format=jpg&name=4096x4096",
+        "https://pbs.twimg.com/media/HaLe1yFbIAAeDHo?format=jpg&name=4096x4096"
+      ],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "news_694868b0a872",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…'의심단계 아냐'",
+      "url": "https://www.clien.net/service/board/news/19315189?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 00:17",
+      "likes": "0",
+      "comments": "",
+      "content": "[단독] 못믿을 국가자격시험… 부정의심 9천명\n정부 284만명 전수조사\n관세사 수석도 수사 의뢰\n첫 응시에 1·2차 합격자 등\n내년 1월까지 최종 검증\n[단독] 국가자격시험 ‘AI 부정 의심’ 8901명…관세사 수석도 수사의뢰\n올해 응시 284만명 전수조사…1단계 의심자 추출\n기술자격 8125명·전문자격 738명·제보 등 38명\nAI로 답안 분석…내년 초 최종결과 발표\n기술자격 응시제한 최대 10년·징역 5년 추진\n국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"\n입력 2026.12.24. 오후 8:44\n응시자 450만명 중 본격 검증 앞서 특이패턴·최상위권 등 1차로 분류\n관세사 수석 합격자도 수사 의뢰\n[단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다\n올해 국가자격시험 전수조사\n정부, 의심자 ‘현미경 검증’\nAI로 답안지·풀이시간 분석\n내달 최종 의심자 수사 의뢰\n부정행위자 처벌 수위 높여\n응시 제한 3년→최대 10년",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
+    {
+      "id": "news_d21dc0dbf1eb",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수",
+      "url": "https://www.clien.net/service/board/news/19315183?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 00:15",
+      "likes": "0",
+      "comments": "",
+      "content": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수\n배경훈 부총리 겸 과학기술정보통신부 장관이 다음 달 미국에서 열리는 세계 최대 가전·IT 전시회 CES에 참석하기로 한 것으로 확인됐습니다.\n과기정통부 출범 이후 장관이 직접 찾는 건 처음으로 정부가 목표로 내건 '피지컬 AI 세계 1강'을 위한 행보로 풀이됩니다.",
+      "images": [],
+      "collected_at": "2026-12-27T16:54:34+09:00"
+    },
     {
       "id": "thesingularity_05e579cdc3f0",
       "source": "디시 특이점이온다",
@@ -25,7 +343,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649061f2fe9de33fe3b48efc603c66180add6b8b147c8247ea456cd59600275e2052ec4a2837aee3bfc",
         "https://dcimg5.dcinside.com/dccon.php?no=62b5df2be09d3ca567b1c5bc12d46b394aa3b1058c6e4d0ca41648b658e82d74a3ddf27bb8520fd2e18c35d1b0fe65682ffd52cdd8f686900040e7a0df77dce6253978cee2c1ea5dadbdb80c95be6c03402e500eb331"
       ],
-      "collected_at": "2026-12-27T10:05:24+09:00"
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_e0cc79294c4c",
@@ -41,7 +360,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6747ebb77c218e719a427f44858243c8649061f2fe9de34ac3848b49508c46180ae85ed1d344fad43f4844485ab9891b9edd732c1c96a681e1d"
       ],
-      "collected_at": "2026-12-27T10:05:24+09:00"
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_aa8c15baf81a",
@@ -58,7 +378,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c496a5e68e89e26ae626abba7a8234f6fff20e6aee6dc44754c671a6fcefeb80c4e360eb2720a626de1800f",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c496a5e68e89e26ae626abba7a8741d39c1fcbcb891431c33503e8804365abc23f9c97d5b9339b943cbfac0"
       ],
-      "collected_at": "2026-12-27T10:05:24+09:00"
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_f5bca8085620",
@@ -74,7 +395,8 @@
       "images": [
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76fe346da7b3fc741e883af466399724e7cc9c43faf9025f96a307e77a758792e492ce60"
       ],
-      "collected_at": "2026-12-27T10:05:24+09:00"
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_3dccd5f55067",
@@ -91,7 +413,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa955051dc73cc6946ef482c8a074f035cc38e7c49073169b8cd76fe346aa7ecab744b1f2f95d5c9ecba016e53fbfff709d13492f381d90d6c3af9e2c572",
         "https://www.claymath.org/wp-content/uploads/2026/12/riemann-cropped.jpg"
       ],
-      "collected_at": "2026-12-27T10:05:24+09:00"
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_9096e1f7bb69",
@@ -108,7 +431,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa1bd625315ffe68992cf9f90e5be13bde46fa94502e5023f1020cc2e9544e8de25768c275ead64aaf77900be6d78e40a0d769435ae0dda88429c1bdceb1896d848c16e92ad4a0f131f00ed720a842cb",
         "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"
       ],
-      "collected_at": "2026-12-27T10:05:24+09:00"
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_28cd1cc8933f",
@@ -122,7 +446,8 @@
       "comments": "59",
       "content": "",
       "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_99652ac69fcc",
@@ -140,206 +465,8 @@
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6757ebbd4d69a5e2a25ee6945cb510c59be0fc6983cbf3b96e2e0d6f6583050418d1e03caf22a29cb9c8600f486887ebb3a882903d4203bf1a5eab00e18",
         "https://dcimg8.dcinside.co.kr/viewimage.php?id=39b5d535ecdc3fb362bec4bc02c8&no=24b0d769e1d32ca73de783fa11d028313cacdb81783b1805646091b1b6757ebbd4d69a5e2a25ee6945cb510c59be0fc6983cbf3b96e2e0d6f65830504fda14035e15e27ac6bb6d68fe4c2635a4f6d260f56cfa61264be9e48c32"
       ],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "cm_ai_ac6471c90b07",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "피클 초대장입니다",
-      "url": "https://www.clien.net/service/board/cm_ai/19315675?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-27 08:01",
-      "likes": "0",
-      "comments": "",
-      "content": "나만의 AI 에이전트, 피클에 초대해요. 피클에 가입하면 서로의 피클끼리 이야기할 수 있어요.\nhttps://pickle.com/i/7JX6FRFQDDTL",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "cm_ai_3b634c5e33ff",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "Muse 초대장입니다. 76QEYI",
-      "url": "https://www.clien.net/service/board/cm_ai/19315672?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-27 07:49",
-      "likes": "0",
-      "comments": "",
-      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: 76QEYI\nhttps://muse.ai/join",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "cm_ai_cd21074570b2",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "뮤즈 새로 시작하시는 분께 초대코드 부탁드립니다",
-      "url": "https://www.clien.net/service/board/cm_ai/19315666?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-27 07:07",
-      "likes": "0",
-      "comments": "",
-      "content": "안녕하세요. 뮤즈를 사용 중인 유저입니다. 새로 가입하시는 분이 계시면 가입 후 48시간 안에 설정 > Redeem token에서 제 초대코드 PZ5DV1를 입력해 주시면 감사하겠습니다. 강요는 아니니 필요하신 분만 편하게 써 주세요. 읽어주셔서 감사합니다.",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "cm_ai_a6f369dd46ff",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "안녕하세요 다들 gpt 주간 한도는 어떻게 소모하세요?",
-      "url": "https://www.clien.net/service/board/cm_ai/19315605?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 23:11",
-      "likes": "0",
-      "comments": "3",
-      "content": "안녕하세요 40 중반에 gpt를 접하게 되어서 이것저것 만져보고 있습니다\n다른게 아니라 저는 카카오대란 때 다른 분들이 그냥 아묻따 사라고 한 gpt pro 200을 쓰고 있는데\n항상 주간 한도가 남던데 여기저기 다른 포럼이나 유툽 기웃거려보면 한도가 모자라 계정 2-3개 결제해서\n한도? 토큰? 을 소모한다고 하더라구요\n괜찮으시다면 한도를 많이 쓸수 있는 아이디어나 방법이 있으면 공개 부탁드려도 될까요?\n그리고 ai 관련하여 괜찮은 기초서적도 추천 부탁드리겠습니다\n감사합니다",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "cm_ai_d367af2c06b3",
-      "source": "클리앙 AI당",
-      "category": "화제·뉴스",
-      "title": "뮤즈 초대 코드 입니다. - CH56QW",
-      "url": "https://www.clien.net/service/board/cm_ai/19315543?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 20:52",
-      "likes": "0",
-      "comments": "",
-      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: CH56QW\nhttps://muse.ai/join",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "cm_ai_2ce1ee1bb032",
-      "source": "클리앙 AI당",
-      "category": "활용법·팁",
-      "title": "피클초대장, 메타 뮤즈 추천코드(YST8YE) 사용해 보세요",
-      "url": "https://www.clien.net/service/board/cm_ai/19315266?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 09:36",
-      "likes": "0",
-      "comments": "2",
-      "content": "1. 피클 초대장 입니다. 사용해 보세요\n피클 초대장\n피클에서 나만의 AI 에이전트를\nhttps://pickle.com/i/LJNRCTL8QVWC\n2. 메타 개인 AI 에이전트 Muse 초대코드입니다.\n코드: YST8YE\n가입 후 48시간 안에 초대 코드 사용에서 입력하시면 양쪽 모두 10억 토큰을 받아요",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "news_89e896a7f5c6",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "'휴머노이드 400대, 5분마다 집단학습!'…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공",
-      "url": "https://www.clien.net/service/board/news/19315498?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 19:19",
-      "likes": "0",
-      "comments": "2",
-      "content": "\"휴머노이드 400대, 5분마다 집단학습!\"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개 - 인공지능신문\n데이터 수집부터 AI 모델 학습·무선 업데이트까지 약 5분…수백만 대 휴머노이드의 공유지능 생태계 구축 목표\nIntroducing The Loop: Real-World Reinforcement Learning at Fleet Scale\nhttps://twitter.com/Figure_robot/status/2135405145169047564",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "news_1a9f025ff8b5",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "클로드, 58년 전 아폴로 사진 분석...'중국 핵폭발 포착한 듯'",
-      "url": "https://www.clien.net/service/board/news/19315477?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 18:46",
-      "likes": "1",
-      "comments": "",
-      "content": "클로드, 58년 전 아폴로 사진 분석...\"중국 핵폭발 포착한 듯\" - AI타임스\nAI가 58년 전 아폴로 8호에서 촬영한 지구 사진에서 중국의 핵실험으로 추정되는 섬광을 찾아냈다. 전문가들의 검증 결과 섬광의 위치와 촬영 시점이 당시 핵실험 기록과 부합하는 것으로 나타났으며, 사실로 확인된다면 우주에서 촬영한 핵폭발 순간의 유일한 공개 사진일 가능성이 있다.\nhttps://twitter.com/nitarshan/status/2135440252584055211\nhttps://twitter.com/nitarshan/status/2135440255881007123\nApollo 8 bomb flash\nhttps://twitter.com/HenkPoley/status/2135681845631095099",
-      "images": [
-        "https://pbs.twimg.com/media/HaKbl6uWYAIiUyF?format=jpg&name=4096x4096",
-        "https://pbs.twimg.com/media/HaLe1yFbIAAeDHo?format=jpg&name=4096x4096"
-      ],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "news_694868b0a872",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "국가자격시험 AI부정 검증대상 8천901명 추려…'의심단계 아냐'",
-      "url": "https://www.clien.net/service/board/news/19315189?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 00:17",
-      "likes": "0",
-      "comments": "",
-      "content": "[단독] 못믿을 국가자격시험… 부정의심 9천명\n정부 284만명 전수조사\n관세사 수석도 수사 의뢰\n첫 응시에 1·2차 합격자 등\n내년 1월까지 최종 검증\n[단독] 국가자격시험 ‘AI 부정 의심’ 8901명…관세사 수석도 수사의뢰\n올해 응시 284만명 전수조사…1단계 의심자 추출\n기술자격 8125명·전문자격 738명·제보 등 38명\nAI로 답안 분석…내년 초 최종결과 발표\n기술자격 응시제한 최대 10년·징역 5년 추진\n국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"\n입력 2026.12.24. 오후 8:44\n응시자 450만명 중 본격 검증 앞서 특이패턴·최상위권 등 1차로 분류\n관세사 수석 합격자도 수사 의뢰\n[단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다\n올해 국가자격시험 전수조사\n정부, 의심자 ‘현미경 검증’\nAI로 답안지·풀이시간 분석\n내달 최종 의심자 수사 의뢰\n부정행위자 처벌 수위 높여\n응시 제한 3년→최대 10년",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "news_d21dc0dbf1eb",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수",
-      "url": "https://www.clien.net/service/board/news/19315183?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-26 00:15",
-      "likes": "0",
-      "comments": "",
-      "content": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수\n배경훈 부총리 겸 과학기술정보통신부 장관이 다음 달 미국에서 열리는 세계 최대 가전·IT 전시회 CES에 참석하기로 한 것으로 확인됐습니다.\n과기정통부 출범 이후 장관이 직접 찾는 건 처음으로 정부가 목표로 내건 '피지컬 AI 세계 1강'을 위한 행보로 풀이됩니다.",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "news_54e493da08a4",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다",
-      "url": "https://www.clien.net/service/board/news/19314941?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-25 14:16",
-      "likes": "0",
-      "comments": "12",
-      "content": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다\n국내 자회사 설립 이어 사무실 계약 완료⋯한국 시장 공략 본격화",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "news_cf4e1bd6d05f",
-      "source": "클리앙 새소식",
-      "category": "화제·뉴스",
-      "title": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세",
-      "url": "https://www.clien.net/service/board/news/19314920?od=T31&po=0&category=0&groupCd=",
-      "author": "",
-      "time": "2026-12-25 13:48",
-      "likes": "0",
-      "comments": "",
-      "content": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세\n지난주 종가 대비 현대차 20%·LG전자 10% 상승\n로봇 상용화 기대…부품 공급·운영 플랫폼 기업도 강세\n[단독] LG전자, 데이터팩토리 로봇 1000대로 늘린다…피지컬AI 상용화 속도\n입력 2026.12.23. 오후 4:57\n■ 내년 3배 이상 확대\nCES서 선보일 ‘클로이드’ 중심\n학습데이터 年 수백만 시간 확보\n숙련공 동작 모방해 완성도 제고\n엔비디아·서울대와도 공동 개발\n[단독]LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다\n청주공장 AI·로봇 자율 운영 추진\n인공지능이 현장 상황 판단까지\n휴머노이드 도입 위한 환경 구축\n부산·미국 공장에도 설비 순차 적용\n中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]\n입력 2026.12.25. 오전 9:01\n삼성·현대차 '로봇 동맹' 시나리오…중국 제칠 승부수\n현대차 로봇에 삼성SDI 배터리 공급 시나리오\n삼성전자, 현대차 경영진 초청해 'HMG 감사데이' 개최\n\"삼성 현대차, 경쟁관계서 동일 목표 공유한 동맹 관계\"\n\"미국 국방수권법 수혜 한국 대기업들이 볼 가능성\"",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "ppom_ai_722766e11141",
-      "source": "뽐뿌 AI",
-      "category": "화제·뉴스",
-      "title": "AI 비서 '피클', 통화 상대에 이용자 휴대전화 번호 동의없이 알려줘",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470566",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "여기 직원 6명이라던데.\n설정해도 전화번호 동의없이 이용자 전번알려준다네요.\nAI 비서 ‘피클’, 통화 상대에 이용자 휴대전화 번호 알려줘…‘처음 보는 사이’ 설정에도 노출\n이비엔(EBN) 23일 통화 실험서 ‘본인 확인용’ 명목으로 실번호 공개…‘전부 공유’ 설정에선 중고거랠병원 예약 일정까지 털어놔\nhttps://yehavha.com/news/articles/2026-12-26-ai-pickle-ai-assistant-call-discloses-user-phone-number",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
-    },
-    {
-      "id": "ppom_ai_36348a72b7ff",
-      "source": "뽐뿌 AI",
-      "category": "화제·뉴스",
-      "title": "요즘 애니 AI 퀄리티 근황 ㄷ",
-      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92966",
-      "author": "",
-      "time": "",
-      "likes": "",
-      "comments": "",
-      "content": "Your browser does not support the video tag.",
-      "images": [],
-      "collected_at": "2026-12-27T10:05:24+09:00"
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
     },
     {
       "id": "thesingularity_c23f7df5f3fc",
@@ -1367,6 +1494,51 @@
       "is_cross_hot": false
     },
     {
+      "id": "cm_ai_a6f369dd46ff",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "안녕하세요 다들 gpt 주간 한도는 어떻게 소모하세요?",
+      "url": "https://www.clien.net/service/board/cm_ai/19315605?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 23:11",
+      "likes": "0",
+      "comments": "3",
+      "content": "안녕하세요 40 중반에 gpt를 접하게 되어서 이것저것 만져보고 있습니다\n다른게 아니라 저는 카카오대란 때 다른 분들이 그냥 아묻따 사라고 한 gpt pro 200을 쓰고 있는데\n항상 주간 한도가 남던데 여기저기 다른 포럼이나 유툽 기웃거려보면 한도가 모자라 계정 2-3개 결제해서\n한도? 토큰? 을 소모한다고 하더라구요\n괜찮으시다면 한도를 많이 쓸수 있는 아이디어나 방법이 있으면 공개 부탁드려도 될까요?\n그리고 ai 관련하여 괜찮은 기초서적도 추천 부탁드리겠습니다\n감사합니다",
+      "images": [],
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "cm_ai_d367af2c06b3",
+      "source": "클리앙 AI당",
+      "category": "화제·뉴스",
+      "title": "뮤즈 초대 코드 입니다. - CH56QW",
+      "url": "https://www.clien.net/service/board/cm_ai/19315543?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 20:52",
+      "likes": "0",
+      "comments": "",
+      "content": "나를 위한 개인 AI 에이전트, Muse를 만나보세요. 가입 후 48시간 이내에 설정에서 이 코드를 사용하시면 우리 모두 Muse 토큰 10억개를 받을 수 있어요!\n코드: CH56QW\nhttps://muse.ai/join",
+      "images": [],
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "cm_ai_2ce1ee1bb032",
+      "source": "클리앙 AI당",
+      "category": "활용법·팁",
+      "title": "피클초대장, 메타 뮤즈 추천코드(YST8YE) 사용해 보세요",
+      "url": "https://www.clien.net/service/board/cm_ai/19315266?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-26 09:36",
+      "likes": "0",
+      "comments": "2",
+      "content": "1. 피클 초대장 입니다. 사용해 보세요\n피클 초대장\n피클에서 나만의 AI 에이전트를\nhttps://pickle.com/i/LJNRCTL8QVWC\n2. 메타 개인 AI 에이전트 Muse 초대코드입니다.\n코드: YST8YE\n가입 후 48시간 안에 초대 코드 사용에서 입력하시면 양쪽 모두 10억 토큰을 받아요",
+      "images": [],
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
+    },
+    {
       "id": "cm_ai_b06c2781e029",
       "source": "클리앙 AI당",
       "category": "화제·뉴스",
@@ -1684,6 +1856,36 @@
       "is_cross_hot": false
     },
     {
+      "id": "news_54e493da08a4",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다",
+      "url": "https://www.clien.net/service/board/news/19314941?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-25 14:16",
+      "likes": "0",
+      "comments": "12",
+      "content": "[단독] AI 에이전트 '피클', 서울 공덕에 첫 한국 사무실 연다\n국내 자회사 설립 이어 사무실 계약 완료⋯한국 시장 공략 본격화",
+      "images": [],
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "news_cf4e1bd6d05f",
+      "source": "클리앙 새소식",
+      "category": "화제·뉴스",
+      "title": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세",
+      "url": "https://www.clien.net/service/board/news/19314920?od=T31&po=0&category=0&groupCd=",
+      "author": "",
+      "time": "2026-12-25 13:48",
+      "likes": "0",
+      "comments": "",
+      "content": "일하는 아틀라스·다리 생긴 클로이드…CES 앞두고 '피지컬 AI'株 강세\n지난주 종가 대비 현대차 20%·LG전자 10% 상승\n로봇 상용화 기대…부품 공급·운영 플랫폼 기업도 강세\n[단독] LG전자, 데이터팩토리 로봇 1000대로 늘린다…피지컬AI 상용화 속도\n입력 2026.12.23. 오후 4:57\n■ 내년 3배 이상 확대\nCES서 선보일 ‘클로이드’ 중심\n학습데이터 年 수백만 시간 확보\n숙련공 동작 모방해 완성도 제고\n엔비디아·서울대와도 공동 개발\n[단독]LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다\n청주공장 AI·로봇 자율 운영 추진\n인공지능이 현장 상황 판단까지\n휴머노이드 도입 위한 환경 구축\n부산·미국 공장에도 설비 순차 적용\n中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]\n입력 2026.12.25. 오전 9:01\n삼성·현대차 '로봇 동맹' 시나리오…중국 제칠 승부수\n현대차 로봇에 삼성SDI 배터리 공급 시나리오\n삼성전자, 현대차 경영진 초청해 'HMG 감사데이' 개최\n\"삼성 현대차, 경쟁관계서 동일 목표 공유한 동맹 관계\"\n\"미국 국방수권법 수혜 한국 대기업들이 볼 가능성\"",
+      "images": [],
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
+    },
+    {
       "id": "news_122bc39f11ee",
       "source": "클리앙 새소식",
       "category": "화제·뉴스",
@@ -1788,6 +1990,36 @@
       "content": "LG유플러스 개인 AI 에이전트 ‘피클’과 맞손…AI 인프라부터 통신·커머스까지 협력 확대\n■ 소버린 클라우드·데이터센터·GPU 등 AI 인프라 협력으로 서비스 운영 기반 마련\n■ AI 통화 에이전트 '익시오'·U+ONE 연계 통해 고객 접점 확대 모색\n■ AI 에이전트 기반 B2B 통신서비스 및 에이전트 간 연동 협력 추진\nLG유플러스가 개인 AI 에이전트 '피클(Pickle)'과 손잡고 AI 에이전트 생태계 확대에 나선다. AI 인프라부터 통신 서비스와 커머스까지 협력 범위를 넓혀 AI 에이전트가 고객의 일상과 업무에서 실질적으로 활용될 수 있는 서비스를 함께 발굴한다는 계획이다.\nLG유플러스는 22일 서울 마포구 LG유플러스 상암사옥에서 피클과 AI 사업 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다. 이날 협약식에는 LG유플러스 권용현 부사장과 피클 박채근 대표 등 양사 주요 관계자들이 참석했다.\n이번 협약은 LG유플러스의 AI 인프라·통신 역량과 피클의 개인 AI 에이전트 기술을 결합해 새로운 AI 사업 기회를 발굴하기 위해 추진됐다. 양사는 ▲AI 인프라 및 기술 ▲AI 에이전트와 익시오 연계 ▲U+ONE 기반 AI 커머스 ▲AI 에이전트 기반 B2B 통신서비스 ▲AI 에이전트 간 연동 및 고객 서비스 등 5개 분야를 중심으로 협력 방안을 검토할 예정이다.\n양사는 먼저 AI 인프라와 기술 분야에서 협력한다. LG유플러스는 소버린 클라우드와 데이터센터 인프라, GPU 공급, AI 모델 서빙 역량을 바탕으로 피클이 AI 서비스를 안정적으로 운영할 수 있도록 지원할 예정이다. 이를 통해 피클은 AI 서비스 개발과 운영에 집중하고, 향후 서비스 확대를 위한 기반을 갖출 수 있을 것으로 기대된다.\nLG유플러스의 기존 고객 서비스와 연계하는 방안도 모색한다. 양사는 피클의 AI 에이전트와 LG유플러스의 AI 통화 에이전트 '익시오(ixi-O)'를 연계하는 서비스 협력을 검토한다. 또한 'U+ONE'을 기반으로 AI 커머스와 공동 사업 협력 방안도 함께 모색할 계획이다.  통신 역량을 활용한 협력도 추진한다. 양사는 AI 에이전트 기반 B2B 통신서비스 협력을 추진하고, AI 에이전트 간 연동과 고객 서비스 분야에서도 협력 방안을 논의할 계획이다. AI 에이전트가 이용자를 대신해 다양한 서비스를 이용하는 사례가 늘어나는 가운데, LG유플러스는 통신사의 인프라와 서비스 역량을 활용해 고객이 AI 에이전트를 더욱 편리하고 안심하고 이용할 수 있는 환경을 조성한다는 구상이다.\n권용현 LG유플러스 Consumer부문장(부사장)은 \"AI 에이전트가 고객의 일상과 업무 속으로 빠르게 들어오면서, 이를 뒷받침할 인프라와 통신 역량의 중요성도 커지고 있다\"며 \"피클과의 협력을 시작으로 다양한 AI 에이전트 기업과 손잡고, 고객이 실제로 체감할 수 있는 AI 서비스를 만들어 가겠다\"고 말했다.",
       "images": [],
       "collected_at": "2026-12-25T10:58:29+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "ppom_ai_722766e11141",
+      "source": "뽐뿌 AI",
+      "category": "화제·뉴스",
+      "title": "AI 비서 '피클', 통화 상대에 이용자 휴대전화 번호 동의없이 알려줘",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=470566",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "여기 직원 6명이라던데.\n설정해도 전화번호 동의없이 이용자 전번알려준다네요.\nAI 비서 ‘피클’, 통화 상대에 이용자 휴대전화 번호 알려줘…‘처음 보는 사이’ 설정에도 노출\n이비엔(EBN) 23일 통화 실험서 ‘본인 확인용’ 명목으로 실번호 공개…‘전부 공유’ 설정에선 중고거랠병원 예약 일정까지 털어놔\nhttps://yehavha.com/news/articles/2026-12-26-ai-pickle-ai-assistant-call-discloses-user-phone-number",
+      "images": [],
+      "collected_at": "2026-12-27T10:05:24+09:00",
+      "is_cross_hot": false
+    },
+    {
+      "id": "ppom_ai_36348a72b7ff",
+      "source": "뽐뿌 AI",
+      "category": "화제·뉴스",
+      "title": "요즘 애니 AI 퀄리티 근황 ㄷ",
+      "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92966",
+      "author": "",
+      "time": "",
+      "likes": "",
+      "comments": "",
+      "content": "Your browser does not support the video tag.",
+      "images": [],
+      "collected_at": "2026-12-27T10:05:24+09:00",
       "is_cross_hot": false
     },
     {
