@@ -1,0 +1,286 @@
+{
+  "updated_at": "2026-12-31 09:51 KST",
+  "env_label": "키움 모의투자 (모니터링 DRY-RUN)",
+  "active_config": {
+    "mode": "hybrid",
+    "total_budget_krw": 5000000,
+    "etf_ratio_pct": 60,
+    "intraday_ratio_pct": 40,
+    "etf_budget_krw": 3000000,
+    "intraday_budget_krw": 2000000,
+    "auto_execute": false,
+    "monitor_start_kst": "08:55",
+    "trade_start_kst": "09:00",
+    "eod_etf_time_kst": "15:10",
+    "eod_flatten_kst": "15:15",
+    "updated_at": ""
+  },
+  "market": {
+    "regime": "BEAR",
+    "kospi_dd_pct": -43.17
+  },
+  "account": {
+    "cash_krw": 27910675.0,
+    "holdings_krw": 2101745.0,
+    "total_krw": 30012420.0,
+    "holdings_count": 3
+  },
+  "holdings": [
+    {
+      "symbol": "244580",
+      "name": "KODEX 바이오",
+      "quantity": 104,
+      "avg_price": 8658.0,
+      "cur_price": 8870.0,
+      "value_krw": 922480.0,
+      "pnl_pct": 2.45
+    },
+    {
+      "symbol": "261240",
+      "name": "KODEX 미국달러선물",
+      "quantity": 29,
+      "avg_price": 13610.0,
+      "cur_price": 13610.0,
+      "value_krw": 394690.0,
+      "pnl_pct": 0.0
+    },
+    {
+      "symbol": "305080",
+      "name": "TIGER 미국채10년선물",
+      "quantity": 68,
+      "avg_price": 11572.0,
+      "cur_price": 11572.0,
+      "value_krw": 786896.0,
+      "pnl_pct": 0.0
+    }
+  ],
+  "intraday_status": {
+    "mode": "NORMAL",
+    "reason": "기본 모드(비중 45%, 손절 -2.0% / 익절 +3.5%, 품질 65점+)",
+    "realized_pnl_krw": 0.0,
+    "profit_cushion_krw": 0.0,
+    "stop_loss_pct": -2.0,
+    "take_profit_pct": 3.5,
+    "trades_today": 0,
+    "open_intraday_count": 0
+  },
+  "intraday_replay": {
+    "days_tested": 12,
+    "total_return_pct": 2.26,
+    "win_rate_pct": 66.7,
+    "profit_factor": 2.97,
+    "by_pattern": {
+      "ORB": {
+        "trades": 1,
+        "win_rate_pct": 0.0,
+        "avg_pnl_pct": -0.96,
+        "total_pnl_krw": -10710.0
+      },
+      "U_SHAPE": {
+        "trades": 8,
+        "win_rate_pct": 75.0,
+        "avg_pnl_pct": 0.76,
+        "total_pnl_krw": 67109.0
+      }
+    },
+    "recent_replay_trades": [
+      {
+        "date": "2026-12-30",
+        "entry_time": "12:20",
+        "exit_time": "15:15",
+        "symbol": "229200",
+        "name": "KODEX 코스닥150",
+        "asset_type": "etf",
+        "pattern": "U_SHAPE",
+        "risk_mode": "NORMAL",
+        "quantity": 91,
+        "entry_price": 12490.7,
+        "exit_price": 12566.2,
+        "pnl_krw": 6525.0,
+        "pnl_pct": 0.57,
+        "costs_krw": 342.0,
+        "exit_reason": "EOD_FLATTEN",
+        "entry_reason": "U자형 재돌파(넥라인 12,460원, 눌림 -1.8%, 거래량 2.2배, 품질 81점)"
+      },
+      {
+        "date": "2026-12-30",
+        "entry_time": "11:30",
+        "exit_time": "15:15",
+        "symbol": "244580",
+        "name": "KODEX 바이오",
+        "asset_type": "etf",
+        "pattern": "U_SHAPE",
+        "risk_mode": "NORMAL",
+        "quantity": 130,
+        "entry_price": 8786.1,
+        "exit_price": 8863.8,
+        "pnl_krw": 9750.0,
+        "pnl_pct": 0.85,
+        "costs_krw": 344.0,
+        "exit_reason": "EOD_FLATTEN",
+        "entry_reason": "U자형 재돌파(넥라인 8,730원, 눌림 -1.7%, 거래량 1.9배, 품질 86점)"
+      },
+      {
+        "date": "2026-12-29",
+        "entry_time": "13:45",
+        "exit_time": "15:15",
+        "symbol": "086520",
+        "name": "에코프로",
+        "asset_type": "stock",
+        "pattern": "U_SHAPE",
+        "risk_mode": "HOUSE_MONEY",
+        "quantity": 15,
+        "entry_price": 72550.8,
+        "exit_price": 73348.6,
+        "pnl_krw": 9659.0,
+        "pnl_pct": 0.89,
+        "costs_krw": 2309.0,
+        "exit_reason": "EOD_FLATTEN",
+        "entry_reason": "U자형 재돌파(넥라인 72,200원, 눌림 -1.7%, 거래량 5.2배, 품질 84점)"
+      },
+      {
+        "date": "2026-12-29",
+        "entry_time": "10:00",
+        "exit_time": "15:15",
+        "symbol": "010140",
+        "name": "삼성중공업",
+        "asset_type": "stock",
+        "pattern": "U_SHAPE",
+        "risk_mode": "NORMAL",
+        "quantity": 71,
+        "entry_price": 15480.8,
+        "exit_price": 15848.9,
+        "pnl_krw": 23774.0,
+        "pnl_pct": 2.16,
+        "costs_krw": 2359.0,
+        "exit_reason": "EOD_FLATTEN",
+        "entry_reason": "U자형 재돌파(넥라인 15,470원, 눌림 -1.6%, 거래량 2.4배, 품질 90점)"
+      },
+      {
+        "date": "2026-12-29",
+        "entry_time": "10:05",
+        "exit_time": "13:25",
+        "symbol": "064350",
+        "name": "현대로템",
+        "asset_type": "stock",
+        "pattern": "U_SHAPE",
+        "risk_mode": "NORMAL",
+        "quantity": 15,
+        "entry_price": 73151.2,
+        "exit_price": 75658.5,
+        "pnl_krw": 35232.0,
+        "pnl_pct": 3.21,
+        "costs_krw": 2378.0,
+        "exit_reason": "TAKE_PROFIT",
+        "entry_reason": "U자형 재돌파(넥라인 73,000원, 눌림 -2.2%, 거래량 2.0배, 품질 88점)"
+      },
+      {
+        "date": "2026-12-24",
+        "entry_time": "14:20",
+        "exit_time": "15:15",
+        "symbol": "005930",
+        "name": "삼성전자",
+        "asset_type": "stock",
+        "pattern": "U_SHAPE",
+        "risk_mode": "NORMAL",
+        "quantity": 6,
+        "entry_price": 184929.4,
+        "exit_price": 184470.8,
+        "pnl_krw": -5076.0,
+        "pnl_pct": -0.46,
+        "costs_krw": 2325.0,
+        "exit_reason": "EOD_FLATTEN",
+        "entry_reason": "U자형 재돌파(넥라인 184,400원, 눌림 -1.5%, 거래량 5.9배, 품질 89점)"
+      },
+      {
+        "date": "2026-12-24",
+        "entry_time": "09:15",
+        "exit_time": "15:15",
+        "symbol": "091180",
+        "name": "KODEX 자동차",
+        "asset_type": "etf",
+        "pattern": "ORB",
+        "risk_mode": "NORMAL",
+        "quantity": 42,
+        "entry_price": 26588.6,
+        "exit_price": 26341.5,
+        "pnl_krw": -10710.0,
+        "pnl_pct": -0.96,
+        "costs_krw": 333.0,
+        "exit_reason": "EOD_FLATTEN",
+        "entry_reason": "장초반 15분 ORB+VWAP 돌파(기준 26,410원, 거래량 3.7배, 품질 80점)"
+      },
+      {
+        "date": "2026-12-21",
+        "entry_time": "11:45",
+        "exit_time": "15:15",
+        "symbol": "010140",
+        "name": "삼성중공업",
+        "asset_type": "stock",
+        "pattern": "U_SHAPE",
+        "risk_mode": "NORMAL",
+        "quantity": 69,
+        "entry_price": 16141.3,
+        "exit_price": 15988.8,
+        "pnl_krw": -12840.0,
+        "pnl_pct": -1.15,
+        "costs_krw": 2318.0,
+        "exit_reason": "EOD_FLATTEN",
+        "entry_reason": "U자형 재돌파(넥라인 16,100원, 눌림 -2.0%, 거래량 2.2배, 품질 91점)"
+      }
+    ]
+  },
+  "benchmarks": {
+    "core_5m_etf": {
+      "label": "본진 500만 ETF 원칙매매 (5년)",
+      "return_pct": 69.65,
+      "cagr_pct": 10.61,
+      "mdd_pct": -15.02,
+      "tax_krw": 0
+    },
+    "etf_breakout": {
+      "label": "국내 ETF 0%세금 돌파 스윙 (5년)",
+      "return_pct": 53.3,
+      "cagr_pct": 8.49,
+      "mdd_pct": -7.67,
+      "win_rate_pct": 55.1
+    }
+  },
+  "equity_history": [
+    {
+      "date": "2026-12-31",
+      "total_krw": 30012420.0,
+      "cash_krw": 27910675.0,
+      "holdings_krw": 2101745.0,
+      "mode": "hybrid",
+      "regime": "BEAR"
+    }
+  ],
+  "recent_trades": [
+    {
+      "date": "2026-12-31",
+      "time": "09:51",
+      "leg": "ETF_CORE",
+      "side": "SELL",
+      "symbol": "244580",
+      "name": "KODEX 바이오",
+      "quantity": 18,
+      "price": 8665.0,
+      "reason": "[DRY-RUN] [BEAR] 레짐 방어 축소 (위험자산 상한 25% 준수)"
+    }
+  ],
+  "daily_journal": [
+    {
+      "id": "2026-12-31-once",
+      "date": "2026-12-31",
+      "time": "09:51",
+      "mode": "hybrid",
+      "mode_label": "혼합형(ETF+돌파)",
+      "regime": "BEAR",
+      "risk_mode": "NORMAL",
+      "orders_count": 1,
+      "total_krw": 30012420.0,
+      "summary": "[혼합형(ETF+돌파)] KOSPI BEAR | 보유 3종목 | 금일 실행 1건 | 장중리스크 NORMAL"
+    }
+  ]
+}

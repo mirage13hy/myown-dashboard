@@ -45,6 +45,10 @@ function initPinGate() {
   return false;
 }
 
+const TRADING_CONFIG_KEY = "myown_dash_trading_cfg_v1";
+const TRADING_GH_TOKEN_KEY = "myown_dash_trading_gh_token_v1";
+const TRADING_REPO = "mirage13hy/myown-dashboard";
+
 const state = {
   tab: "hot",
   filter: "all",
@@ -55,6 +59,8 @@ const state = {
   gamesData: { updated_at: "", posts: [], source_status: {} },
   redditData: { updated_at: "", posts: [], source_status: {} },
   economyData: { updated_at: "", markets: [], market_brief: "", videos: [] },
+  tradingData: { updated_at: "", env_label: "키움 모의투자", active_config: null, market: {}, account: {}, holdings: [], intraday_status: {}, intraday_replay: {}, benchmarks: {}, equity_history: [], recent_trades: [], daily_journal: [] },
+  tradingConfig: { mode: "hybrid", total_budget_krw: 5000000, etf_ratio_pct: 60, intraday_ratio_pct: 40, auto_execute: false, monitor_start_kst: "08:55", trade_start_kst: "09:00", eod_etf_time_kst: "15:10", eod_flatten_kst: "15:15", updated_at: "" },
   scraps: [],
   scrollY: 0,
   currentPostId: null,
@@ -68,6 +74,7 @@ const els = {
   filterBar: document.getElementById("filterBar"),
   crossTopicSection: document.getElementById("crossTopicSection"),
   marketSection: document.getElementById("marketSection"),
+  tradingSection: document.getElementById("tradingSection"),
   postList: document.getElementById("postList"),
   backBtn: document.getElementById("backBtn"),
   detailStarBtn: document.getElementById("detailStarBtn"),
@@ -248,13 +255,15 @@ async function fetchDataset(name, fallback) {
 }
 
 async function loadAllData() {
-  const [hot, ai, deals, games, reddit, econ] = await Promise.all([
+  const [hot, ai, deals, games, reddit, econ, trading, tradingCfg] = await Promise.all([
     fetchDataset("community_hot", state.hotData),
     fetchDataset("community_ai", state.aiData),
     fetchDataset("deals", state.dealsData),
     fetchDataset("games", state.gamesData),
     fetchDataset("reddit", state.redditData),
     fetchDataset("economy_briefing", state.economyData),
+    fetchDataset("trading", state.tradingData),
+    fetchDataset("trading_config", state.tradingConfig),
     loadScraps(),
   ]);
   state.hotData = hot;
@@ -263,6 +272,13 @@ async function loadAllData() {
   state.gamesData = games;
   state.redditData = reddit;
   state.economyData = econ;
+  state.tradingData = trading;
+  try {
+    const localCfg = JSON.parse(localStorage.getItem(TRADING_CONFIG_KEY) || "null");
+    state.tradingConfig = { ...state.tradingConfig, ...(tradingCfg || {}), ...(localCfg || {}) };
+  } catch {
+    state.tradingConfig = { ...state.tradingConfig, ...(tradingCfg || {}) };
+  }
   render();
 }
 
@@ -292,6 +308,11 @@ function findPostById(id) {
 }
 
 function renderFilters() {
+  if (state.tab === "trading") {
+    els.filterBar.classList.add("hidden");
+    els.filterBar.innerHTML = "";
+    return;
+  }
   if (state.tab === "scraps") {
     els.filterBar.classList.remove("hidden");
     const synced = Boolean(getGistConfig()?.token);
@@ -408,6 +429,306 @@ function renderMarkets() {
   `;
 }
 
+function fmtKrw(v) {
+  const n = Math.round(Number(v || 0));
+  return n.toLocaleString("ko-KR") + "원";
+}
+
+function fmtSignedPct(v) {
+  const n = Number(v || 0);
+  return (n > 0 ? "+" : "") + n.toFixed(2) + "%";
+}
+
+async function syncTradingConfigToCloud(cfg) {
+  localStorage.setItem(TRADING_CONFIG_KEY, JSON.stringify(cfg));
+  let token = localStorage.getItem(TRADING_GH_TOKEN_KEY) || getGistConfig()?.token || "";
+  if (!token) {
+    const input = window.prompt(
+      "클라우드 자동매매 설정을 GitHub에 반영할 Personal Access Token(repo 권한)을 입력하세요.\n(취소/빈값이면 이 기기 브라우저에만 임시 저장됩니다)",
+      ""
+    );
+    if (input && input.trim()) {
+      token = input.trim();
+      localStorage.setItem(TRADING_GH_TOKEN_KEY, token);
+    }
+  }
+  if (!token) {
+    return { synced: false, msg: "이 브라우저에 저장됨 (GitHub 토큰 입력 시 클라우드 즉시 반영)" };
+  }
+
+  try {
+    const apiUrl = `https://api.github.com/repos/${TRADING_REPO}/contents/public/data/trading_config.json`;
+    const headers = {
+      Authorization: `Bearer ${token}`,
+      Accept: "application/vnd.github+json",
+      "Content-Type": "application/json",
+    };
+    let sha = undefined;
+    const getRes = await fetch(apiUrl, { headers });
+    if (getRes.ok) {
+      const meta = await getRes.json();
+      sha = meta.sha;
+    }
+    const jsonStr = JSON.stringify(cfg, null, 2);
+    const bytes = new TextEncoder().encode(jsonStr);
+    let bin = "";
+    bytes.forEach((b) => { bin += String.fromCharCode(b); });
+    const body = {
+      message: `chore(trading): switch mode to ${cfg.mode} (${cfg.etf_ratio_pct}/${cfg.intraday_ratio_pct})`,
+      content: btoa(bin),
+      branch: "main",
+      ...(sha ? { sha } : {}),
+    };
+    const putRes = await fetch(apiUrl, { method: "PUT", headers, body: JSON.stringify(body) });
+    if (!putRes.ok) {
+      return { synced: false, msg: `GitHub 반영 실패 (HTTP ${putRes.status}) — 토큰의 repo 쓰기 권한을 확인하세요.` };
+    }
+    return { synced: true, msg: "✓ GitHub 클라우드에 저장 완료! 다음 자동실행(08:55~15:20)부터 즉시 반영됩니다." };
+  } catch (err) {
+    return { synced: false, msg: `클라우드 저장 오류: ${err.message}` };
+  }
+}
+
+function renderTrading() {
+  if (!els.tradingSection) return;
+  if (state.tab !== "trading") {
+    els.tradingSection.classList.add("hidden");
+    els.tradingSection.innerHTML = "";
+    return;
+  }
+  els.tradingSection.classList.remove("hidden");
+
+  const cfg = state.tradingConfig;
+  const td = state.tradingData || {};
+  const acc = td.account || {};
+  const mkt = td.market || {};
+  const intra = td.intraday_status || {};
+  const replay = td.intraday_replay || {};
+  const holdings = td.holdings || [];
+  const journal = td.daily_journal || [];
+  const trades = td.recent_trades || [];
+
+  const totalBudget = Number(cfg.total_budget_krw || 5000000);
+  const etfPct = cfg.mode === "etf_stable" ? 100 : cfg.mode === "intraday_alpha" ? 0 : Number(cfg.etf_ratio_pct || 60);
+  const intraPct = 100 - etfPct;
+  const etfAmt = Math.round((totalBudget * etfPct) / 100);
+  const intraAmt = Math.round((totalBudget * intraPct) / 100);
+
+  const regimeCls = mkt.regime === "BULL" ? "ok" : mkt.regime === "BEAR" ? "danger" : "warn";
+  const riskCls = intra.mode === "HOUSE_MONEY" ? "ok" : intra.mode === "LOCKED" ? "danger" : intra.mode === "CAUTIOUS" ? "warn" : "info";
+  const hasToken = Boolean(localStorage.getItem(TRADING_GH_TOKEN_KEY) || getGistConfig()?.token);
+
+  const holdingsRows = holdings.length
+    ? holdings
+        .map((h) => {
+          const pnlCls = Number(h.pnl_pct) > 0 ? "tr-up" : Number(h.pnl_pct) < 0 ? "tr-down" : "";
+          return `
+            <tr>
+              <td><strong>${esc(h.name)}</strong> <span style="color:var(--text-muted)">${esc(h.symbol)}</span></td>
+              <td class="num">${esc(h.quantity)}주</td>
+              <td class="num">${fmtKrw(h.avg_price)}</td>
+              <td class="num">${fmtKrw(h.value_krw)}</td>
+              <td class="num ${pnlCls}">${fmtSignedPct(h.pnl_pct)}</td>
+            </tr>`;
+        })
+        .join("")
+    : `<tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:16px">보유 종목 없음 (현금 대기 중)</td></tr>`;
+
+  const replayTrades = replay.recent_replay_trades || [];
+  const replayRows = replayTrades.length
+    ? replayTrades
+        .map((t) => {
+          const cls = Number(t.pnl_krw) >= 0 ? "tr-up" : "tr-down";
+          return `
+            <tr>
+              <td>${esc(t.date)} ${esc(t.entry_time)}→${esc(t.exit_time)}</td>
+              <td>${esc(t.name)}</td>
+              <td><span class="tr-badge ${t.pattern === "U_SHAPE" ? "ok" : "info"}">${esc(t.pattern)}</span></td>
+              <td><span class="tr-badge">${esc(t.risk_mode)}</span></td>
+              <td class="num ${cls}">${fmtSignedPct(t.pnl_pct)} (${Number(t.pnl_krw) >= 0 ? "+" : ""}${fmtKrw(t.pnl_krw)})</td>
+            </tr>`;
+        })
+        .join("")
+    : `<tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:14px">리플레이 데이터 대기 중</td></tr>`;
+
+  const journalHtml = journal.length
+    ? journal
+        .map(
+          (j) => `
+          <div class="tr-journal-item">
+            <div class="tr-journal-top">
+              <span><strong>${esc(j.date)} ${esc(j.time || "")}</strong> · ${esc(j.mode_label || j.mode)}</span>
+              <span>KOSPI <strong>${esc(j.regime)}</strong> · 리스크 <strong>${esc(j.risk_mode || "NORMAL")}</strong> · 총액 ${fmtKrw(j.total_krw)}</span>
+            </div>
+            <div class="tr-journal-body">${esc(j.summary)}</div>
+          </div>`
+        )
+        .join("")
+    : `<div class="empty-state">누적된 일일 매매일지가 아직 없습니다.</div>`;
+
+  const liveTradeRows = trades.length
+    ? trades
+        .slice(0, 15)
+        .map(
+          (t) => `
+          <tr>
+            <td>${esc(t.date)} ${esc(t.time || "")}</td>
+            <td><span class="tr-badge ${t.side === "BUY" ? "danger" : "info"}">${esc(t.side)}</span></td>
+            <td>${esc(t.name)}</td>
+            <td class="num">${esc(t.quantity)}주</td>
+            <td class="num">${fmtKrw(t.price)}</td>
+            <td style="color:var(--text-muted)">${esc(t.reason)}</td>
+          </tr>`
+        )
+        .join("")
+    : `<tr><td colspan="6" style="text-align:center;color:var(--text-muted);padding:14px">최근 자동 실행 체결 내역 없음 (장중 09:00~15:15 자동 기록)</td></tr>`;
+
+  els.tradingSection.innerHTML = `
+    <!-- 1. 운용 모드 선택 & 클라우드 컨트롤 패널 -->
+    <div class="tr-card">
+      <div class="tr-card-head">
+        <div>
+          <h2 class="tr-title">⚙️ 모의투자 자동화 모드 선택 (08:55 모니터링 → 09:00~15:15 매매)</h2>
+          <p class="tr-sub">모드를 선택하고 저장하면 클라우드 자동매매(GitHub Actions / VM)가 다음 주기부터 해당 모드로 자동 운용합니다.</p>
+        </div>
+        <span class="tr-badge info">${esc(td.env_label || "키움 모의투자")}</span>
+      </div>
+
+      <div class="mode-grid">
+        <button type="button" class="mode-card ${cfg.mode === "etf_stable" ? "active" : ""}" data-tr-mode="etf_stable">
+          <div class="mode-card-title">🛡️ ETF 안정형</div>
+          <div class="mode-card-desc">장 마감 전(15:10) 1회 국내 ETF(매도세 0%) 원칙매매·하락장 방어 로테이션만 실행 (5년 백테스트 +69.7%, MDD -15.0%)</div>
+        </button>
+        <button type="button" class="mode-card ${cfg.mode === "intraday_alpha" ? "active" : ""}" data-tr-mode="intraday_alpha">
+          <div class="mode-card-title">⚡ 수익형 (장중 돌파)</div>
+          <div class="mode-card-desc">08:55 감시 시작 → 09:00~15:15 U자형·ORB+VWAP 돌파매매. 실패 시 신중모드(-1.3%), 성공 시 수익 50% 쿠션 확장 + 15:15 일괄청산</div>
+        </button>
+        <button type="button" class="mode-card ${cfg.mode === "hybrid" ? "active" : ""}" data-tr-mode="hybrid">
+          <div class="mode-card-title">⚖️ 혼합형 (ETF + 돌파)</div>
+          <div class="mode-card-desc">총 예산을 아래 비율로 자동 분리해 장중에는 돌파매매로 소규모 수익 누적 + 15:10에는 본진 ETF 원칙매매 동시 실행</div>
+        </button>
+      </div>
+
+      <div class="tr-controls-row">
+        <label class="tr-field">
+          <span>총 운용 예산 (원)</span>
+          <input id="trBudgetInput" type="number" step="500000" min="500000" max="30000000" value="${totalBudget}" />
+        </label>
+        <label class="tr-field">
+          <span>배분 비중: ETF ${etfPct}% (${Math.round(etfAmt / 10000).toLocaleString()}만) / 돌파 ${intraPct}% (${Math.round(intraAmt / 10000).toLocaleString()}만)</span>
+          <input id="trRatioRange" type="range" min="10" max="90" step="5" value="${cfg.etf_ratio_pct || 60}" ${cfg.mode !== "hybrid" ? "disabled" : ""} />
+        </label>
+        <label class="tr-field" style="justify-content:center">
+          <span>모의계좌 자동 주문 전송</span>
+          <label style="display:flex;align-items:center;gap:8px;color:var(--text);font-size:0.86rem;cursor:pointer;margin-top:4px">
+            <input id="trAutoExec" type="checkbox" ${cfg.auto_execute ? "checked" : ""} />
+            <span>${cfg.auto_execute ? "실제 모의주문 ON (자동 체결)" : "모니터링 전용 (DRY-RUN 알림만)"}</span>
+          </label>
+        </label>
+      </div>
+
+      <div class="tr-actions">
+        <span id="trSyncStatus" style="font-size:0.78rem;color:var(--text-muted)">
+          ${cfg.updated_at ? `마지막 저장: ${esc(cfg.updated_at)}` : "원하는 모드를 선택한 뒤 저장 버튼을 누르세요."}
+        </span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button type="button" class="tr-btn" data-tr-token="1">${hasToken ? "🔑 GitHub 토큰 재설정" : "🔑 GitHub 토큰 연결"}</button>
+          <button type="button" class="tr-btn primary" data-tr-save="1">☁️ 설정 저장 &amp; 클라우드 반영</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 모의계좌 현황 & 장중 동적 리스크 KPI -->
+    <div class="tr-card">
+      <div class="tr-card-head">
+        <h2 class="tr-title">📊 모의계좌 현황 &amp; 시장·리스크 상태</h2>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <span class="tr-badge ${regimeCls}">KOSPI ${esc(mkt.regime || "-")} (${fmtSignedPct(mkt.kospi_dd_pct)})</span>
+          <span class="tr-badge ${riskCls}">장중 리스크: ${esc(intra.mode || "NORMAL")}</span>
+        </div>
+      </div>
+      <div class="tr-kpi-grid">
+        <div class="tr-kpi">
+          <div class="tr-kpi-label">모의계좌 총평가</div>
+          <div class="tr-kpi-val">${fmtKrw(acc.total_krw)}</div>
+          <div class="tr-kpi-sub">주문가능현금 ${fmtKrw(acc.cash_krw)}</div>
+        </div>
+        <div class="tr-kpi">
+          <div class="tr-kpi-label">보유주식 평가</div>
+          <div class="tr-kpi-val">${fmtKrw(acc.holdings_krw)}</div>
+          <div class="tr-kpi-sub">보유 ${esc(acc.holdings_count || 0)}종목</div>
+        </div>
+        <div class="tr-kpi">
+          <div class="tr-kpi-label">장중 동적 손절 / 익절</div>
+          <div class="tr-kpi-val">${esc(intra.stop_loss_pct ?? -2.0)}% / +${esc(intra.take_profit_pct ?? 3.5)}%</div>
+          <div class="tr-kpi-sub">수익쿠션(50%): ${fmtKrw(intra.profit_cushion_krw || 0)}</div>
+        </div>
+        <div class="tr-kpi">
+          <div class="tr-kpi-label">장중 돌파 튜닝 리플레이 (${esc(replay.days_tested || 12)}일)</div>
+          <div class="tr-kpi-val tr-pos">${fmtSignedPct(replay.total_return_pct || 0)}</div>
+          <div class="tr-kpi-sub">승률 ${esc(replay.win_rate_pct || 0)}% · PF ${esc(replay.profit_factor || 0)}</div>
+        </div>
+      </div>
+      ${intra.reason ? `<p class="tr-sub" style="margin-top:10px">• ${esc(intra.reason)}</p>` : ""}
+    </div>
+
+    <!-- 3. 현재 키움 모의계좌 보유 종목 -->
+    <div class="tr-card">
+      <div class="tr-card-head">
+        <h2 class="tr-title">💼 현재 보유 종목 (키움 모의계좌 실잔고)</h2>
+        <span class="tr-sub">본진 ETF와 장중 돌파 포지션이 분리 관리됩니다.</span>
+      </div>
+      <div class="tr-table-wrap">
+        <table class="tr-table">
+          <thead>
+            <tr><th>종목</th><th class="num">수량</th><th class="num">평단가</th><th class="num">평가금액</th><th class="num">수익률</th></tr>
+          </thead>
+          <tbody>${holdingsRows}</tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 4. 누적 매매일지 게시판 -->
+    <div class="tr-card">
+      <div class="tr-card-head">
+        <h2 class="tr-title">🗒️ 누적 일일 매매일지 (게시판)</h2>
+        <span class="tr-sub">장전 08:55 · 장중 · 마감 15:20 자동 누적</span>
+      </div>
+      <div class="tr-journal-list">${journalHtml}</div>
+    </div>
+
+    <!-- 5. 최근 자동 실행 체결 & 키움 실분봉 튜닝 검증 기록 -->
+    <div class="tr-card">
+      <div class="tr-card-head">
+        <h2 class="tr-title">⚡ 최근 자동매매 실행 기록</h2>
+      </div>
+      <div class="tr-table-wrap">
+        <table class="tr-table">
+          <thead>
+            <tr><th>시각</th><th>구분</th><th>종목</th><th class="num">수량</th><th class="num">가격</th><th>사유</th></tr>
+          </thead>
+          <tbody>${liveTradeRows}</tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tr-card">
+      <div class="tr-card-head">
+        <h2 class="tr-title">🔬 장중 U자형·ORB+VWAP 튜닝 검증 로그 (키움 실 5분봉)</h2>
+        <span class="tr-badge ok">U자형 승률 ${esc(replay.by_pattern?.U_SHAPE?.win_rate_pct ?? 75)}%</span>
+      </div>
+      <div class="tr-table-wrap">
+        <table class="tr-table">
+          <thead>
+            <tr><th>일시</th><th>종목</th><th>패턴</th><th>리스크모드</th><th class="num">순손익</th></tr>
+          </thead>
+          <tbody>${replayRows}</tbody>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
 function parsePostSortKey(p) {
   const candidates = [p.time, p.collected_at];
   for (const raw of candidates) {
@@ -428,6 +749,10 @@ function parsePostSortKey(p) {
 }
 
 function renderPostList() {
+  if (state.tab === "trading") {
+    els.postList.innerHTML = "";
+    return;
+  }
   let posts = [...getAllPostsForCurrentTab()];
 
   if (state.tab === "deals") {
@@ -558,6 +883,7 @@ function updateTimestamp() {
     games: state.gamesData.updated_at,
     reddit: state.redditData.updated_at,
     economy: state.economyData.updated_at,
+    trading: state.tradingData.updated_at,
     scraps: state.scraps.length ? `보관 ${state.scraps.length}건` : "비어 있음",
   };
   if (state.tab === "scraps") {
@@ -580,6 +906,7 @@ function render() {
   renderFilters();
   renderCrossTopics();
   renderMarkets();
+  renderTrading();
   renderPostList();
 
   const hash = window.location.hash;
@@ -740,6 +1067,75 @@ window.addEventListener("hashchange", () => {
     showList();
   }
 });
+
+if (els.tradingSection) {
+  els.tradingSection.addEventListener("click", async (e) => {
+    const modeBtn = e.target.closest("[data-tr-mode]");
+    if (modeBtn) {
+      const m = modeBtn.dataset.trMode;
+      state.tradingConfig.mode = m;
+      if (m === "etf_stable") {
+        state.tradingConfig.etf_ratio_pct = 100;
+        state.tradingConfig.intraday_ratio_pct = 0;
+      } else if (m === "intraday_alpha") {
+        state.tradingConfig.etf_ratio_pct = 0;
+        state.tradingConfig.intraday_ratio_pct = 100;
+      } else if (state.tradingConfig.etf_ratio_pct === 0 || state.tradingConfig.etf_ratio_pct === 100) {
+        state.tradingConfig.etf_ratio_pct = 60;
+        state.tradingConfig.intraday_ratio_pct = 40;
+      }
+      renderTrading();
+      return;
+    }
+
+    if (e.target.closest("[data-tr-token]")) {
+      const cur = localStorage.getItem(TRADING_GH_TOKEN_KEY) || "";
+      const tok = window.prompt(
+        "myown-dashboard 설정 저장용 GitHub Personal Access Token (repo 권한)을 입력하세요.\n(비워두고 확인하면 저장된 토큰 삭제)",
+        cur
+      );
+      if (tok === null) return;
+      if (!tok.trim()) localStorage.removeItem(TRADING_GH_TOKEN_KEY);
+      else localStorage.setItem(TRADING_GH_TOKEN_KEY, tok.trim());
+      renderTrading();
+      return;
+    }
+
+    if (e.target.closest("[data-tr-save]")) {
+      const nowStr = new Date().toLocaleString("sv-SE", { timeZone: "Asia/Seoul" }).slice(0, 16) + " KST";
+      const cfg = {
+        ...state.tradingConfig,
+        updated_at: nowStr,
+      };
+      state.tradingConfig = cfg;
+      const statusEl = document.getElementById("trSyncStatus");
+      if (statusEl) statusEl.textContent = "클라우드 저장 중...";
+      const res = await syncTradingConfigToCloud(cfg);
+      if (statusEl) statusEl.textContent = res.msg;
+    }
+  });
+
+  els.tradingSection.addEventListener("input", (e) => {
+    if (e.target.id === "trBudgetInput") {
+      const val = Number(e.target.value || 5000000);
+      if (val >= 500000) state.tradingConfig.total_budget_krw = val;
+    } else if (e.target.id === "trRatioRange") {
+      const etfPct = Number(e.target.value || 60);
+      state.tradingConfig.etf_ratio_pct = etfPct;
+      state.tradingConfig.intraday_ratio_pct = 100 - etfPct;
+      renderTrading();
+    }
+  });
+
+  els.tradingSection.addEventListener("change", (e) => {
+    if (e.target.id === "trAutoExec") {
+      state.tradingConfig.auto_execute = Boolean(e.target.checked);
+      renderTrading();
+    } else if (e.target.id === "trBudgetInput") {
+      renderTrading();
+    }
+  });
+}
 
 if (initPinGate()) {
   loadAllData();

@@ -1,7 +1,7 @@
 import { getStore } from "@netlify/blobs";
 
 const STORE_NAME = "dashboard-data";
-const ALLOWED = new Set(["community_hot", "community_ai", "deals", "economy_briefing"]);
+const ALLOWED = new Set(["community_hot", "community_ai", "deals", "economy_briefing", "trading", "trading_config"]);
 
 export default async (req) => {
   const url = new URL(req.url);
