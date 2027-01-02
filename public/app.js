@@ -693,8 +693,8 @@ function renderTrading() {
           <div class="mode-card-desc">장 마감 전(15:10) 1회 국내 ETF(매도세 0%) 원칙매매·하락장 방어 로테이션만 실행 (5년 백테스트 +69.7%, MDD -15.0%)</div>
         </button>
         <button type="button" class="mode-card ${cfg.mode === "intraday_alpha" ? "active" : ""}" data-tr-mode="intraday_alpha">
-          <div class="mode-card-title">⚡ 수익형 (장중 돌파)</div>
-          <div class="mode-card-desc">08:55 감시 시작 → 09:00~15:15 U자형·ORB+VWAP 돌파매매. 실패 시 신중모드(-1.3%), 성공 시 수익 50% 쿠션 확장 + 15:15 일괄청산</div>
+          <div class="mode-card-title">⚡ 수익형 (장중 돌파 · 쇼크 자동대응)</div>
+          <div class="mode-card-desc">08:55 감시 → 평시 U자형·ORB+VWAP 돌파, 급락쇼크(-1.5%/-2.5%) 시 인버스·방산 U자돌파+투매 VWAP반등 &amp; 50% 분할익절·트레일링 자동 전환</div>
         </button>
         <button type="button" class="mode-card ${cfg.mode === "hybrid" ? "active" : ""}" data-tr-mode="hybrid">
           <div class="mode-card-title">⚖️ 혼합형 (ETF + 돌파)</div>
@@ -737,6 +737,7 @@ function renderTrading() {
         <h2 class="tr-title">📊 모의계좌 현황 &amp; 시장·리스크 상태</h2>
         <div style="display:flex;gap:6px;flex-wrap:wrap">
           <span class="tr-badge ${regimeCls}">KOSPI ${esc(mkt.regime || "-")} (${fmtSignedPct(mkt.kospi_dd_pct)})</span>
+          <span class="tr-badge ${intra.shock_state === "SHOCK_CRASH" ? "danger" : intra.shock_state === "SHOCK_CAUTION" ? "warn" : "ok"}">장중장세: ${intra.shock_state === "SHOCK_CRASH" ? "폭락쇼크(인버스·투매반등)" : intra.shock_state === "SHOCK_CAUTION" ? "하락경계(인버스·방산)" : "평시(정방향 돌파)"}</span>
           <span class="tr-badge ${riskCls}">장중 리스크: ${esc(intra.mode || "NORMAL")}</span>
         </div>
       </div>
@@ -754,7 +755,7 @@ function renderTrading() {
         <div class="tr-kpi">
           <div class="tr-kpi-label">장중 동적 손절 / 익절</div>
           <div class="tr-kpi-val">${esc(intra.stop_loss_pct ?? -2.0)}% / +${esc(intra.take_profit_pct ?? 3.5)}%</div>
-          <div class="tr-kpi-sub">수익쿠션(50%): ${fmtKrw(intra.profit_cushion_krw || 0)}</div>
+          <div class="tr-kpi-sub">${intra.staged_exit_active ? "쇼크 3단계 분할익절(+1.8% 절반→본절→트레일링)" : `수익쿠션(50%): ${fmtKrw(intra.profit_cushion_krw || 0)}`}</div>
         </div>
         <div class="tr-kpi">
           <div class="tr-kpi-label">장중 돌파 튜닝 리플레이 (${esc(replay.days_tested || 12)}일)</div>
@@ -762,7 +763,8 @@ function renderTrading() {
           <div class="tr-kpi-sub">승률 ${esc(replay.win_rate_pct || 0)}% · PF ${esc(replay.profit_factor || 0)}</div>
         </div>
       </div>
-      ${intra.reason ? `<p class="tr-sub" style="margin-top:10px">• ${esc(intra.reason)}</p>` : ""}
+      ${intra.shock_summary ? `<p class="tr-sub" style="margin-top:10px">• <strong>쇼크 대응:</strong> ${esc(intra.shock_summary)}</p>` : ""}
+      ${intra.reason ? `<p class="tr-sub" style="margin-top:4px">• <strong>리스크 상태:</strong> ${esc(intra.reason)}</p>` : ""}
     </div>
 
     <!-- 3. 현재 키움 모의계좌 보유 종목 -->
