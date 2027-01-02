@@ -753,9 +753,9 @@ function renderTrading() {
           <div class="tr-kpi-sub">보유 ${esc(acc.holdings_count || 0)}종목</div>
         </div>
         <div class="tr-kpi">
-          <div class="tr-kpi-label">장중 동적 손절 / 익절</div>
+          <div class="tr-kpi-label">장중 동적 손절 / 익절 (${esc(intra.fast_monitor_sec ?? 4)}초 감시)</div>
           <div class="tr-kpi-val">${esc(intra.stop_loss_pct ?? -2.0)}% / +${esc(intra.take_profit_pct ?? 3.5)}%</div>
-          <div class="tr-kpi-sub">${intra.staged_exit_active ? "쇼크 3단계 분할익절(+1.8% 절반→본절→트레일링)" : `수익쿠션(50%): ${fmtKrw(intra.profit_cushion_krw || 0)}`}</div>
+          <div class="tr-kpi-sub">${intra.hybrid_resting_tp_enabled !== false ? `1차 지정가 선대기(${esc(intra.resting_tp_orders ?? 0)}건) + 시장가 손절·트레일링` : `수익쿠션(50%): ${fmtKrw(intra.profit_cushion_krw || 0)}`}</div>
         </div>
         <div class="tr-kpi">
           <div class="tr-kpi-label">장중 돌파 튜닝 리플레이 (${esc(replay.days_tested || 12)}일)</div>
