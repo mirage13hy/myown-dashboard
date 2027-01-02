@@ -48,6 +48,8 @@ function initPinGate() {
 const TRADING_CONFIG_KEY = "myown_dash_trading_cfg_v1";
 const TRADING_GH_TOKEN_KEY = "myown_dash_trading_gh_token_v1";
 const TRADING_REPO = "mirage13hy/myown-dashboard";
+const SEEN_IDS_KEY = "myown_dash_seen_ids_v1";
+const TRACKED_TABS = ["hot", "ai", "deals", "games", "reddit", "economy"];
 
 const state = {
   tab: "hot",
@@ -59,9 +61,12 @@ const state = {
   gamesData: { updated_at: "", posts: [], source_status: {} },
   redditData: { updated_at: "", posts: [], source_status: {} },
   economyData: { updated_at: "", markets: [], market_brief: "", videos: [] },
+  healthData: null,
   tradingData: { updated_at: "", env_label: "키움 모의투자", active_config: null, market: {}, account: {}, holdings: [], intraday_status: {}, intraday_replay: {}, benchmarks: {}, equity_history: [], recent_trades: [], daily_journal: [] },
   tradingConfig: { mode: "hybrid", total_budget_krw: 5000000, etf_ratio_pct: 60, intraday_ratio_pct: 40, auto_execute: false, monitor_start_kst: "08:55", trade_start_kst: "09:00", eod_etf_time_kst: "15:10", eod_flatten_kst: "15:15", updated_at: "" },
   scraps: [],
+  seenIds: {},
+  newIdsByTab: {},
   scrollY: 0,
   currentPostId: null,
 };
@@ -254,8 +259,91 @@ async function fetchDataset(name, fallback) {
   return fetchJson(`data/${name}.json`, fallback);
 }
 
+function getItemsForTab(tab) {
+  if (tab === "hot") return state.hotData.posts || [];
+  if (tab === "ai") return state.aiData.posts || [];
+  if (tab === "deals") return state.dealsData.posts || [];
+  if (tab === "games") return state.gamesData.posts || [];
+  if (tab === "reddit") return state.redditData.posts || [];
+  if (tab === "scraps") return state.scraps || [];
+  if (tab === "economy") return state.economyData.videos || [];
+  return [];
+}
+
+function loadSeenIds() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SEEN_IDS_KEY) || "null");
+    if (raw && typeof raw === "object") return raw;
+  } catch {}
+  return null;
+}
+
+function saveSeenIds() {
+  try {
+    const trimmed = {};
+    for (const tab of TRACKED_TABS) {
+      const arr = Array.isArray(state.seenIds[tab]) ? state.seenIds[tab] : [];
+      trimmed[tab] = arr.slice(0, 600);
+    }
+    localStorage.setItem(SEEN_IDS_KEY, JSON.stringify(trimmed));
+  } catch {}
+}
+
+function computeNewPostCounts() {
+  const saved = loadSeenIds();
+  const isFirstVisit = !saved;
+  state.seenIds = saved || {};
+  state.newIdsByTab = {};
+
+  for (const tab of TRACKED_TABS) {
+    const items = getItemsForTab(tab);
+    const currentIds = items.map((p) => p.id).filter(Boolean);
+    if (isFirstVisit || !Array.isArray(state.seenIds[tab])) {
+      // 최초 방문 시에는 현재 글을 기준선(baseline)으로 저장해 과도한 (N) 도배를 방지
+      state.seenIds[tab] = currentIds;
+      state.newIdsByTab[tab] = new Set();
+    } else {
+      const seenSet = new Set(state.seenIds[tab]);
+      const newSet = new Set(currentIds.filter((id) => !seenSet.has(id)));
+      state.newIdsByTab[tab] = newSet;
+    }
+  }
+  if (isFirstVisit) saveSeenIds();
+}
+
+function markTabAsRead(tab) {
+  if (!TRACKED_TABS.includes(tab)) return;
+  const items = getItemsForTab(tab);
+  const currentIds = items.map((p) => p.id).filter(Boolean);
+  const merged = new Set([...(state.seenIds[tab] || []), ...currentIds]);
+  state.seenIds[tab] = Array.from(merged);
+  state.newIdsByTab[tab] = new Set();
+  saveSeenIds();
+}
+
+function isNewPost(post) {
+  if (!post || !post.id) return false;
+  const set = state.newIdsByTab[state.tab];
+  return Boolean(set && set.has(post.id));
+}
+
+function renderTabBadges() {
+  document.querySelectorAll(".tab-btn").forEach((btn) => {
+    const tab = btn.dataset.tab;
+    const oldBadge = btn.querySelector(".tab-new-badge");
+    if (oldBadge) oldBadge.remove();
+    const count = state.newIdsByTab[tab]?.size || 0;
+    if (count > 0 && TRACKED_TABS.includes(tab)) {
+      const badge = document.createElement("span");
+      badge.className = "tab-new-badge";
+      badge.textContent = `+${count}`;
+      btn.appendChild(badge);
+    }
+  });
+}
+
 async function loadAllData() {
-  const [hot, ai, deals, games, reddit, econ, trading, tradingCfg] = await Promise.all([
+  const [hot, ai, deals, games, reddit, econ, trading, tradingCfg, health] = await Promise.all([
     fetchDataset("community_hot", state.hotData),
     fetchDataset("community_ai", state.aiData),
     fetchDataset("deals", state.dealsData),
@@ -264,6 +352,7 @@ async function loadAllData() {
     fetchDataset("economy_briefing", state.economyData),
     fetchDataset("trading", state.tradingData),
     fetchDataset("trading_config", state.tradingConfig),
+    fetchDataset("collector_health", null),
     loadScraps(),
   ]);
   state.hotData = hot;
@@ -273,23 +362,19 @@ async function loadAllData() {
   state.redditData = reddit;
   state.economyData = econ;
   state.tradingData = trading;
+  state.healthData = health;
   try {
     const localCfg = JSON.parse(localStorage.getItem(TRADING_CONFIG_KEY) || "null");
     state.tradingConfig = { ...state.tradingConfig, ...(tradingCfg || {}), ...(localCfg || {}) };
   } catch {
     state.tradingConfig = { ...state.tradingConfig, ...(tradingCfg || {}) };
   }
+  computeNewPostCounts();
   render();
 }
 
 function getAllPostsForCurrentTab() {
-  if (state.tab === "hot") return state.hotData.posts || [];
-  if (state.tab === "ai") return state.aiData.posts || [];
-  if (state.tab === "deals") return state.dealsData.posts || [];
-  if (state.tab === "games") return state.gamesData.posts || [];
-  if (state.tab === "reddit") return state.redditData.posts || [];
-  if (state.tab === "scraps") return state.scraps || [];
-  return state.economyData.videos || [];
+  return getItemsForTab(state.tab);
 }
 
 function findPostById(id) {
@@ -326,6 +411,12 @@ function renderFilters() {
 
   els.filterBar.classList.remove("hidden");
 
+  const newCount = state.newIdsByTab[state.tab]?.size || 0;
+  const markReadChip =
+    newCount > 0 && TRACKED_TABS.includes(state.tab)
+      ? `<button class="chip chip-action" data-mark-read="1">✓ 새 글 ${newCount}개 읽음 처리</button>`
+      : "";
+
   if (state.tab === "deals") {
     const resetActive = state.dealToggles.size === 0 ? "active" : "";
     const chips = [
@@ -335,6 +426,7 @@ function renderFilters() {
         return `<button class="chip chip-toggle ${on}" data-deal-toggle="${esc(cat)}"><span class="dot"></span>${esc(cat)}</button>`;
       }),
     ];
+    if (markReadChip) chips.push(markReadChip);
     els.filterBar.innerHTML = chips.join("");
     return;
   }
@@ -357,6 +449,7 @@ function renderFilters() {
     );
   }
 
+  if (markReadChip) chips.push(markReadChip);
   els.filterBar.innerHTML = chips.join("");
 }
 
@@ -800,6 +893,7 @@ function renderPostList() {
         .filter(Boolean)
         .join(" · ");
 
+      const newBadge = isNewPost(p) ? `<span class="badge-new">(N)</span>` : "";
       return `
         <div class="post-row" data-post-id="${esc(p.id)}" data-post-url="${esc(p.url || "")}" role="button" tabindex="0">
           <div class="post-meta-top">
@@ -810,7 +904,7 @@ function renderPostList() {
             </div>
             <button type="button" class="${starCls}" data-star-id="${esc(p.id)}" aria-label="스크랩">${starTxt}</button>
           </div>
-          <div class="post-title">${esc(p.title)}</div>
+          <div class="post-title">${newBadge}${esc(p.title)}</div>
           ${metaStats ? `<div class="post-meta-bottom">${metaStats}</div>` : ""}
         </div>
       `;
@@ -903,6 +997,7 @@ function render() {
   });
 
   updateTimestamp();
+  renderTabBadges();
   renderFilters();
   renderCrossTopics();
   renderMarkets();
@@ -919,6 +1014,15 @@ function render() {
 }
 
 function openPost(postId, fallbackUrl) {
+  const newSet = state.newIdsByTab[state.tab];
+  if (newSet && newSet.has(postId)) {
+    newSet.delete(postId);
+    const seen = new Set(state.seenIds[state.tab] || []);
+    seen.add(postId);
+    state.seenIds[state.tab] = Array.from(seen);
+    saveSeenIds();
+    renderTabBadges();
+  }
   if (!findPostById(postId) && fallbackUrl) {
     window.open(fallbackUrl, "_blank", "noopener,noreferrer");
     return;
@@ -941,6 +1045,12 @@ els.mainTabs.addEventListener("click", (e) => {
 });
 
 els.filterBar.addEventListener("click", async (e) => {
+  if (e.target.closest("[data-mark-read]")) {
+    markTabAsRead(state.tab);
+    render();
+    return;
+  }
+
   if (e.target.closest("[data-scrap-sync]")) {
     const cur = getGistConfig();
     const token = window.prompt(

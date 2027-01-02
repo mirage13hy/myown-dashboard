@@ -7,6 +7,7 @@ from bs4 import BeautifulSoup
 
 from collectors.common import is_noise_post, load_previous_posts, make_client, make_post_id, merge_posts, now_kst_str, save_json
 from collectors.community_hot import _extract_clien_time, _fetch_detail_with_time
+from collectors.telemetry import CollectorHealthTracker, fetch_gnews_rss
 
 AI_KEYWORDS = (
     "ai", "gpt", "chatgpt", "챗gpt", "제미나이", "gemini", "클로드", "claude",
@@ -228,15 +229,15 @@ def _scrape_ppomppu_ai(client, limit: int = 6) -> list[dict[str, Any]]:
     return posts
 
 
-def run() -> dict[str, Any]:
+def run(tracker: CollectorHealthTracker | None = None) -> dict[str, Any]:
     targets = [
-        ("디시 특이점이온다", lambda c: _scrape_dc_mgallery(c, "thesingularity", "디시 특이점이온다", 8)),
-        ("에펨코리아 AI", lambda c: _scrape_fmkorea_board(c, "https://www.fmkorea.com/ai", "에펨코리아 AI", False, 8)),
-        ("에펨코리아 디지털(AI)", lambda c: _scrape_fmkorea_board(c, "https://www.fmkorea.com/?mid=digital", "에펨코리아 디지털", True, 6)),
-        ("클리앙 AI당", lambda c: _scrape_clien_board(c, "cm_ai", "클리앙 AI당", False, 6)),
-        ("클리앙 새소식(AI)", lambda c: _scrape_clien_board(c, "news", "클리앙 새소식", True, 6)),
-        ("루리웹 IT·AI", _scrape_ruliweb_ai),
-        ("뽐뿌 AI", _scrape_ppomppu_ai),
+        ("디시 특이점이온다", lambda c: _scrape_dc_mgallery(c, "thesingularity", "디시 특이점이온다", 8), "디시 특이점이온다", "site:dcinside.com AI OR GPT OR 제미나이 OR 클로드 OR 특이점", "dc_ai_rss"),
+        ("에펨코리아 AI", lambda c: _scrape_fmkorea_board(c, "https://www.fmkorea.com/ai", "에펨코리아 AI", False, 8), "에펨코리아 AI", "site:fmkorea.com AI OR GPT OR 제미나이 OR 클로드", "fm_ai_rss"),
+        ("에펨코리아 디지털(AI)", lambda c: _scrape_fmkorea_board(c, "https://www.fmkorea.com/?mid=digital", "에펨코리아 디지털", True, 6), "에펨코리아 디지털", "site:fmkorea.com 디지털 AI OR 엔비디아 OR LLM", "fm_dig_rss"),
+        ("클리앙 AI당", lambda c: _scrape_clien_board(c, "cm_ai", "클리앙 AI당", False, 6), "클리앙 AI당", "site:clien.net AI당 OR AI OR GPT", "clien_ai_rss"),
+        ("클리앙 새소식(AI)", lambda c: _scrape_clien_board(c, "news", "클리앙 새소식", True, 6), "클리앙 새소식", "site:clien.net AI OR 제미나이 OR 클로드", "clien_news_ai_rss"),
+        ("루리웹 IT·AI", _scrape_ruliweb_ai, "루리웹 IT·AI", "site:ruliweb.com AI OR 인공지능 OR 엔비디아 OR GPT", "ruli_ai_rss"),
+        ("뽐뿌 AI", _scrape_ppomppu_ai, "뽐뿌 AI", "site:ppomppu.co.kr AI OR GPT OR 제미나이 OR 클로드", "ppom_ai_rss"),
     ]
 
     prev_by_source = load_previous_posts("community_ai.json")
@@ -244,19 +245,61 @@ def run() -> dict[str, Any]:
     source_status: dict[str, str] = {}
 
     with make_client() as client:
-        for name, fn in targets:
+        for name, fn, src_label, rss_query, rss_prefix in targets:
+            t0 = time.monotonic()
+            key = f"ai:{name}"
+            try_direct = tracker.should_try_direct(key) if tracker else True
+            direct_err = ""
+
+            if try_direct:
+                try:
+                    items = fn(client)
+                    if items:
+                        all_posts.extend(items)
+                        source_status[name] = f"ok ({len(items)})"
+                        if tracker:
+                            tracker.record("ai", name, "ok", "direct", items, int((time.monotonic() - t0) * 1000))
+                        continue
+                    direct_err = "empty"
+                except Exception as exc:
+                    direct_err = type(exc).__name__
+
             try:
-                items = fn(client)
-                all_posts.extend(items)
-                source_status[name] = f"ok ({len(items)})"
-            except Exception as exc:
-                src_label = name.split("(")[0].strip()
-                cached = prev_by_source.get(name, []) or prev_by_source.get(src_label, [])
-                if cached:
-                    all_posts.extend(cached)
-                    source_status[name] = f"cached ({len(cached)}, {type(exc).__name__})"
-                else:
-                    source_status[name] = f"error: {type(exc).__name__}"
+                rss_items = fetch_gnews_rss(
+                    rss_query, src_label, rss_prefix, limit=6,
+                    make_id_fn=make_post_id, is_noise_fn=is_noise_post,
+                )
+                for it in rss_items:
+                    it["category"] = _classify_ai_post(it.get("title", ""))
+                if rss_items:
+                    all_posts.extend(rss_items)
+                    tag = "auto_fb" if not try_direct else f"fb:{direct_err}"
+                    source_status[name] = f"fallback ({len(rss_items)}, {tag})"
+                    if tracker:
+                        tracker.record(
+                            "ai", name, "fallback", "gnews_rss", rss_items,
+                            int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                        )
+                    continue
+            except Exception as rss_exc:
+                direct_err = f"{direct_err}|rss:{type(rss_exc).__name__}"
+
+            cached = prev_by_source.get(name, []) or prev_by_source.get(src_label, [])
+            if cached:
+                all_posts.extend(cached)
+                source_status[name] = f"cached ({len(cached)}, {direct_err})"
+                if tracker:
+                    tracker.record(
+                        "ai", name, "cached", "cached", cached,
+                        int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                    )
+            else:
+                source_status[name] = f"error: {direct_err}"
+                if tracker:
+                    tracker.record(
+                        "ai", name, "error", "none", [],
+                        int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                    )
 
     merged_posts = merge_posts(all_posts, prev_by_source, max_total=350)
     payload = {

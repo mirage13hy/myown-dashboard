@@ -14,6 +14,7 @@ from collectors.common import (
     save_json,
 )
 from collectors.community_hot import _extract_clien_time, _fetch_detail_with_time
+from collectors.telemetry import CollectorHealthTracker, fetch_gnews_rss
 
 DEAL_CATEGORIES = [
     ("AI·구독", ("ai", "gpt", "제미나이", "gemini", "클로드", "퍼플렉시티", "유튜브 프리미엄", "스포티파이", "넷플릭스", "디즈니", "티빙", "웨이브", "구독")),
@@ -132,7 +133,7 @@ def _scrape_ppomppu_board(client, limit: int = 25) -> list[dict[str, Any]]:
 def _scrape_clien_jirum(client, limit: int = 30) -> list[dict[str, Any]]:
     posts = []
     seen: set[str] = set()
-    for page in (0, 1):
+    for page in (0, 1, 2, 3):
         url = f"https://www.clien.net/service/board/jirum?od=T31&category=0&po={page}"
         resp = client.get(url)
         resp.raise_for_status()
@@ -177,11 +178,11 @@ def _scrape_clien_jirum(client, limit: int = 30) -> list[dict[str, Any]]:
     return posts
 
 
-def run() -> dict[str, Any]:
+def run(tracker: CollectorHealthTracker | None = None) -> dict[str, Any]:
     targets = [
-        ("에펨코리아 핫딜", _scrape_fmkorea_hotdeal),
-        ("뽐뿌", _scrape_ppomppu_board),
-        ("클리앙 알뜰구매", _scrape_clien_jirum),
+        ("에펨코리아 핫딜", _scrape_fmkorea_hotdeal, "site:fmkorea.com 핫딜 OR 특가 OR 할인", "fm_deal_rss"),
+        ("뽐뿌", _scrape_ppomppu_board, "site:ppomppu.co.kr 뽐뿌 OR 핫딜 OR 할인 OR 특가", "ppom_deal_rss"),
+        ("클리앙 알뜰구매", _scrape_clien_jirum, "site:clien.net 알뜰구매 OR 할인 OR 특가", "clien_deal_rss"),
     ]
 
     prev_by_source = load_previous_posts("deals.json")
@@ -198,18 +199,68 @@ def run() -> dict[str, Any]:
     source_status: dict[str, str] = {}
 
     with make_client() as client:
-        for name, fn in targets:
+        for name, fn, rss_query, rss_prefix in targets:
+            t0 = time.monotonic()
+            key = f"deals:{name}"
+            try_direct = tracker.should_try_direct(key) if tracker else True
+            direct_err = ""
+
+            if try_direct:
+                try:
+                    items = fn(client)
+                    if items:
+                        fresh_posts.extend(items)
+                        source_status[name] = f"ok ({len(items)})"
+                        if tracker:
+                            tracker.record("deals", name, "ok", "direct", items, int((time.monotonic() - t0) * 1000))
+                        continue
+                    direct_err = "empty"
+                except Exception as exc:
+                    direct_err = type(exc).__name__
+
             try:
-                items = fn(client)
-                fresh_posts.extend(items)
-                source_status[name] = f"ok ({len(items)})"
-            except Exception as exc:
-                cached = prev_by_source.get(name, [])
-                if cached:
-                    cached_posts.extend(cached)
-                    source_status[name] = f"cached ({len(cached)}, {type(exc).__name__})"
-                else:
-                    source_status[name] = f"error: {type(exc).__name__}"
+                raw_rss = fetch_gnews_rss(
+                    rss_query, name, rss_prefix, limit=25,
+                    make_id_fn=make_post_id, is_noise_fn=is_noise_post,
+                )
+                rss_items: list[dict[str, Any]] = []
+                for it in raw_rss:
+                    cat = _classify_deal(it.get("title", ""))
+                    if not cat:
+                        continue
+                    it["category"] = cat
+                    rss_items.append(it)
+                    if len(rss_items) >= 12:
+                        break
+                if rss_items:
+                    fresh_posts.extend(rss_items)
+                    tag = "auto_fb" if not try_direct else f"fb:{direct_err}"
+                    source_status[name] = f"fallback ({len(rss_items)}, {tag})"
+                    if tracker:
+                        tracker.record(
+                            "deals", name, "fallback", "gnews_rss", rss_items,
+                            int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                        )
+                    continue
+            except Exception as rss_exc:
+                direct_err = f"{direct_err}|rss:{type(rss_exc).__name__}"
+
+            cached = prev_by_source.get(name, [])
+            if cached:
+                cached_posts.extend(cached)
+                source_status[name] = f"cached ({len(cached)}, {direct_err})"
+                if tracker:
+                    tracker.record(
+                        "deals", name, "cached", "cached", cached,
+                        int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                    )
+            else:
+                source_status[name] = f"error: {direct_err}"
+                if tracker:
+                    tracker.record(
+                        "deals", name, "error", "none", [],
+                        int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                    )
 
     all_posts = fresh_posts + cached_posts
     merged = merge_posts(all_posts, prev_by_source, max_total=350)

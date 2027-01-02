@@ -95,15 +95,43 @@ def normalize_time_str(raw: str) -> str:
     if m_day:
         return (now - timedelta(days=int(m_day.group(1)))).strftime("%Y-%m-%d %H:%M")
 
-    # 이미 YYYY-MM-DD HH:MM 형태
-    m_full = re.search(r"(20\d{2})[.-/](\d{1,2})[.-/](\d{1,2})\s+(\d{1,2}:\d{2})", s)
+    # 이미 YYYY-MM-DD HH:MM 형태 (잘못된 미래 연도 자동 보정 포함)
+    m_full = re.search(r"(20\d{2})[-./](\d{1,2})[-./](\d{1,2})\s+(\d{1,2}:\d{2})", s)
     if m_full:
-        return f"{m_full.group(1)}-{int(m_full.group(2)):02d}-{int(m_full.group(3)):02d} {m_full.group(4)}"
+        y, mo, d = int(m_full.group(1)), int(m_full.group(2)), int(m_full.group(3))
+        hhmm = m_full.group(4)
+        try:
+            dt = datetime(y, mo, d, tzinfo=KST)
+            if dt > now + timedelta(days=2):
+                y -= 1
+        except ValueError:
+            pass
+        return f"{y}-{mo:02d}-{d:02d} {hhmm}"
+
+    # 이미 YYYY-MM-DD 만 있는 형태 (과거 버그로 저장된 2027-12-31 같은 미래 날짜 자동 보정)
+    m_ymd = re.match(r"^(20\d{2})[-./](\d{1,2})[-./](\d{1,2})$", s)
+    if m_ymd:
+        y, mo, d = int(m_ymd.group(1)), int(m_ymd.group(2)), int(m_ymd.group(3))
+        try:
+            dt = datetime(y, mo, d, tzinfo=KST)
+            if dt > now + timedelta(days=2):
+                y -= 1
+        except ValueError:
+            pass
+        return f"{y}-{mo:02d}-{d:02d}"
 
     # YY/MM/DD 또는 YY.MM.DD HH:MM
-    m_short_dt = re.search(r"^(\d{2})[.-/](\d{1,2})[.-/](\d{1,2})(?:\s+(\d{1,2}:\d{2}))?", s)
+    m_short_dt = re.search(r"^(\d{2})[-./](\d{1,2})[-./](\d{1,2})(?:\s+(\d{1,2}:\d{2}))?", s)
     if m_short_dt:
-        base = f"20{m_short_dt.group(1)}-{int(m_short_dt.group(2)):02d}-{int(m_short_dt.group(3)):02d}"
+        y = 2000 + int(m_short_dt.group(1))
+        mo, d = int(m_short_dt.group(2)), int(m_short_dt.group(3))
+        try:
+            dt = datetime(y, mo, d, tzinfo=KST)
+            if dt > now + timedelta(days=2):
+                y -= 1
+        except ValueError:
+            pass
+        base = f"{y}-{mo:02d}-{d:02d}"
         return f"{base} {m_short_dt.group(4)}" if m_short_dt.group(4) else base
 
     # HH:MM 또는 HH:MM:SS 만 있는 경우 -> 오늘 날짜 붙이기
@@ -112,10 +140,18 @@ def normalize_time_str(raw: str) -> str:
         hh, mm = m_time_only.group(1).split(":")
         return f"{today} {int(hh):02d}:{mm}"
 
-    # MM-DD 또는 MM/DD 또는 MM.DD 만 있는 경우
-    m_md = re.match(r"^(\d{1,2})[.-/](\d{1,2})$", s)
+    # MM-DD 또는 MM/DD 또는 MM.DD 만 있는 경우 (연초에 12/31이 미래로 잡히는 버그 방지)
+    m_md = re.match(r"^(\d{1,2})[-./](\d{1,2})$", s)
     if m_md:
-        return f"{year}-{int(m_md.group(1)):02d}-{int(m_md.group(2)):02d}"
+        y = int(year)
+        mo, d = int(m_md.group(1)), int(m_md.group(2))
+        try:
+            dt = datetime(y, mo, d, tzinfo=KST)
+            if dt > now + timedelta(days=2):
+                y -= 1
+        except ValueError:
+            pass
+        return f"{y}-{mo:02d}-{d:02d}"
 
     return s
 
@@ -223,6 +259,13 @@ def load_previous_cross_topics(filename: str = "community_hot.json") -> list[dic
         return []
 
 
+def _title_dedup_key(post: dict[str, Any]) -> str:
+    src = (post.get("source") or "").strip().lower()
+    title = re.sub(r"\[\d+\]$", "", (post.get("title") or "").strip().lower())
+    title = re.sub(r"\s+", "", title)
+    return f"{src}::{title}" if title else ""
+
+
 def merge_posts(
     new_posts: list[dict[str, Any]],
     prev_by_source: dict[str, list[dict[str, Any]]],
@@ -230,23 +273,32 @@ def merge_posts(
 ) -> list[dict[str, Any]]:
     """새로 수집한 글을 맨 위에 쌓고 기존 글을 최대 15일/max_total개까지 누적 유지합니다."""
     seen_urls: set[str] = set()
+    seen_titles: set[str] = set()
     merged: list[dict[str, Any]] = []
 
+    def _add(p: dict[str, Any], is_prev: bool = False) -> bool:
+        url = (p.get("url") or "").strip()
+        if not url or url in seen_urls:
+            return False
+        tkey = _title_dedup_key(p)
+        if tkey and tkey in seen_titles:
+            return False
+        seen_urls.add(url)
+        if tkey:
+            seen_titles.add(tkey)
+        if is_prev:
+            p["is_cross_hot"] = False
+        merged.append(p)
+        return True
+
     for p in new_posts:
-        url = p.get("url", "")
-        if url and url not in seen_urls:
-            seen_urls.add(url)
-            merged.append(p)
+        _add(p, is_prev=False)
 
     for prev_list in prev_by_source.values():
         for p in prev_list:
-            url = p.get("url", "")
-            if url and url not in seen_urls:
-                seen_urls.add(url)
-                p["is_cross_hot"] = False
-                merged.append(p)
-                if len(merged) >= max_total:
-                    return merged
+            _add(p, is_prev=True)
+            if len(merged) >= max_total:
+                return merged
     return merged[:max_total]
 
 

@@ -3,6 +3,7 @@ import json
 from dotenv import load_dotenv
 
 from collectors import community_ai, community_hot, deals, economy_briefing, games, reddit
+from collectors.telemetry import CollectorHealthTracker
 
 
 def main() -> None:
@@ -16,21 +17,22 @@ def main() -> None:
     )
     args = parser.parse_args()
 
+    tracker = CollectorHealthTracker()
     summary = {}
     if args.only in ("hot", "all"):
-        res = community_hot.run()
+        res = community_hot.run(tracker=tracker)
         summary["community_hot"] = res.get("source_status", {})
 
     if args.only in ("ai", "all"):
-        res = community_ai.run()
+        res = community_ai.run(tracker=tracker)
         summary["community_ai"] = res.get("source_status", {})
 
     if args.only in ("deals", "all"):
-        res = deals.run()
+        res = deals.run(tracker=tracker)
         summary["deals"] = res.get("source_status", {})
 
     if args.only in ("games", "all"):
-        res = games.run()
+        res = games.run(tracker=tracker)
         summary["games"] = res.get("source_status", {})
 
     if args.only in ("reddit", "all"):
@@ -43,6 +45,11 @@ def main() -> None:
             "markets": len(res.get("markets", [])),
             "videos": len(res.get("videos", [])),
         }
+
+    health = tracker.save()
+    summary["collector_health"] = health.get("summary", {})
+    if health.get("self_improvement_notes"):
+        summary["self_improvement_notes"] = health["self_improvement_notes"]
 
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 

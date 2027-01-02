@@ -17,6 +17,7 @@ from collectors.common import (
     now_kst_str,
     save_json,
 )
+from collectors.telemetry import CollectorHealthTracker, fetch_gnews_rss
 
 
 def _extract_images(container: BeautifulSoup | None, base_url: str, limit: int = 8) -> list[str]:
@@ -367,15 +368,15 @@ def scrape_ppomppu(client, limit: int = 8) -> list[dict[str, Any]]:
     return posts
 
 
-def run() -> dict[str, Any]:
+def run(tracker: CollectorHealthTracker | None = None) -> dict[str, Any]:
     scrapers = [
-        ("디시인사이드", scrape_dcbest),
-        ("에펨코리아", scrape_fmkorea),
-        ("보배드림", scrape_bobaedream),
-        ("MLB파크", scrape_mlbpark),
-        ("오늘의유머", scrape_todayhumor),
-        ("클리앙", scrape_clien),
-        ("뽐뿌", scrape_ppomppu),
+        ("디시인사이드", scrape_dcbest, "site:dcinside.com 화제 OR 베스트 OR 이슈", "dc_rss"),
+        ("에펨코리아", scrape_fmkorea, "site:fmkorea.com 포텐 OR 베스트 OR 이슈", "fm_rss"),
+        ("보배드림", scrape_bobaedream, "site:bobaedream.co.kr 베스트 OR 화제", "bobae_rss"),
+        ("MLB파크", scrape_mlbpark, "site:mlbpark.donga.com 불펜 OR 화제", "mp_rss"),
+        ("오늘의유머", scrape_todayhumor, "site:todayhumor.co.kr 베오베 OR 유머", "ou_rss"),
+        ("클리앙", scrape_clien, "site:clien.net 모두의공원", "clien_rss"),
+        ("뽐뿌", scrape_ppomppu, "site:ppomppu.co.kr 화제 OR 인기", "ppom_rss"),
     ]
 
     prev_by_source = load_previous_posts("community_hot.json")
@@ -384,18 +385,64 @@ def run() -> dict[str, Any]:
     source_status: dict[str, str] = {}
 
     with make_client() as client:
-        for name, fn in scrapers:
+        for name, fn, rss_query, rss_prefix in scrapers:
+            t0 = time.monotonic()
+            key = f"hot:{name}"
+            try_direct = tracker.should_try_direct(key) if tracker else True
+            direct_err = ""
+            items: list[dict[str, Any]] = []
+
+            if try_direct:
+                try:
+                    items = [
+                        p for p in fn(client)
+                        if not is_noise_post(p.get("title", ""), p.get("author", ""), p.get("time", ""))
+                    ]
+                    if items:
+                        fresh_posts.extend(items)
+                        source_status[name] = f"ok ({len(items)})"
+                        if tracker:
+                            tracker.record("hot", name, "ok", "direct", items, int((time.monotonic() - t0) * 1000))
+                        continue
+                    direct_err = "empty"
+                except Exception as exc:
+                    direct_err = type(exc).__name__
+
+            # 직접 스크래핑 실패 또는 자동 우회(fallback) 우선 모드 → Google News RSS 폴백
             try:
-                items = [p for p in fn(client) if not is_noise_post(p.get("title", ""), p.get("author", ""), p.get("time", ""))]
-                fresh_posts.extend(items)
-                source_status[name] = f"ok ({len(items)})"
-            except Exception as exc:
-                cached = prev_by_source.get(name, [])
-                if cached:
-                    cached_posts.extend(cached)
-                    source_status[name] = f"cached ({len(cached)}, {type(exc).__name__})"
-                else:
-                    source_status[name] = f"error: {type(exc).__name__}"
+                rss_items = fetch_gnews_rss(
+                    rss_query, name, rss_prefix, limit=8,
+                    make_id_fn=make_post_id, is_noise_fn=is_noise_post,
+                )
+                if rss_items:
+                    fresh_posts.extend(rss_items)
+                    tag = "auto_fb" if not try_direct else f"fb:{direct_err}"
+                    source_status[name] = f"fallback ({len(rss_items)}, {tag})"
+                    if tracker:
+                        tracker.record(
+                            "hot", name, "fallback", "gnews_rss", rss_items,
+                            int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                        )
+                    continue
+            except Exception as rss_exc:
+                direct_err = f"{direct_err}|rss:{type(rss_exc).__name__}"
+
+            cached = prev_by_source.get(name, [])
+            if cached:
+                cached_posts.extend(cached)
+                source_status[name] = f"cached ({len(cached)}, {direct_err})"
+                if tracker:
+                    tracker.record(
+                        "hot", name, "cached", "cached", cached,
+                        int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                    )
+            else:
+                source_status[name] = f"error: {direct_err}"
+                if tracker:
+                    tracker.record(
+                        "hot", name, "error", "none", [],
+                        int((time.monotonic() - t0) * 1000), error=direct_err, direct_attempted=try_direct,
+                    )
 
     all_posts = fresh_posts + cached_posts
     merged_posts = merge_posts(all_posts, prev_by_source, max_total=400)
